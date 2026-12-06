@@ -1,8 +1,8 @@
 # NLP_CK
 
-| Thành viên | Công việc và nội dung báo cáo |
+| Folder | Chi tiết file |
 | :--- | :--- |
-| **anh Bảo** | **M01–M02:** Thu thập dữ liệu, gán nhãn và EDA.<br>**Báo cáo:**<br>- Chương 1: Tổng quan.<br>- Chương 2: Mục 2.2.1–2.2.4 (Nguồn dữ liệu, thu thập, gán nhãn, mô tả dữ liệu).<br>- Chương 2: Mục 2.3.1 (Tổng quan quy trình thực nghiệm).<br>- Chương 3: Mục 3.1.1 (Kết quả EDA).<br>**Slides:** Phụ trách thiết kế slide thuyết trình. |
-| **Phương** | **M03–M04:** Tiền xử lý và vector hóa văn bản.<br>**Báo cáo:**<br>- Chương 2: Mục 2.1.1–2.1.2 (Lý thuyết tiền xử lý và vector hóa).<br>- Chương 2: Mục 2.2.5 (Tiền xử lý và phân chia dữ liệu).<br>- Chương 2: Mục 2.3.2 (Quy trình tiền xử lý và vector hóa).<br>- Chương 4: Kết luận, hạn chế và hướng phát triển. |
-| **Thành** | **M05:** Xây dựng ba mô hình học máy: Logistic Regression, Linear SVM, Random Forest; đánh giá và so sánh kết quả.<br>**Báo cáo:**<br>- Chương 2: Mục 2.1.3–2.1.5 (Lý thuyết ba mô hình học máy).<br>- Chương 2: Mục 2.1.7 (Phương pháp đánh giá mô hình).<br>- Chương 2: Mục 2.3.3 và 2.3.5 (Huấn luyện, đánh giá và so sánh mô hình).<br>- Chương 3: Mục 3.1.2 và 3.1.4 (Kết quả mô hình học máy, tổng hợp kết quả).<br>- Chương 3: Mục 3.2.1–3.2.2 (So sánh và phân tích hiệu quả các mô hình). |
-| **Khang** | **M06–M07:** Xây dựng mô hình LSTM và phát triển ứng dụng Banking Review Analyzer.<br>**Báo cáo:**<br>- Chương 2: Mục 2.1.6 (Lý thuyết LSTM).<br>- Chương 2: Mục 2.3.4 (Quy trình huấn luyện LSTM).<br>- Chương 3: Mục 3.1.3 (Kết quả mô hình LSTM).<br>- Chương 3: Mục 3.2.3 (Phân tích các trường hợp dự đoán sai của LSTM).<br>- Chương 3: Mục 3.3 (Triển khai ứng dụng). |
+| **anh Bảo** | **M01**: Crawl dữ liệu từ Google Play.<br> **M02**: Xử lý gán nhãn, thống kê và trực quan hóa EDA.
+| **Phương** | **M03–M04:** 	M03: Xây dựng chương trình tiền xử lý văn bản.<br>M04: Xây dựng phương pháp vector hóa văn bản.
+| **Thành** | **M05:** Xây dựng ba mô hình học máy: Logistic Regression, Linear SVM, Random Forest; đánh giá và so sánh kết quả.
+| **Khang** | **M06–M07:** Xây dựng mô hình LSTM và phát triển ứng dụng Banking Review Analyzer
