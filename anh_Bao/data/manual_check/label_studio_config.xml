@@ -1,0 +1,13 @@
+<View>
+  <Header value="Ngân hàng: $bank" size="5"/>
+  <Text name="text" value="$text"/>
+  <Choices name="sentiment" toName="text" choice="single" showInline="true" required="true">
+    <Choice value="Tiêu cực" hotkey="1"/>
+    <Choice value="Trung tính" hotkey="2"/>
+    <Choice value="Tích cực" hotkey="3"/>
+  </Choices>
+  <TextArea name="ghi_chu" toName="text" placeholder="Ghi chú nếu khó quyết định" maxSubmissions="1" editable="true"/>
+  <Header value="Tiêu cực: ý chính là phàn nàn, báo lỗi, chê phí hoặc dịch vụ." size="6"/>
+  <Header value="Trung tính: câu hỏi, góp ý không rõ cảm xúc, khen chê ngang nhau, nội dung không liên quan." size="6"/>
+  <Header value="Tích cực: ý chính là khen, hài lòng, cảm ơn; góp ý nhẹ nhưng tổng thể hài lòng." size="6"/>
+</View>

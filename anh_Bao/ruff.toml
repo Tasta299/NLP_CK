@@ -1,0 +1,6 @@
+line-length = 130
+target-version = "py311"
+extend-exclude = ["_tools"]
+
+[lint]
+select = ["E", "F", "W", "I"]
