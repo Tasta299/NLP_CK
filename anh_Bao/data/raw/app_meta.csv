@@ -1,0 +1,11 @@
+﻿bank,bank_type,app_id,title,developer,score,ratings,reviews,installs,version,ratings_1_star,ratings_2_star,ratings_3_star,ratings_4_star,ratings_5_star,crawled_at
+Vietcombank,traditional,com.VCB,VCB Digibank,Vietcombank,3.8289814,190529,70951,10.000.000+,6.6.3,46202,4830,6496,10813,122184,2026-12-09 00:15
+BIDV,traditional,com.vnpay.bidv,BIDV SmartBanking,NHTMCP Đầu tư và Phát triển Việt Nam (BIDV),4.664801,149549,72713,10.000.000+,5.3.17,10115,1132,1612,3041,133645,2026-12-09 00:15
+VietinBank,traditional,com.vietinbank.ipay,VietinBank iPay,VietinBank,4.6082144,118077,40296,10.000.000+,6.1.2,8102,1163,1925,6506,100377,2026-12-09 00:15
+Agribank,traditional,com.vnpay.Agribank3g,Agribank Plus,VNPAY,3.5343926,154098,69527,10.000.000+,5.5.6,47935,4886,5598,8243,87430,2026-12-09 00:15
+MB Bank,traditional,com.mbmobile,MB Bank,MB Bank,4.7432146,1099615,176928,10.000.000+,6.5.34,41084,7943,16149,61892,972543,2026-12-09 00:15
+Techcombank,traditional,vn.com.techcombank.bb.app,Techcombank Mobile,VIETNAM TECHNOLOGICAL  COMMERCIAL JOINT STOCK BANK,4.734756,643475,61527,10.000.000+,4.0.38 (20),24662,3846,9620,41245,564097,2026-12-09 00:15
+Cake,digital,xyz.be.cake,CAKE - Ngân hàng số,Cake DigitalBank,4.641617,70843,14119,5.000.000+,20.0.0,5232,402,533,2177,62494,2026-12-09 00:15
+TNEX,digital,vn.tnex.consumer,TNEX - Tài chính số toàn diện,VIETNAM MARITIME COMMERCIAL JOINT STOCK BANK,3.4433749,17774,8077,1.000.000+,7.11.1,6128,411,472,965,9792,2026-12-09 00:15
+Timo,digital,io.lifestyle.plus,Timo - Ngân hàng số by BVBank,Ngân hàng Bản Việt - BVBank,3.5694144,9526,3826,1.000.000+,26.28,2933,309,216,526,5537,2026-12-09 00:15
+Liobank,digital,com.ocb.liobank,Liobank: Ngân hàng số,Orient Commercial Joint Stock Bank,4.4814816,17190,2818,1.000.000+,Varies with device,1848,140,201,686,14309,2026-12-09 00:15

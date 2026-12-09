@@ -1,0 +1,8 @@
+anh_Bao/data/raw/_parts/
+anh_Bao/data/test/
+anh_Bao/_tools/
+log.md
+llm_note.md
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

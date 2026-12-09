@@ -1,0 +1,8 @@
+# Thư viện cho M01 (crawl) và M02 (gán nhãn, EDA)
+google-play-scraper>=1.2.7
+pandas>=2.2
+numpy>=2.0
+matplotlib>=3.9
+wordcloud>=1.9
+scikit-learn>=1.5
+openpyxl>=3.1

@@ -1,0 +1,67 @@
+name: M01-M02 kiểm tra dữ liệu và notebook
+
+on:
+  push:
+    paths:
+      - "anh_Bao/**"
+      - ".github/workflows/m01-m02-kiem-tra.yml"
+  pull_request:
+    paths:
+      - "anh_Bao/**"
+      - ".github/workflows/m01-m02-kiem-tra.yml"
+  workflow_dispatch:
+
+jobs:
+  kiem-tra:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: anh_Bao
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: anh_Bao/requirements-dev.txt
+
+      - name: Cài thư viện
+        run: pip install -r requirements-dev.txt
+
+      - name: Lint (ruff)
+        run: ruff check .
+
+      - name: Kiểm tra cú pháp script crawl (không crawl lại trên CI)
+        run: python -m py_compile crawl_google_play.py
+
+      - name: Kiểm tra dữ liệu đã commit
+        run: pytest tests -q
+
+      - name: Chạy lại notebook từ đầu đến cuối
+        run: |
+          python - <<'PY'
+          import nbformat
+          from nbclient import NotebookClient
+          nb = nbformat.read("02_gan_nhan_EDA.ipynb", as_version=4)
+          NotebookClient(nb, timeout=900, kernel_name="python3", resources={"metadata": {"path": "."}}).execute()
+          nbformat.write(nb, "02_gan_nhan_EDA.ipynb")
+          print("Notebook chạy lại thành công")
+          PY
+
+      - name: Dữ liệu phải tái tạo được y hệt sau khi chạy lại notebook
+        run: git diff --exit-code -- data/
+
+      - name: Kiểm tra lại sau khi chạy notebook
+        run: pytest tests -q
+
+      - name: Lưu notebook đã chạy và hình (tải về ở tab Actions)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: m01-m02-ket-qua
+          path: |
+            anh_Bao/02_gan_nhan_EDA.ipynb
+            anh_Bao/figures/
+          retention-days: 14

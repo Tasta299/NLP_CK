@@ -1,0 +1,7202 @@
+[
+ {
+  "data": {
+   "review_id": "faccb438-33f8-43df-8dd6-e0883d4c867b",
+   "bank": "Vietcombank",
+   "text": "Hữu ích, áp chạy mượn"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "389f2b2a-dbde-47f3-bfd0-c78ba5683dcb",
+   "bank": "MB Bank",
+   "text": "Tại sao đăng kí mã otp không đc?"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "9b9effe4-c1a8-4ab9-a9f3-636a10ff5834",
+   "bank": "Agribank",
+   "text": "bat buoc"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "2ea2acaf-83e5-4e72-aaf7-8ee857600f08",
+   "bank": "Liobank",
+   "text": "quá dở tệ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "4c9ccc9a-e042-46b8-8de3-95ba31fcbf11",
+   "bank": "MB Bank",
+   "text": "Trong các app bank tôi đang dùng, thời gian khởi động cho đến lúc vào được màn hình tài khoản trên app MB khá chậm so với các ngân hàng khác (như app của VP, Tech, VIB...). Điều này bất tiện và ảnh hưởng đáng kể tới trải nghiệm khi đi thanh toán. Đặc biệt với tôi gần như chỉ dùng bank trong thanh toán hàng ngày. Hy vọng MB sớm có cải thiện"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "052a6d58-508a-4b8c-b1f9-f22c529d9236",
+   "bank": "VietinBank",
+   "text": "Cho em xác thực sinh trắc học bằng cccd cái. Làm hoài bị lag toàn out ra thôi"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "723f7963-ae2d-4816-9588-acc57a95fad8",
+   "bank": "MB Bank",
+   "text": "Cập nhật chả được gì vậy"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "d5a1dc86-be45-433e-b15d-6700d1082d6e",
+   "bank": "MB Bank",
+   "text": "tuyệt vời ví VNpay oi🔥"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "2c4f60ab-229f-473f-ad94-768c3c5bbf1e",
+   "bank": "Timo",
+   "text": "đứng máy ko đăng ký được"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "6157f28a-7f83-419b-908b-c43d8670bf47",
+   "bank": "Techcombank",
+   "text": "Làm sao để nhận được phần thưởng mình vừa mới quây trúng vậy"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "39331183-838b-41aa-99f2-c1b65d99ded1",
+   "bank": "VietinBank",
+   "text": "những trải nghiệm của tôi rất tốt"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "330a77da-630a-4cfc-8cef-f5b0af3b8d96",
+   "bank": "Vietcombank",
+   "text": "Chưa cập nhật được sinh trắc từ app"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "318fed67-a2cc-43cc-9e4b-07b4b1cb4b94",
+   "bank": "Techcombank",
+   "text": "đang co việc cần ck mà vào app bị lỗi không load được, đã gỡ và cài đặt lại cũng không được ???"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "b9787928-935f-448c-b126-a927817e0dc2",
+   "bank": "MB Bank",
+   "text": "ok 100 điểm"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "8e55945f-91df-4fe9-8396-ebe98d2e62da",
+   "bank": "BIDV",
+   "text": "sau khi cập nhật app khó xài, giao diện không thân thiện người dùng, app chậm, nạp tiền điện thoại thôi mà nhảy cả 4 5 cái mã xác nhận mới chuyển được. Các ứng dụng liên kết đóng tiền dịch vụ kiếm cũng cả buổi mới biết đường làm. Bidv nên cải thiện app lại mới được. Rất khó chịu luôn ấy."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "e3d585e2-74af-428c-b113-66fcd4d29b79",
+   "bank": "MB Bank",
+   "text": "cập nhật xong lỗi quá tr"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "3c423a77-b56c-4bf1-aa5b-af0ffff51372",
+   "bank": "BIDV",
+   "text": "app này ngu quá xác thực khuôn mặt rất tệ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "97d1fe45-3f64-4736-858f-99d0b1e92579",
+   "bank": "Techcombank",
+   "text": "ngan hàng chuyển khoản nhanh OK nha mn"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "4899e683-e05b-4479-92a2-d63489ed302c",
+   "bank": "MB Bank",
+   "text": "không có thông báo khi trừ tiền hoặc nhận tiền cần app khắc phục"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "63318d4b-43f0-47f2-8edd-c97d14c81e1f",
+   "bank": "Cake",
+   "text": "1 vấn đề 5 ngày ko được giải quyết, giao dịch thành công (có mail thông báo) mà lại ko được chuyển, gọi tổng đài thì kêu KHÔNG GHI NHẬN GIAO DỊCH TRONG NGÀY ĐÓ, phản hồi lại hỗ trợ thì là mail xác nhận thành công, rốt cuộc mất tiền không"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "04e3c577-59aa-4e91-bba6-eb8c306cafda",
+   "bank": "Techcombank",
+   "text": "mình tạo tài khoản và nhập sai otp và ko vào được thiết bị. ứng dụng bắt chuyển đổi thiết bị hoặc gọi nhân viên hỗ trợ gọi xong ko giải quyết được j thiết bị vẫn ko vào được. Nói chung là làm ăn chán."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "88dd4173-8c3f-4d2d-9708-c41a3262e7a6",
+   "bank": "Timo",
+   "text": "Quá lag, đăng kí ko đc, quá tệ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "1191cca9-318d-47ab-9f3c-9291ede5dca8",
+   "bank": "BIDV",
+   "text": "Ứng dụng mượt dễ dành sử dụng, vote 5 sao"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "6e846905-4858-4020-8849-cdf72627d44f",
+   "bank": "Vietcombank",
+   "text": "Pgd Lạc Long Quân TPHCM có cac bạn nhân viên rat de thương. Cảm ơn các bạn giúp tôi chuyen tien."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "4e432087-39d1-41cd-b65f-b792eee73347",
+   "bank": "MB Bank",
+   "text": "tôi rất hai lòng khi sử dụng tài khoản này"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "b029be2b-6cf4-4c75-a0b0-a0b3b6ec29d3",
+   "bank": "Techcombank",
+   "text": "chuyển liên NH nhanh nhưng để tìm các mục chuyển khá là phức tạp"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "2be544af-4c37-43c2-b9de-1f41a8a9e855",
+   "bank": "Vietcombank",
+   "text": "Không đổi được ảnh đại diện"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "1391f529-449b-4229-bbf4-7aec3ca953d4",
+   "bank": "VietinBank",
+   "text": "tốn phí bảo hiểm"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "af344311-ba2c-4190-8b87-9a1dc34ec3a9",
+   "bank": "MB Bank",
+   "text": "nâng cấp nhiêù, lag, giật vào chậm."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "1203f73a-5b45-4437-8937-aaf8bc66108a",
+   "bank": "VietinBank",
+   "text": "chả hiện thôg báo biến đọing số dư j"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "1d47627d-0f24-4ea0-8581-ea1803da619b",
+   "bank": "VietinBank",
+   "text": "Tại sao khi vào ứng dụng trúng tôi bị văng ra"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "8cdaff12-0cc0-475b-83fb-04bf28e1615b",
+   "bank": "MB Bank",
+   "text": "app 10 điểm mà hơi lag"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "2a5b484e-78a8-4e5e-a376-5eb9bbeb20d4",
+   "bank": "Liobank",
+   "text": "Liobank rất thú vị.nv rất nhanh và nhiệt tình lh là có trả lời sử lý liền.."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "7dd9ea57-e9ac-4822-a153-f1595abc2038",
+   "bank": "MB Bank",
+   "text": "rất hài lòng và ok"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "2faf8325-6b4e-4b97-a1e9-b09010e5c7f3",
+   "bank": "MB Bank",
+   "text": "Ngân hàng kiểu gì mà đăng nhập cứ quay mãi k vào đc mag thì căng đ cũng vẫn xoay k hiểu kiểu j"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "abd0eed8-e71a-4996-bdb7-a2c65425a9dc",
+   "bank": "Liobank",
+   "text": "Nhân viên tư vấn nhiệt tình nhưng bạn tôi có thể tạo thẻ ảo ngay trên app nhưng tôi phải gọi tổng đài và chờ một ngày mới tạo được. Tôi cần tạo gấp nên rất khó chịu."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "9b53727f-35cd-40a2-a0f6-48a1326f8201",
+   "bank": "Techcombank",
+   "text": "sau thiết bị không tương thích, vậy giờ phải đổi điện thoại mới sài được hả"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "a6af73e6-b4e0-44c5-bf47-898c87477a4c",
+   "bank": "MB Bank",
+   "text": "nạp thẻ điện thoại từ tài khoản app mà tôi không nhận được tiền vào tài khoản trên sim điện thoại.gọi hỗ trợ thì mãi k xong.2 lần nạp đều như vậy"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "2b7ab44f-7572-457a-8899-41590637c6c0",
+   "bank": "Techcombank",
+   "text": "10₫ cho app"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "039b096e-a8dd-4eba-b159-8cf73075fd22",
+   "bank": "BIDV",
+   "text": "Sao khoong vào aap đươc. Đanh cần gjao dịch mà lỗi ứng dụng"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "0a2e679e-4477-4d5d-8c83-480e441d6f87",
+   "bank": "Techcombank",
+   "text": "tech mà cải tiến cho được cái quét QR cá nhân như ms ngân hàng khác đang làm như bidv, hiển thị QR luôn ra ngoài màn hình thì tốt, đỡ phải mất thêm công đoạn đăng nhập vào mới lấy đc QR cá nhân."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "17eda53c-16a4-4f72-b883-2ab9df64db1c",
+   "bank": "MB Bank",
+   "text": "gì mà nhanh vậy"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "f436530f-0211-42a6-94a2-c767b471e6cd",
+   "bank": "Techcombank",
+   "text": "Sao làm thẻ online ko dc nhỉ toàn báo địa chỉ nhận thẻ vượt quá ký tự cho phép Và hỏi luôn nếu ko làm thẻ thì tk có bị mất ko ạ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "7ef14e35-9598-46e9-b547-c9f4d5a273ce",
+   "bank": "Techcombank",
+   "text": "áp dell j nhập mã xong dell vô dc thua"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "d9736833-0323-4ef4-8318-e137e9cc1dfa",
+   "bank": "TNEX",
+   "text": "nhận điện khuôn mặt hoài ko được thì làm sao sử dụng TNEX , thế là TNEX đã mất đi 1 khách hàng tiềm năng"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "59853b64-7be9-4287-88b3-657c7263ccc2",
+   "bank": "BIDV",
+   "text": "Thao tác nhanh, rất tiện lợi"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "c56bb9a2-62f4-4ead-a25b-0f42bcd9299a",
+   "bank": "MB Bank",
+   "text": "Không mất phí nên dùng cũng OK đấy"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "2838340c-f745-4441-bc50-1aecf48558ac",
+   "bank": "Techcombank",
+   "text": "Áp cứ quay vòng mãi mất vài phút mới vào được . khi vào xác nhận giao dịch cũng quay nói chung là không mượt mà gì cả"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "7d7911f1-d194-4457-bcd2-b25794b95821",
+   "bank": "Techcombank",
+   "text": "app ngày càng tệ. rất hay lag mãi không đăng nhập được. nhất là ngoài giờ hành chính. cái app chuyển tiền còn lag quay thì ai dùng đi thanh toán nhanh nữa"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "4a1f4eca-74ea-4501-9617-8601eea4b55a",
+   "bank": "Vietcombank",
+   "text": "app đang xài bình thường, nâng cấp xong cái vào app không được luôn đm ngân hàng làm ăn như lon"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "626eb6f1-b31f-4331-9888-16aa411e329d",
+   "bank": "Techcombank",
+   "text": "App hay delay, dùng khá bực mình"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "ae107351-6409-43b4-b3e5-758059d48c64",
+   "bank": "MB Bank",
+   "text": "Đăng ký tk online nhưng tới bước 3/4 ko tiếp tục đc nữa"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "f6ecd680-e902-4917-8ebd-5b6235038bda",
+   "bank": "Agribank",
+   "text": "ngon nha mn"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "fd32be39-6399-43d6-b1ab-c515970d319a",
+   "bank": "Techcombank",
+   "text": "rất ok .."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "fce7cdaf-840f-4fcf-9f19-bbff6afe6588",
+   "bank": "Techcombank",
+   "text": "gần 1 tháng nay app vào cứ xoay vòng mãi mới đăng nhập được. Chuyển khoản nhập mã xác thực xg cũng xoay mãi không xác thực là đã thành công lệnh chuyển hay chưa."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "09183164-5c9d-402e-8105-b98959ff990b",
+   "bank": "BIDV",
+   "text": "hay bị lỗi giờ vẫn ko vào đc"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "03c3e3eb-c2d3-4757-a29e-1b2cb718117b",
+   "bank": "MB Bank",
+   "text": "Mình rất không vui vì phải nói điều này ap hay lỗi vá nha, mình vô ý quên mất mật khẩu vào ap xong mình có bấm quên mật khẩu và điền đầy đủ thông tin mà ap đã chỉ dẫn nhưng sao khi các thao tác xong thì ap cứ xoay vòng sao đó cứng đơ ra luôn đợi tắt màn hình sao đó về lại trang chính của điện thoại mình mặc dù sóng wifi mạnh là sao dị lỡ mình cần sài gấp rồi sao ạ, mình rất mong được ap hỗ trợ lại ạ, vì mình không có thời gian ra ngân hàng qua đánh giá này mong ap mb xem xét lại đi ạ, cảm ơn ạ ."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "1fbdc9ac-ea71-4a1c-8553-613008e7d4b9",
+   "bank": "VietinBank",
+   "text": "K vào dk áp. Cứ vào toàn bị văng ra.gọi hỏi thì vẫn hoạt động bình thường.lúc dang cần den tiền mà k làm j dk.áp quá tệ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "c7ab1d3d-be0b-46c1-81c5-e26d43551383",
+   "bank": "MB Bank",
+   "text": "app cũng được:)) chị nhân viên cute á có tâm quá trời:>>>>>>"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "f71f0a0a-b9f6-4a94-9841-1b5cb650653a",
+   "bank": "Cake",
+   "text": "Có cccd có sdt chính chủ, cũng không gặp nhật sinh trắc học được. Nhân viên nói chuyện lòng vòng."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "e089cf24-aee4-4eac-ad4d-9998cce196df",
+   "bank": "Agribank",
+   "text": "Tải không được, chạy lâu, cần cải thiện hơn"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "d0a4fc9b-4ad0-48cf-a9be-15aba3319a31",
+   "bank": "BIDV",
+   "text": "đảm bảo an toàn"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "051a7160-e927-4f65-8bcb-aae0c0597070",
+   "bank": "Vietcombank",
+   "text": "1 tuần chuyển tiền bị treo tận 2 lần. Ưu đãi đã ít, lại còn lỗi nữa"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "a28ca3fc-ad15-4f18-8c53-9ffd89abf4b1",
+   "bank": "MB Bank",
+   "text": "của mình bị lỗi thông báo số dư chuyển hay nhận cũng ko thấy lịch sử rất mong MB sửa lỗi ạ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "b2f857c5-4af6-4377-9162-b9ea8e8a8e4f",
+   "bank": "MB Bank",
+   "text": "Ko hiểu tại sao tài khoản của mình hôm nay đăng nhập vào rất chậm và tới bây giờ thì ko thể thực hiện đc GD ."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "467cdce0-4866-4564-9064-f86bd2c27136",
+   "bank": "Vietcombank",
+   "text": "làm khó người dùng, mục đích là dụ đến điểm giao dịch nhằm dụ dỗ chiếm đoạt"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "baaa2d00-1266-4390-a2d9-553d0206eb84",
+   "bank": "BIDV",
+   "text": "Sau vài phiên bản thấy ổn hơn rồi"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "2aa9a421-ddb2-4630-b957-9a2439ecd062",
+   "bank": "BIDV",
+   "text": "Rồi mất gì không gởi mã oTp sao tao chuyển tiền ....chán bỏ đi cho khỏe"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "229e3a6d-530e-4f79-95b6-9e2e59667d7b",
+   "bank": "Vietcombank",
+   "text": "k chất lượng"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "07a10f3a-c8e8-4263-9a7f-53670e681419",
+   "bank": "MB Bank",
+   "text": "Rất tốt sử dụng tiện lợi"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "cefd10db-f73a-447e-bb3f-ce22df75b889",
+   "bank": "VietinBank",
+   "text": "Ứng dụng bị lỗi đăng nhập k được cứ bị đẩy ra là sao"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "ed86b852-491f-4378-934e-e52d79fb3fca",
+   "bank": "MB Bank",
+   "text": "bị lỗi k đăng nhập dc ạ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "0b69b4fa-7c45-4a8d-836e-d374d5e94bbe",
+   "bank": "MB Bank",
+   "text": "Giao diện mới nhìn phèn, sài không quen"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "efa0246e-8a48-4afe-8343-39072107d5fe",
+   "bank": "BIDV",
+   "text": "thường xuyên bin văng khỏi app tiền đã trừ. đôi khi người nhận k nhạn đc tiền :))"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "ef51ba91-dc3e-4355-94bb-115f9665b134",
+   "bank": "Techcombank",
+   "text": "Quá xịn sò🥰"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "f7c73c52-d81c-42a3-a8f1-35345a78d68a",
+   "bank": "MB Bank",
+   "text": "Đăng nhập không vào được , vào được thì k chuyển khoản được"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "4e8d5574-f59b-4fa9-8f71-efb99c78acd8",
+   "bank": "VietinBank",
+   "text": "ung dung te .bay gio nguoi ta co the dang ky tren ap..chia se xac thuc sinh trac hoc bang ung dung.VnelD .ap nay ko co..that la bat tien."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "ef67e065-1860-431b-b586-7acc591a0ad6",
+   "bank": "MB Bank",
+   "text": "Hiện tại đang lỗi lúc chuyển tiền. app tự chọn tk thanh toán khác mặc định đã chọn"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "e3c5d0a3-b15a-4a51-aa89-cfb95d48a426",
+   "bank": "BIDV",
+   "text": "Từ khi cập nhật không vào được ứng dụng. Khá khó hiểu."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "b95995f0-b260-434b-830f-a2589db65cbb",
+   "bank": "MB Bank",
+   "text": "Tạo tài khoản mà lỗi quài luôn là sao nữa trời đang cần gấp nóng ruột gan hết trơn🥹🥹"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "5a3064bc-173c-4d49-9dea-779233dd0f60",
+   "bank": "Techcombank",
+   "text": "sao mấy nay k vào đc ap v ạ nó cứ xoay vòng,mong khắc phục sớm😌"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "e3209ac2-4cac-477e-b903-fdc27256af86",
+   "bank": "Vietcombank",
+   "text": "Dịch vụ very good"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "8f7e6b05-2fbe-43bc-8980-c9dfed0a6659",
+   "bank": "Techcombank",
+   "text": "Đăng nhập bảo sai mật khẩu"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "4051cc37-2284-4c9d-a322-04ab82e2b741",
+   "bank": "Vietcombank",
+   "text": "Trải nghiệm dịch vụ quá tệ, vừa cập nhật hệ thống đã bị lỗi rồi"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "76ae3ea5-3a21-40b2-bf72-49aed1d420a4",
+   "bank": "BIDV",
+   "text": "Bật loa thông báo thoát ra vẫn bị chạy nền loa thông báo chỉ được miễn phí đến 30/6 không được miễn phí luôn như ngân hàng khác"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "cbe81c0e-7146-4c5a-aa02-325d235d6103",
+   "bank": "TNEX",
+   "text": "app quá tốt,hỗ trợ cực kì nhanh"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "a9c4eacd-12c6-4428-a9e4-880ee9e80bd8",
+   "bank": "BIDV",
+   "text": "Cập nhật ứng dụng mới cái là chụp ảnh màn hình k đc"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "bb83037e-75c7-496e-8cf7-7dbd7f4076f6",
+   "bank": "MB Bank",
+   "text": "Tốt 1 thời gian nhưng giờ thì bị khóa"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "1598aad9-52e4-4afc-8a86-dff66c88b8ae",
+   "bank": "Techcombank",
+   "text": "đôi khi tối áp hay lỗi"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "7692d0c3-3824-4fbf-9017-6596f900bacc",
+   "bank": "BIDV",
+   "text": "bị lõi k vào đc app"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "a91b25da-e94e-4464-a7f9-550becd31c9a",
+   "bank": "MB Bank",
+   "text": "Đang giao dịch bình thờng giờ vào áp màn hình cứ trắng toát vậy"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "c44f8b81-f104-4d56-b543-07d894c38db9",
+   "bank": "Agribank",
+   "text": "Lên 5sao"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "0812e0ff-3469-4aeb-8561-69337259e3f8",
+   "bank": "Vietcombank",
+   "text": "app dạo này hay lỗi thế,cứ phải xóa đi tải lại,rất bực"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "5febd9bf-f080-4d66-b589-cf8a8d526a2b",
+   "bank": "VietinBank",
+   "text": "Giao diện cũ đang tiện, giao diện mới làm rối hơn, bấm chuyển khoản mà phải bấm mấy chục bước, ko 1 phát ăn ngay như trước, chỉnh lại UI UX đi"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "6c794235-7488-4ea4-9609-c3f4a7c35634",
+   "bank": "Liobank",
+   "text": "bảo tải là được mở thẻ tín dụng. xài mấy tháng chả thấy gì :v"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "d3b95cfb-0b14-432f-bb55-e92a7a4b5fe8",
+   "bank": "Agribank",
+   "text": "lỗi suốt. một tuần lỗi 6 ngày."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "98a88cd5-7c63-4a18-a9fe-398c9a8ecd71",
+   "bank": "Agribank",
+   "text": "Redmi note 11(6/128) mà còn báo là không hỗ trợ NFC thì dùng đời máy nào cho dừa lòng quý zị!"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "9627e612-07c6-4f1d-86f0-0ed7d56cb3bb",
+   "bank": "MB Bank",
+   "text": "Tại sao lại ko đăng nhập vào đc khi đúng mk khi nhấn vào quên mk thì thông báo là đg cập Nhật. Khoảng hơn một tháng rồi ko vào đc tài khoản"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "247cf653-6d7c-4de6-b99f-594ce3841194",
+   "bank": "Techcombank",
+   "text": "dạo này dùng aap ck. không vào được aap . ko ck được. có lúc đang ck thì dừng"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "54186a4d-99bc-4a79-a39d-c1036be03f4f",
+   "bank": "BIDV",
+   "text": "sử dụng 2 năm thấy ứng dụng tốt, chưa bị gián đoạn chuyển tiền như những n-h khác, nhân viên ngân hàng chỗ tôi hỗ trợ làm sinh trắc học ok"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "75d6e998-e195-48cc-aed9-cb4008b25da0",
+   "bank": "MB Bank",
+   "text": "Em đăng ký rồi mà bảo thông tin không hợp lệ là sao 🥺?"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "931c2d79-31dd-466f-9300-cf532253f20f",
+   "bank": "VietinBank",
+   "text": "ngày 10 tháng 10 lỗi đăng nhập à"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "1addf283-8224-4209-90f9-2fc81a5f2453",
+   "bank": "MB Bank",
+   "text": "mấy nay s mà cứ muốn đang nhập vào tk là nó cứ kêu chờ ít phút cỡ 2-3 lần rồi mới vô được k à nay ngân hàng bị lỗi hẻ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "fd86a752-5380-497c-b758-64e83db5be13",
+   "bank": "MB Bank",
+   "text": "App từ tết đến h bị lỗi nhiều"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "b52051ad-b492-47f0-bca7-4b2b116fa7ab",
+   "bank": "Agribank",
+   "text": "các ngân hàng khác như VCB, Vietinbank, BIDV đều miễn phí voice OTT. còn Agribank thì vẫn tính phí, giao diện ít."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "3b9dc90a-9986-4a3c-bc92-47abdd21186b",
+   "bank": "VietinBank",
+   "text": "Chịu luôn như này lại đi theo Agribank rồi chán thật."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "10a646b9-956a-417d-bab0-39820987eaa5",
+   "bank": "Techcombank",
+   "text": "app không hỗ trợ cccd kiểu cũ có chip ở mặt sau, chỉ hỗ trợ cccd có chip ở mặt trước."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "d4b7f919-05be-4816-a5cf-aee444906840",
+   "bank": "MB Bank",
+   "text": "rất tốt cho 5 sao"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "1de81acb-4f77-454b-8953-5e0f75069556",
+   "bank": "Techcombank",
+   "text": "Mã lỗi 9999 thì khắc phục thế nào"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "8fa256d1-fb41-4945-bded-d5cdf4b5f8ea",
+   "bank": "Techcombank",
+   "text": "Ứng dụng nghèo nàn nhất từng thấy"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "4131bd46-cb43-4689-b2a6-6faf38c76b55",
+   "bank": "MB Bank",
+   "text": "hình nền thật đẹp"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "3c8bff79-cfa5-49e4-8a85-e31362735b8e",
+   "bank": "Vietcombank",
+   "text": "Từ lúc áp dụng cái luật 1/7 quét face mới cho chuyển tiền. Chưa từng thấy mấy cái app bank nào dở như cái này. Quét mãi đ nhận ra khuôn mặt của mình. Lại còn bắt dí tận mặt mới cho quét. Bực hết cả mình"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "affd1d3c-114e-4471-99e0-f70fa4227bf7",
+   "bank": "BIDV",
+   "text": "ap cập nhật là tốt nhưng cập nhật quá nhiều đang thanh toán gấp phải đợi tải bản cập nhật rất khó chịu"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "d73dc097-d248-4d31-beb9-333d5e4ad895",
+   "bank": "Vietcombank",
+   "text": "Hệt thống bị làm sao mà không chuyển tiền được"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "36a23dca-e3b2-4dc9-b80c-cacca58e3463",
+   "bank": "Vietcombank",
+   "text": "Quá tệ app toàn bị lỗi lúc chuyển tiền làm mất tiền oan của khách hàng càng ngày càng tệ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "db97b0a4-5cb6-431f-a0ed-2957b96f6b73",
+   "bank": "MB Bank",
+   "text": "thật sự đấy, lúc thì cập nhật lúc thì lỗi. tôi đã đứng trong tiệm tạp hóa 5p chỉ để đăng nhập vào ngân hàng. may mang tiền mặt"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "1c066668-d458-4c90-9aa3-b2e913fdcaef",
+   "bank": "Cake",
+   "text": "Tệ, otp ko bao h gửi đến, bấm gửi lại mã hoài vẫn vậy, bấm đến nỗi chặn mình bấm gửi lại mã luôn =))) coder của app quá ngu"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "65b713f4-6d82-44d9-a48a-ecbb28b4b5f4",
+   "bank": "Techcombank",
+   "text": "2006 đủ 18 r kêu chưa đủ là sao ??"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "d4d5f78e-8658-40dd-adf9-ad5634d7e3db",
+   "bank": "Vietcombank",
+   "text": "sao vô rồi bị văng ra mấy lần luôn"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "44258458-a0f4-48db-aefe-faf5e23e829f",
+   "bank": "Vietcombank",
+   "text": "thuận tiện nhanh nhạy chính xác"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "5f7c8c98-d32b-4b3b-a099-905156ca84ed",
+   "bank": "Agribank",
+   "text": "Bảo trì hay gì mà vô xem số dư k đc v"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "813476d0-b4dc-42cb-9f44-14d1f3dfcf05",
+   "bank": "Agribank",
+   "text": "dễ dàng"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "98391a69-780d-4f3a-b08d-f6bfa6aef5ad",
+   "bank": "MB Bank",
+   "text": "nhan le ok"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "cfba2c95-2762-4431-99bc-8f2f6fef163e",
+   "bank": "BIDV",
+   "text": "Chương trình chưa được hay nắm"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "f4545394-0c56-4953-8421-e503bcf2b573",
+   "bank": "Techcombank",
+   "text": "lỗi 06 k fix đi rồi có tiền k đc tiêu định để móm ạ?"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "77a83edb-9aa2-4125-b7c2-0a0c83f1ee51",
+   "bank": "BIDV",
+   "text": "app tốt dễ hiểu giao diện ok mượt mà"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "515f4383-aed3-4a25-bd3a-97f91a51cc96",
+   "bank": "BIDV",
+   "text": "Tuyệt vời 🥰🥰 khác là cho mk và"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "d9557554-03a9-4a2d-8003-3ed6f48f3aa4",
+   "bank": "Agribank",
+   "text": "gì mà gửi cái SMS xác nhận cả nửa tiếng ko xong, tệ thật sự"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "5b2fd192-8d91-42ac-9953-17925e22c6f9",
+   "bank": "Techcombank",
+   "text": "đổi mật khẩu r mà sao k vào đc vậy"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "5b9b7a90-dc77-496e-9952-ac6a870dcbd3",
+   "bank": "Techcombank",
+   "text": "sao cứ hay cập nhât thê nhi"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "7a0f25b6-efe8-4307-b767-49ac2cb204bb",
+   "bank": "Techcombank",
+   "text": "rất nhanh và rất hài lòng"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "d9277e84-77ca-4f0d-ab57-97346403eb32",
+   "bank": "Techcombank",
+   "text": "App lỗi rồi, xóa cài lại cũng như ko? Lấy lại pass mà nhập thông tin vào lại báo ko có tài khoản là sao vậy ad?"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "f72dbeae-aa0f-44ce-bf2f-95765ecc4920",
+   "bank": "BIDV",
+   "text": "sao tôi đăng nhập ko đc vậy bank cái gì mà xác nhận sinh trắc học vậy trời"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "867d5702-6423-4b5a-aa5b-0d0c492c2ea4",
+   "bank": "MB Bank",
+   "text": "cập nhật lại như đb, kiểm tra giao dịch ko dc"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "5de333a5-5313-4171-be81-36010da3eeb0",
+   "bank": "MB Bank",
+   "text": "app rất là lag, thao tác lưu ảnh cũng chậm, nên khắc phục lại lỗi này sẽ tốt hơn"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "846e1b7c-1ecd-4cad-a4d6-09d1dd82b590",
+   "bank": "VietinBank",
+   "text": "LOAN33 . C0M nơi vay 9 triệu dễ dàng"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "30aa2fe3-755b-4cfa-b293-3a500e230303",
+   "bank": "Agribank",
+   "text": "hay quá"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "49e4baf7-0309-445a-92c1-098662574f45",
+   "bank": "Vietcombank",
+   "text": "hay bi văng ra ngoài"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "c6bcdf27-5c79-4ffe-bb7c-0ae7a2409c80",
+   "bank": "Techcombank",
+   "text": "xin chơi một luon"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "38b8c865-d81a-4cc2-945e-02a665581348",
+   "bank": "BIDV",
+   "text": "Quá tệ ko chuyển đc tiền"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "fc4788c6-6a49-4ada-bee3-62d30903642f",
+   "bank": "BIDV",
+   "text": "Giao diện cũ nhìn rất dễ. Phân bố hạng mục khoa học, tra cứu rất tốt. Chuyển sang giao diện mới mình không quen lắm"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "ebb57278-b019-40c6-aa2f-7a3caee8895f",
+   "bank": "MB Bank",
+   "text": "Cái chỗ nhập mã tạo tài khoản số đẹp đâu rồi Ad ơi e mới mua được cái mã 300k rồi giờ nhập chỗ nào vậy?"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "81db43d8-bc43-4e91-aa7c-644f8f34c1fe",
+   "bank": "MB Bank",
+   "text": "Tạo mã rút tiền thì bị lỗi,lên ngân hàng báo bị lỗi máy ngân hàng ko giải quyết liền cho khách rồi kêu khách hàng 15 ngày mới hoàn tiền"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "415be529-35c1-445f-ba89-052a0ce673a5",
+   "bank": "BIDV",
+   "text": "on đinh"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "249858c9-7747-454d-8214-45d46bd9c550",
+   "bank": "Cake",
+   "text": "phải nói tuyệt vời lúc khó khăn thì có cake cứu tinh của tui"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "98304102-4864-4cde-bf3c-edbcf53d6bed",
+   "bank": "Vietcombank",
+   "text": "Cần đồng bộ với cả danh bạ điện thoại nữa"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "3b0fce8c-6c3a-4a18-b832-798a7abb0749",
+   "bank": "MB Bank",
+   "text": "gì mà rủi ro ko vào đc bắt gỡ rồi tải lại"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "5c3c9d00-9181-4283-b7d7-f95ede76b4f2",
+   "bank": "Agribank",
+   "text": "App sử dụng như qq người ta bảo trì quài làm ăn như kăc"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "af19eb64-509a-49f3-95ba-815360f22de3",
+   "bank": "MB Bank",
+   "text": "Hay kẹt tiền"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "5075f06f-5033-4a23-9575-f6fed90f60f6",
+   "bank": "Techcombank",
+   "text": "Lỗi không vào đc app"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "2d5a6c90-f1d5-4393-b9a5-612b98d717fd",
+   "bank": "Vietcombank",
+   "text": "dell j bắt câp Nhật mà k có ban cập nhật"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "b04b2bd9-50c7-4695-8a5a-50ead27798b6",
+   "bank": "MB Bank",
+   "text": "Nên cho định danh Video eKYC vào trực tiepe đee lên mức 2 3 cho user dưới 18t ạ. Ra quầy chỗ e có khi ko có ."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "3cd89346-8d1e-4221-a79d-209a937467c2",
+   "bank": "MB Bank",
+   "text": "app hay bị lỗi phải cập nhật nhiều. còn tổng đài hỗ trợ không gọi được"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "31d67100-7e4a-4e79-b081-ec59ed8a1dd1",
+   "bank": "Cake",
+   "text": "Bản cập nhật ứng dụng này đã gây ra lỗi không thể dùng trình đọc màn hình Google talkback dành cho người khiếm thị đang dùng thiết bị chạy Android Google talkback là phần mềm được Google phát triển dành riêng cho người khiếm thị Vì vậy tôi mong nhà phát triển sớm khắc phục để cộng đồng người khiếm thị lại sử dụng App bình thường trở lại"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "f4e8ef6a-e202-42ca-adcc-d399cc9b6d11",
+   "bank": "Techcombank",
+   "text": "sao ko vô dc trong app vậy , cứ xoay xoay như lỗi mạng , thật bất tiện"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "30833e3c-dcde-4ae9-96aa-20548d0af2e8",
+   "bank": "Agribank",
+   "text": "Màyyy thích cắn 50k của taoo khôngg con chóo agribank coi chừng tao á"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "e40ae5dd-c588-4261-a8ec-cffdef60cbf5",
+   "bank": "BIDV",
+   "text": "App dễ dàng sử dụng, thân thiện với người dùng"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "773f3b3f-4f66-4ce8-a9eb-93a20b67aee7",
+   "bank": "Vietcombank",
+   "text": "đang dùng bình thường bắt cập nhật xong báo phát hiện nọ kia bực vai"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "a5c03471-d6c6-4f64-8dcb-62eaad248fce",
+   "bank": "Techcombank",
+   "text": "Cảnh bảo rủi ro app khác rồi khóa luôn ứng dụng,trong khi đã check đt kĩ.bắt reset lại máy.app teckcombank ngày càng tệ.chuyển qua bank khác dùng cho xong"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "7256754b-43c9-4664-8d26-043a9695eae5",
+   "bank": "Cake",
+   "text": "Lâu lâu cứ thấy báo cập nhật là thế nào vậy"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "57839f38-2d6d-48f9-bcdc-99077aca698f",
+   "bank": "MB Bank",
+   "text": "ngân hàng tệ nhất tôi từng làm việc."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "be83b6c8-e11e-44a0-89d4-78faf155c9fe",
+   "bank": "BIDV",
+   "text": "em muốn đăng nhập tk vào điện thoại khác thì làm như nào vậy ,đã đăng nhập ròi nhma nó bảo là bạn chưa bật tính năng gì đấy là sao ạ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "1db6e94e-735e-4532-a1ed-cde2fd4a125e",
+   "bank": "BIDV",
+   "text": "App gì mà vô hoài không được vậy ngân hàng ơi mặc dù có wifi đầy đủ luôn á khắc phục lẹ lẹ để tui còn chuyển tiền -.-"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "aa48e2e0-3ac8-42a7-8157-9f2dc763c785",
+   "bank": "Agribank",
+   "text": "Ứng bị treo , thông báo tin nhắn tài khoản lúc nhanh lúc trễ 10p trở lên"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "3f45f4f4-3c52-4219-a909-63b491b65701",
+   "bank": "VietinBank",
+   "text": "cập nhật thấy tệ hơn khi chưa cập nhật"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "56ae931f-e0be-4ebe-9230-7b5563bf6caf",
+   "bank": "BIDV",
+   "text": "Ứng dụng nhanh dế sử dụng"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "566458dc-8dab-409a-9568-3fe4040c7707",
+   "bank": "VietinBank",
+   "text": "có phải mấy người tự động mua bảo hiểm cho khách ko? chưa bao h đồng ý 1 cái bảo hiểm sức khỏe nào nhưng tự nhiên có 1 bảo hiểm là sao?"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "777f9cec-00e5-4220-93c4-3d712ad80303",
+   "bank": "Vietcombank",
+   "text": "Mới có mấy ngày ngày bị lỗi không vào được"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "bf1c3d81-1fea-4248-9d58-b2c13d1fc1fd",
+   "bank": "Agribank",
+   "text": "Má nó.kêu cập nhật xong cái bị lỗi.kêu xóa bộ nhớ đệm xong là giăng khỏi ứng dụng luôn.cập nhật càng ngày càng tệ là sao.k được thì đóng ứng dụng mẹ luôn đi"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "a4a282a4-0f0c-43a9-a16f-42ef4ae6a251",
+   "bank": "MB Bank",
+   "text": "10 điểm nha , tư vấn nhiệt tình tốt"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "d63fb24b-5326-4044-9338-ff87bac12709",
+   "bank": "VietinBank",
+   "text": "app chán thật sự đăng nhập đc mà mất mã otp chán"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "191df47c-d98a-44dc-86c4-38f54b1a9b03",
+   "bank": "Techcombank",
+   "text": "Thanh toán quét mã QR động nhanh chóng, chính xác"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "5e43417e-8754-4c93-948f-866ed9de11d3",
+   "bank": "Timo",
+   "text": "Trừ 55k cho phí giao dịch ko thành công chỉ vì những lý do cảm tính. Mn cần cân nhắc nhé. 1 vé ko bao giờ quay lại 😂. Update: Xin thưa là ko có ở các ngân hàng khác nhé, ở đó mà quy định của Ngân hàng nhà nước"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "535279e2-b470-4be5-a5b9-ad5d09516db7",
+   "bank": "MB Bank",
+   "text": "cam nhận tốt"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "cd622883-1097-4cb1-b037-d9ca9063ef7b",
+   "bank": "MB Bank",
+   "text": "Ủa là sao vậy hả, đổi mật khẩu không được rồi kêu đăng kí digital otp trên thiết bị khác để quét mã, rồi cái xác thực digital otp ở đâu dị trời. Người ta bị hack tài khoản muốn đổi mật khẩu mà khó khăn quá, chờ tới lúc đổi được mật khẩu là đã mất hết tiền rồi. Xoá tài khoản, xoá app cho nhanh, đã dị phiên đăng nhập còn ít nữa, đang kiểm trai tài khoản mà out ra miết. RƯỜM RÀ, TỆ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "2ec70f16-5e9b-4b6e-8032-68c74675f46b",
+   "bank": "Agribank",
+   "text": "ngô văn hai"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "d5775414-7297-485e-9563-3928c6422b2a",
+   "bank": "MB Bank",
+   "text": "nhanh gọn tuyệt voi"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "3e106060-6e1c-4170-9672-81adac3cea4a",
+   "bank": "Agribank",
+   "text": "cài đặt trắc sinh học luôn thông báo thiết bị không hợ trợ mặt dù phiên bản minh sài đã cập nhật 6.1 rồi và tôi cần lời giải thích từ agribank về lý do này"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "774ed765-779c-4f4c-a139-84ad55fd8d4b",
+   "bank": "Vietcombank",
+   "text": "hời ơi. lúc cần xài thì đăng nhập báo lỗi"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "e0ae92f1-29b1-4e76-a1c0-94c91841406f",
+   "bank": "Agribank",
+   "text": "Thông báo biến động số dư quá chậm."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "a78725f2-ce69-4620-a22d-d1829fbeeae0",
+   "bank": "Agribank",
+   "text": "Chán đời cứ tối là lỗi cay cú thật sự chả hiểu nổi"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "b2f4bd17-21ef-4e72-8d31-aec1dd3f163c",
+   "bank": "TNEX",
+   "text": "không quét mã qr của cccd dc"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "3f7e18de-66c9-498e-ba99-dd7eb4bd3fa6",
+   "bank": "MB Bank",
+   "text": "App sài rất tốt nha"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "e7644b5c-3d0c-41c2-9cac-8428c4d7ee61",
+   "bank": "MB Bank",
+   "text": "Ý là đã từng đăng ký digital otp r mà lại hiện chx đăng ký"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "561764db-6a02-4c14-804c-086904789fb0",
+   "bank": "MB Bank",
+   "text": "Ứng dụng tốt nhưng dạo gần đây hệ đều hành chạy rất chậm đăng nhập chờ load rất lâu"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "559ce149-8b07-4587-a206-f112320f5b33",
+   "bank": "Techcombank",
+   "text": "nhanh. tiện"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "99bb609a-cc52-4745-b2eb-8a436b8c797a",
+   "bank": "Techcombank",
+   "text": "tot 10d"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "d83a2b04-e1d4-4e07-a880-e3d480c2cf72",
+   "bank": "BIDV",
+   "text": "Rắc rối, phức tạp đăng nhập bidv trên máy khác không được"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "07c3c7a3-46aa-4924-ba7e-d6355f2cab00",
+   "bank": "VietinBank",
+   "text": "Rất nhiều điều thú vị"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "d4bebe33-ace4-4b1c-a2f0-c3872acc21dc",
+   "bank": "Vietcombank",
+   "text": "nhiều khi chuyển khoản bên mình trừ mà bên kia không nhận được tiền, mất oan tiền suốt, tiền chứ có phải lá mít đâu.Công sức người ta bỏ ra h chuyển khoản đi lại mất tiền, còn không có chính sách hoàn tiền do vấn đề đó nữa"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "802897c6-8aa5-4fb7-92f9-903c03e88e9d",
+   "bank": "MB Bank",
+   "text": "Sao k làm được otp vậy ạ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "8e3baac4-e657-49fa-b497-9f03f71b263c",
+   "bank": "BIDV",
+   "text": "Ap báo lỗi hai ngày ko đăng nhập dc chưa thấy ngân hàng nào kém như vậy"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "876c0912-3dd6-4a04-8305-f68932691145",
+   "bank": "Techcombank",
+   "text": "rất hài lòng rất tốt dịch vụ nhanh, dễ sử dụng"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "5e75bd85-4c2f-46b7-bb8c-af78fbd00a41",
+   "bank": "Agribank",
+   "text": "Ứng dụng dùng được 1 thời gian ngắn lại bắt cập nhật rất bất tiện"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "ec268b42-00bd-4f26-a475-1444f4e6b231",
+   "bank": "BIDV",
+   "text": "bảo mật cao khá tốt"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "9d646a81-019c-4025-a658-27ffa7fcc678",
+   "bank": "BIDV",
+   "text": "cùng quan điểm áp chán"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "361beb54-167c-42f9-bc9e-ddb6e46ea2ac",
+   "bank": "BIDV",
+   "text": "App gì lag quá"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "5afaa8be-2cf1-428d-babc-c094e7dd7114",
+   "bank": "Vietcombank",
+   "text": "sao mình không vào được app vcb vậy"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "59a2ed06-2475-418e-a576-11343ef4e422",
+   "bank": "TNEX",
+   "text": "vô ko đc"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "4d4647ef-4740-41e6-8111-1714dfd5e89d",
+   "bank": "Liobank",
+   "text": "ứng dung yếu quá dang nhap k dc thi lam gi ai sài"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "ab8e4ece-3c08-4d6d-b483-a9840e1f5fc2",
+   "bank": "TNEX",
+   "text": "app tệ nhất trong các app Ngân Hàng... Đóng trước hạn 3 ngày mà báo trễ hạn. Gọi tổng đài bảo thiếu 355 đồng nữa mới ghi nhận trong khi không có thông báo nhắc nợ. Lãi cao 58%. Khuyên mọi người cân nhắc. Vay thì dễ giải ngân nhanh, mà trả rất mệt mỏi."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "8367390e-0135-4ebb-b46b-b4368ce89a10",
+   "bank": "VietinBank",
+   "text": "bị lỗi hơi nhiều nhưng được cái uy tín"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "2922eef9-6963-4cb8-9267-7903a9fae06f",
+   "bank": "MB Bank",
+   "text": "lag nha, load hơi lâu, nma chữ rất đẹp, giao diện trông ok, ai mà hay vội chuyển tiền thì đừng tải tại vì dễ ném đth lắm"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "363a7c4c-f10c-4114-9f41-65132ad7cb8f",
+   "bank": "Vietcombank",
+   "text": "sao tôi lại bị khóa số điện thoại trong khi chưa tạo được tài khoản cho hỏi làm vấn đền gì. có cách mở lại số điện tôi để đăng nhập vào tài khoản ko"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "2528071f-ffc5-4c92-be12-a868399811a5",
+   "bank": "BIDV",
+   "text": "máy ko root nhưng cứ thông báo máy root ko cho sử dụng trong khi sài các app ngân hàng khác thì vẫn bình thường nhảm nhí quá"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "59f17177-0f24-4e6c-9b8e-253ecc0655f9",
+   "bank": "Liobank",
+   "text": "Mình muốn hủy giao thẻ ad hỗ trợ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "9731fd21-6f82-4b7c-a53e-751df9b39825",
+   "bank": "Techcombank",
+   "text": "vô load hoài vậy?"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "8fa61964-222b-4c6d-9595-caae0153e11c",
+   "bank": "Agribank",
+   "text": "Mẹ ngân hàng j chuyển tiền cưa báo lỗi k chuyển đc ngân hàng rác vãi cả đái"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "a4539fd1-741d-4f74-9a80-84f181690bba",
+   "bank": "VietinBank",
+   "text": "cái đồ lửa đảo"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "fc93e50c-2d79-4598-a7de-f42f17980455",
+   "bank": "Vietcombank",
+   "text": "Kích hoạt lại ....không gửi mã otp...gửi bằng SMS mấy lần củng không được"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "7dca2c67-06bf-47e5-80f1-e531b1fcb8a1",
+   "bank": "MB Bank",
+   "text": "Công việc cá nhân không có thời gian đi ra quầy để mà cập nhật, mong app cho cập nhật online ở nhà sẽ tiện hơn, được vậy app lại có thêm điểm cộng từ nhiều người đấy ạ !!!!!"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "70fbb869-b390-4832-a575-fa31f9f0a7b7",
+   "bank": "Vietcombank",
+   "text": "Cập nhật xong thì không dùng được, bảo gửi mã OTP về sdt để xác thực mà không thấy gửi"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "9340e87c-3d3e-424a-93ef-b230070fda12",
+   "bank": "Vietcombank",
+   "text": "cái quần j z tr? Mấy ngày trc còn vô đc nay vô k đc lun 😠"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "facc7d0a-f898-485a-a845-23a40ac1f8f6",
+   "bank": "BIDV",
+   "text": "tại sao vào ngân hàng lại cứ bị văng vậy sửa lỗi đi"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "d4edf64f-cb2e-49ce-9ff9-e4a88a8a610c",
+   "bank": "Techcombank",
+   "text": "bi lỗi không vào áp được"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "efd1bd14-2ca6-44c6-833c-9129563a4975",
+   "bank": "MB Bank",
+   "text": "Không đăng ký được tài khoản mới! 10 lần đều thông tin xác minh k hợp lệ. Điên thế............"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "0b18141e-a559-4add-9094-339efca87f0b",
+   "bank": "Vietcombank",
+   "text": "App NH rễ tạo sử dụng miễn phí giao diện đẹp tuyệt vời 👍"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "c1f15476-b071-4dbb-afff-0c30792aaa56",
+   "bank": "Agribank",
+   "text": "Đăng nhập toàn sự cố"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "c254e4a8-3838-4036-9c97-f22c275a60bc",
+   "bank": "Vietcombank",
+   "text": "bị lỗi quá vô ko đc"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "cb6e5b39-7402-4310-8c65-bf655fa57385",
+   "bank": "BIDV",
+   "text": "Quá chán. Đăng nhập mãi mà ko được"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "df894243-4097-4deb-a099-1864f3e587de",
+   "bank": "BIDV",
+   "text": "sao dạo này app hay bị lỗi, vô không được giao diện ứng dụng và chỉ hiển thị nền trắng, đang giao dịch thì lại bị lỗi, rất bực, đã phải cài đặt lại nhiều lần."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "787c708e-bd41-41fb-bed6-614cf00d5cd6",
+   "bank": "Vietcombank",
+   "text": "báo cập nhật ngay mà lên thì k cập nhật đc"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "4b329f6a-3611-4d3b-948a-b7c385998172",
+   "bank": "VietinBank",
+   "text": "thuế gì cả phi vật lý, vật lý cỡ trên 170k/năm chưa kể phí bảo hiểm."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "82143d19-8f90-48e6-8f7d-d4acd67f54b0",
+   "bank": "BIDV",
+   "text": "Gỡ cài đặt rồi mà ko cập nhật đc"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "f4817d0c-a927-4be0-838f-d6566390112f",
+   "bank": "Agribank",
+   "text": "Cấp nhất gì tr"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "94ed5f2e-6ed4-4a67-9d20-731347338fcd",
+   "bank": "BIDV",
+   "text": "Em xin đóng góp ý kiến nhỏ. Vì lợi ích chung của toàn xã hội mọi người đừng tin hay nghe từ 1 phía cũng đừng vội mà đánh giá app 1 sao. Em không nói ai xấu ai tốt nhưng lỡ có 1 2 thành phần xấu thì nó ảnh hưởng lắm ạ vì nếu muốn làm 1 chuyện xấu thì người đó về mọi mặt sẽ hơn người dân rất nhiều nên sẽ dễ lôi kéo về phía họ. Em cũng là 1 trong số đó, em không đổ lỗi cho ai hết nhưng e chỉ thắc mắc là tại sao cccd của em trong 1 lúc lại không tạo đuược bất kỳ ngân hàng nào."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "0c261f41-c69a-4079-9488-8a79e451d5ec",
+   "bank": "MB Bank",
+   "text": "Ok nhung hơi chậm mot chuc"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "3fd4a952-bec5-4f2c-a949-5e356f8a94a0",
+   "bank": "MB Bank",
+   "text": "mong cập nhật càng bảo mật tiêu chuẩn của Quân đội. sẽ đồng hành lâu dài"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "7a0baf06-faba-4aeb-b1c8-97efe09fef4b",
+   "bank": "BIDV",
+   "text": "Sau khi cập nhật app 2 lần gần đây nhất là tuần trước và hôm 17/3 thì app k báo tiền vào tiền ra luôn. Mong sớm khắc phục."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "981cc5e0-609b-4801-a295-34dc20576197",
+   "bank": "Cake",
+   "text": "Tiện lợi. Nhanh chóng"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "0e50dade-f10c-4c99-8b59-65f26e751677",
+   "bank": "MB Bank",
+   "text": "Không truy vấn được lịch sử giao lịch. Vui lòng khắc phục sớm."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "eda0dc91-4d82-4da5-ba83-195c3338eb9e",
+   "bank": "MB Bank",
+   "text": "Kém hơn so với các ứng dụng ngân hàng khác Hay bị đơ không ck đc"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "436f56a5-a91f-4195-8062-358f7f5f5ca8",
+   "bank": "BIDV",
+   "text": "D.m ngân hàng lol gì ck đi trừ tiền rồi mà 5 ngày ko nhận được tiền cũng ko hoàn trả. Ngân hàng rách"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "e1fa0776-91da-4be1-9c5a-b9450170728c",
+   "bank": "BIDV",
+   "text": "app lag vô là văng giờ k chuyển tiền được"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "ad9e1250-616e-41fe-9a56-fe3a18e15566",
+   "bank": "BIDV",
+   "text": "Bắt cập nhật bắt đổi mk đổi xong vào mất hết danh bạ.. Chúng m đùa t à?"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "22f7369c-812b-427c-88d7-e44e0c4e277a",
+   "bank": "MB Bank",
+   "text": "binh thươngg"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "bcf3c162-5967-49e7-8adc-e0fc780c989e",
+   "bank": "Techcombank",
+   "text": "1 Tuần có đến 3 ngày App quay vòng vòng không đăng nhập được."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "25491001-ab36-4eec-b611-6db376cfd2a6",
+   "bank": "Cake",
+   "text": "đăng ký hoài mà có cho vay ý dau"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "10ec3754-5ab6-4709-9644-4a0a29944e77",
+   "bank": "BIDV",
+   "text": "Xin hãy hướng dẫn tôi cách fix lỗi: \"Ứng dụng không thể được sử dụng trên thiết bị debug\"."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "daaf65b6-87a5-4d1c-9490-aecd7ccd927c",
+   "bank": "BIDV",
+   "text": "tôi dủng đc khá lâu rồi mà chưa thấy có lỗi đăng nhập hay chậm gì cả vì thế tôi cho 5 sao"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "57f19e6f-e4b8-4319-8667-7a09eba2d916",
+   "bank": "Agribank",
+   "text": "ngân hàng không ok ít nào"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "4379eda9-0598-4b3e-aba8-fbc8d9636170",
+   "bank": "Agribank",
+   "text": "Cần nâng cấp giao diện thuận tiện hơn"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "9a2ec1c9-84b2-4faa-9211-a4e7ad920a33",
+   "bank": "Techcombank",
+   "text": "chuyển nhiều nên sác thực dấu vân tay hoặc khuôn mặt cho an toàn ạ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "861a3658-019c-46b5-8a48-740d0f6bf402",
+   "bank": "MB Bank",
+   "text": "chuyển tiền thành công có lịch sự cộng mà số dư không thấy cộng"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "660677f8-4d33-46d4-972e-ba7a7101b8e9",
+   "bank": "VietinBank",
+   "text": "App như Iồn ấy hở cái là mất tí tiền vì khoản kặc . Ae nên né app này ra. App này chỉ hợp với bọn giàu có nhất thôi."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "f49f8bf4-7fe4-49f2-8b3a-5c41621f5f3e",
+   "bank": "MB Bank",
+   "text": "Từ lúc Cập nhật sinh trắc học x đến nay đăng nhập vân tay bị lỗi k cho đăng nhập"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "45bff387-e27d-4f58-877d-dba5f9668e4f",
+   "bank": "MB Bank",
+   "text": "cần thêm tính năng đổi mật khẩu bằng chụp căn cước t bị mất sim và ko nhớ mk tận bh vẫn ko lấy được tài khoản mb vì ko có sim"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "68322165-7308-4db9-bea7-3a69f18ed8b9",
+   "bank": "BIDV",
+   "text": "BIDV SMARTBANKING VƯƠN TỚI ĐỈNH CAO"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "0c29516d-0076-4eeb-8150-39342283b8e0",
+   "bank": "Techcombank",
+   "text": "bữa nay sao không đăng nhập vô được, làm mất hết 1ngay đi làm, chắc bỏ app này luôn ."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "3bd8c937-c409-4840-acac-724a9b1f8e7a",
+   "bank": "Vietcombank",
+   "text": "tot thích"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "0c9221d3-56cb-4800-8729-1ec96acca5e9",
+   "bank": "Vietcombank",
+   "text": "Cuối cùng Vietcombank đã lắng nghe khách hàng. Bây giờ khách hàng có thể lập kế hoạch vhi tiêu rõ ràng trên app Vietcombank. Mọi người hãy dùng Vietcombank làm tài khoản thu chi hằng ngày, trên app đã có sẵn mục quản lý tài chính. Đỡ phải ghi ra giấy. Mỗi tháng chỉ cần chụp ảnh màn hình lại là thành một hóa đơn thu chi trong tháng. Cảm ơn VCB đã lắng nghe và đã cải thiện app."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "9906ffce-7d88-4e97-9898-c7c87f894d32",
+   "bank": "Techcombank",
+   "text": "app ổn, dùng mượt mà, nhưng trong khâu chuyển tiền thì thường hay gặp vấn đề lỗi. với người khác thì không biết, nhưng với tôi, nhất là buổi tối, tôi không bao giờ có thể nhận luôn tiền, hoặc 5-6p sau là có tiền mà phải chờ tới tận sáng hôm sau mới nhận được (trong khi bạn tôi vẫn có thể nhận luôn). mong app có thể xem xét, thank you."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "fec8ad63-e366-4d3c-b09e-9bb09f6bd148",
+   "bank": "BIDV",
+   "text": "App như lol, các bank khác thì cho đăng nhập trên thiết bị khác có NFC để xác minh đc, còn cái app của chuối này lại éo cho."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "58d02e29-9d85-44dc-b4f7-4d62cefd26dd",
+   "bank": "MB Bank",
+   "text": "làm gì mà giao dịch gián đoạn liên tục vậy ta"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "704f3931-ca00-4061-816d-57dcc2bd48e4",
+   "bank": "MB Bank",
+   "text": "reset lại máy k lấy lại đc mã otp .lại còn phải trên máy iPhone mới đc. chuyển ngân hàng khác"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "17f64f58-41ea-48eb-baf3-41597a531f0a",
+   "bank": "MB Bank",
+   "text": "chuyển tiền rất nhânh"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "03f9566b-6436-43c3-b0b4-bba00ece2a5d",
+   "bank": "Vietcombank",
+   "text": ":)) từ ngày app cập nhật phiên bản mới dùng ngu ko tả được, càng cập nhập càng thấy bất tiện"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "1a073c14-d744-4b89-adc7-7d02e34c75ba",
+   "bank": "Techcombank",
+   "text": "tôi mở app rà sao kê, giao dịch để làm thu chi mà cứ một hồi lại hết hạn đăng nhập bắt đăng nhập lại liên tục dù đang thao tác."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "eec65521-5f5a-404f-8d7a-83e40e2219c3",
+   "bank": "BIDV",
+   "text": "Ngân hàng như b***"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "b9468546-812f-4f47-aa34-6dcb19f24939",
+   "bank": "Vietcombank",
+   "text": "Rảnh háng quá hả mà cập nhật.bản cập nhật mới như cc 1* về chỗ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "e99a1341-9a93-4f1b-b030-2a1c60303ad8",
+   "bank": "Agribank",
+   "text": "Nhập mật khẩu đúng nhưng không đăng nhập ap"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "3e5c550e-34a0-400f-839b-b5a46a786c57",
+   "bank": "BIDV",
+   "text": "Như quần què, không cho đổi mật khẩu cũng không đc dùng mật khẩu ứng dụng gửi. Cập nhật với bảo mật cho cố vô ứng dụng éo chạy nổi. Không thể sử dụng mà còn bị trừ tiền phí thật buồn cười quá"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "beb8589f-bd89-4355-a922-d420e5eb3e32",
+   "bank": "MB Bank",
+   "text": "Chuyển tiền ko nhận đc"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "b9c5538b-1e03-4dee-b0fe-72ce1d3102ac",
+   "bank": "Cake",
+   "text": "ngân hàng qq tối ngày bắt cập nhật"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "872c71eb-2a2d-4fc3-84a9-baf1a4fe564a",
+   "bank": "Techcombank",
+   "text": "thẻ tín dụng trừ tiền giao dịch đặc biệt hết sức vô lý."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "309b989e-1a64-44af-a4a0-6aa4d321a6fe",
+   "bank": "MB Bank",
+   "text": "Rất bực đăng kí xong k chuyển đc tiền màn hình còn trắng tinh"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "cd8d18a7-e974-4977-a296-e32c7a24c87e",
+   "bank": "MB Bank",
+   "text": "K lập đc otp"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "0963111e-ed32-4994-ab79-ddfb5d0f28eb",
+   "bank": "Vietcombank",
+   "text": "app lỗi🥲 mn xóa tải lại là được nha"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "aac4461b-3da8-4dd8-928c-556b4ee1cfe8",
+   "bank": "BIDV",
+   "text": "sử dụng chuyển tiền rất nhanh"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "a234775e-c713-4cb1-aeb5-72d353e33711",
+   "bank": "BIDV",
+   "text": "Làm trắc sinh học qúa khó app c ỗn định"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "4a73ad57-fc71-4e8e-8061-f917cbf7bb06",
+   "bank": "Techcombank",
+   "text": "tk nhận được tiền thì k báo. toàn báo quảng cáo techcombank. mong tech fix lại"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "b3f6a3a2-8973-43c2-b7a4-d74911daf856",
+   "bank": "Techcombank",
+   "text": "k rút tiền dù số dư còn vẫn bi báo k đủ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "f77030c3-ff3c-4d25-988e-ca9fc168cd73",
+   "bank": "BIDV",
+   "text": "Ứng dụng good"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "f5a975bb-1d93-473a-a42a-5e0b47412873",
+   "bank": "BIDV",
+   "text": "App qua đỉnh đổi dt xác thực khuôn mặt chục lần vẫn không đúng😂"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "75ef1a00-81f7-42be-922d-89aab65ec993",
+   "bank": "MB Bank",
+   "text": "Tài khoản mới thì xác thực dig otp kiểu gì, app sài chán quá"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "25178828-e827-42c9-85f3-48dc25eb2f70",
+   "bank": "VietinBank",
+   "text": "Ô kô kọ v ko h nó kô kô kj kộ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "1102b267-3935-4179-8e4e-cceb074b8921",
+   "bank": "MB Bank",
+   "text": "suốt ngày bắt cập nhật. Mỗi lần cập nhật thì nặng thêm, chạy chậm."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "09178195-a9b9-4377-88d2-4d7ceaa9e497",
+   "bank": "MB Bank",
+   "text": "giờ mất số điện thoại không biết phải làm sao"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "6062d6db-b9a4-478a-84c6-5a62539bf25f",
+   "bank": "Techcombank",
+   "text": "Tênđăngnhậpđúng,mật khẩu đúng màbáolỗi hoài..."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "5c495ae1-044c-4311-8d73-56d312436f85",
+   "bank": "Cake",
+   "text": "cho thấy số dư"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "660c8ec9-716f-47cd-9865-af2af6cd1a1c",
+   "bank": "Vietcombank",
+   "text": "Sau một thời gian sử dụng app thấy rất ổn, tiện lợi, nhanh"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "2749b4ad-ec50-43b3-bfe4-9b7fcc02de18",
+   "bank": "VietinBank",
+   "text": "Ios thì ok nhưng android bị kén , haiz hên có 2 3 cái máy chứ app là kén thiết bị quá đang sài ngon cái kh vào đc xoá đi tải lại vào đc r nhập otp báo lỗi . Lại phải tải bên tablet android khác thì lại sd ok ??? Đề nghị máy anh dev kh phân biệt đối xử máy xách tay - 9 hãng 😏"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "6692272a-0f88-4d57-91ca-bc8cdc0c650b",
+   "bank": "VietinBank",
+   "text": "App như lozz mua data trừ tiền mà đ cộng data, gửi mail phản hồi thì rep toàn cl gì không dmmmmm app cac"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "e1096476-38c5-4bd1-8a99-d8fc66c34a4c",
+   "bank": "MB Bank",
+   "text": "app rất tốt trừ 1 cái khi vào load vô cùng lâu những lúc gấp rất khó chịu, vô cùng khó chịu, đã đổi nhiều mấy và tất cả đều vậy vấn đề ko p do máy thực sự rất khó chịu ạ ngày trước rất nhanh lưng giờ load rất lâu vô cùng khó chịu trong khi mạng rất tốt"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "ceb8da0d-9c3f-4af7-bc1a-cdc114a6ab53",
+   "bank": "BIDV",
+   "text": "Nên bắt buộc đăng nhập mới cho xem thông báo biến động số dư"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "31ae76ac-0860-4846-95f3-0e71eee8580f",
+   "bank": "Techcombank",
+   "text": "Từ ngày nâp cấp bảo trì xong quá lang ko làm được gì luôn"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "5e040e14-01dd-4e06-b684-8b3648efc060",
+   "bank": "Liobank",
+   "text": "quá tệ , load quá chậm , muốn cài đặt lại mật khẩu hay mã pin rất phức tạp"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "939888b9-e1eb-4b52-b536-22736a1ba43d",
+   "bank": "Vietcombank",
+   "text": "sáng giờ app bị lỗi không đăng nhập được"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "43d53bcd-a2cc-493b-866e-26b40cd384c3",
+   "bank": "MB Bank",
+   "text": "dùng ngân hàng quân đội nên tính bảo mật cao và ổn định, mng nên dùng nha."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "be72d44b-47d2-4e5f-a63b-d989e40647ec",
+   "bank": "Liobank",
+   "text": "cho mình hỏi là thẻ có cứng mình phải đi nhận hay là có ship ạ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "4885cca9-627a-46b3-92e4-acf0822d2740",
+   "bank": "TNEX",
+   "text": "Đóng tiền không trễ tháng nào duy nhất tháng này trễ có 3 ngày thì khóa luôn hạn mức không cho vay được liên hệ qua fb thì bảo chờ chờ cho đã không thấy 1 cuộc gọi nói chung là tnex xử lý quá tệ😒"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "76a3e73d-f30c-4321-bcf8-f52505d407a7",
+   "bank": "MB Bank",
+   "text": "mình đang dùng S24, không hiểu sao thông báo trừ tiền không hiện pop up, chỉ hiện vs thông báo quảng cáo"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "632e44e0-ca27-4c66-959c-bdef2e85bcf9",
+   "bank": "MB Bank",
+   "text": "App giao diện xấu"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "66010297-c5d1-4413-b1a9-c646a9cd53ff",
+   "bank": "Vietcombank",
+   "text": "Tôi không hiểu năm nay tôi có 78 tuổi nên không hiểu được."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Trung tính"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "ed599365-a67c-4c78-80e8-bab758573188",
+   "bank": "Techcombank",
+   "text": "Đăng nhập rất chậm đặc biệt buổi tối. load mãi không vào thanh toán được. Trong khi vào Shinhan rất nhanh"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "3564ccbe-4fa1-481c-9bd7-a1972a21a88d",
+   "bank": "MB Bank",
+   "text": "tốt bảo mật an toàn rất thích"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "5cfc9eef-c340-4676-be34-c765093da226",
+   "bank": "TNEX",
+   "text": "K đổi đc số điện thoại .bắt qua tận nơi để khóa tài khoản. Ngta ở xa thì sao qua mà làm vc đc .muốn đổi số hay khóa tài khoản để mở số chính chủ mà phải bắt qua tận nơi làm việc .quá tệ"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "4a23db53-a988-4ed7-969c-b3af9d90d310",
+   "bank": "Techcombank",
+   "text": "lúc nào cx cập nhật ht , thử nghiệm lắm vcl"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "60a2140c-c363-4435-97b7-b061435ea62f",
+   "bank": "MB Bank",
+   "text": "sao tự nhiên mình lại bị cảnh báo ứng du gj giả mạo nhỉ.30/10/2026"
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tiêu cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "review_id": "e45087b4-3a03-4717-9db3-b4ca8ae3a422",
+   "bank": "MB Bank",
+   "text": "ok tot nhanh nhen."
+  },
+  "predictions": [
+   {
+    "model_version": "lan2",
+    "result": [
+     {
+      "from_name": "sentiment",
+      "to_name": "text",
+      "type": "choices",
+      "value": {
+       "choices": [
+        "Tích cực"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+]
