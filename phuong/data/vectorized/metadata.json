@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "embedding_dim": 100,
+  "fasttext_epochs": 20,
+  "fasttext_buckets": 100000,
+  "max_sequence_length": 30,
+  "tfidf_vocabulary_size": 20165,
+  "sequence_vocabulary_size": 20165,
+  "splits": {
+    "train": {
+      "rows": 38268,
+      "weighted_feature_shape": [
+        38268,
+        100
+      ],
+      "sequence_shape": [
+        38268,
+        30
+      ]
+    },
+    "validation": {
+      "rows": 4784,
+      "weighted_feature_shape": [
+        4784,
+        100
+      ],
+      "sequence_shape": [
+        4784,
+        30
+      ]
+    },
+    "test": {
+      "rows": 4784,
+      "weighted_feature_shape": [
+        4784,
+        100
+      ],
+      "sequence_shape": [
+        4784,
+        30
+      ]
+    }
+  }
+}
