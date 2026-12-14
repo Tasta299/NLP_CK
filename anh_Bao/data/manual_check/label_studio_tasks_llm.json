@@ -1057,30 +1057,6 @@
  },
  {
   "data": {
-   "review_id": "98bdfda9-391e-4ff2-b280-5b215a6f7888",
-   "bank": "Agribank",
-   "text": "Quá tuyệt vời..."
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
    "review_id": "2a2529fe-bcf1-43b6-8fe7-186aa421739c",
    "bank": "Agribank",
    "text": "Cập nhật khuôn mặt để xác thực mà quét 10 lần mới dc 1 lần nhận ảnh thành công. Mà quét thành công xong thì app báo hết hạn phiên đăng nhập. Yêu cầu update fix lỗi đi"
@@ -1960,30 +1936,6 @@
       "value": {
        "choices": [
         "Tiêu cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
-   "review_id": "cfd24236-38cd-40f6-806f-49632a0e8b03",
-   "bank": "Agribank",
-   "text": "Nhanh gọn lẹ."
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
        ]
       }
      }
@@ -4372,30 +4324,6 @@
    "review_id": "db30f015-a5a1-4889-8989-973e0034fb12",
    "bank": "BIDV",
    "text": "Chuyển tiền thanh toán rất tiện lợi, nhanh chóng"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
-   "review_id": "a03f89ec-5c49-46b4-a549-686e5c43dc76",
-   "bank": "BIDV",
-   "text": "Hữu ích ,nhanh chóng"
   },
   "predictions": [
    {
@@ -7465,30 +7393,6 @@
  },
  {
   "data": {
-   "review_id": "a820d351-d3f8-43cd-838f-f40413c196e1",
-   "bank": "BIDV",
-   "text": "tạm được ."
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Trung tính"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
    "review_id": "29a4e09c-b878-41b3-9c40-9a17822da9c3",
    "bank": "BIDV",
    "text": "tôi sử dụng ngân hàng Vietcombank mà sao muốn chuyển tiền phải tải áp này"
@@ -7936,30 +7840,6 @@
       "value": {
        "choices": [
         "Tiêu cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
-   "review_id": "a307c78b-23d2-4c19-ac0d-ef8db8985377",
-   "bank": "BIDV",
-   "text": "Rất nhanh.dễ sử dụng"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
        ]
       }
      }
@@ -8452,30 +8332,6 @@
    "review_id": "5acaf4f8-2233-4a8e-a710-6ac9689c4067",
    "bank": "BIDV",
    "text": "Tôi cảm thấy rất tiện dụng khi sử dụng dịch vụ tại BIDV. Ứng dụng BIDV Smartbanking có tốc độ xử lý mượt mà, tích hợp vô vàn tiện ích sinh thái, giảm thiểu thời gian phải ra chi nhánh."
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
-   "review_id": "45833be0-8119-42dc-84c8-1277a190f190",
-   "bank": "BIDV",
-   "text": "nhân viên nhiệt tình ."
   },
   "predictions": [
    {
@@ -9793,54 +9649,6 @@
  },
  {
   "data": {
-   "review_id": "0ee9fcd9-4919-4a51-8712-65aedfbb8672",
-   "bank": "Cake",
-   "text": "App Good!!!!"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
-   "review_id": "887a9d84-7814-43ca-8f48-80d26b03fcb1",
-   "bank": "Cake",
-   "text": "thật tuyệt !"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
    "review_id": "b4e294e5-0d20-49b6-a204-99e9b2a2d8a4",
    "bank": "Cake",
    "text": "thanh toán khoản vay như nào ạ"
@@ -10372,30 +10180,6 @@
    "review_id": "26368b7b-992d-4980-b092-1492c69d69b1",
    "bank": "Cake",
    "text": "rất hài lòng tải KVAY nhận khoản vay ưu đãi"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
-   "review_id": "28573a1b-ab17-46e2-afd3-4e2c0a175f86",
-   "bank": "Cake",
-   "text": "rất nhanh rất hài lòng"
   },
   "predictions": [
    {
@@ -10969,30 +10753,6 @@
  },
  {
   "data": {
-   "review_id": "41461923-3fff-47ba-a750-e7736fc14151",
-   "bank": "Liobank",
-   "text": "Good bạn - vào trang (W E B) Vay9. C0M lấy 7tr liền"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tiêu cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
    "review_id": "d775dfe9-80a3-4a3a-b335-29d5c16db5c6",
    "bank": "Liobank",
    "text": "Chả giống quảng cáo. Qc thì mở thẻ cấp hạn mức. Mở xong lại phải nạp tiền vào xài mới có hạn mức"
@@ -11188,30 +10948,6 @@
    "review_id": "e2d880cb-baec-4c18-bf80-131bade5b7af",
    "bank": "Liobank",
    "text": "ko cho hạn mức tín dụng. ko làm được gì cả"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tiêu cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
-   "review_id": "2ea2acaf-83e5-4e72-aaf7-8ee857600f08",
-   "bank": "Liobank",
-   "text": "quá dở tệ"
   },
   "predictions": [
    {
@@ -17737,30 +17473,6 @@
  },
  {
   "data": {
-   "review_id": "5e3c7e87-4e2a-4171-85ad-f57fb2d88e94",
-   "bank": "MB Bank",
-   "text": "rất tốt và tiện lợi.."
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
    "review_id": "402053b0-8741-423c-aec9-4c8dab08fe29",
    "bank": "MB Bank",
    "text": "ngân hàng quân đội mà load ko nổi, cần ck vô ko đc, kiểu này lúc cần gấp chắc chết"
@@ -21025,30 +20737,6 @@
  },
  {
   "data": {
-   "review_id": "9a842747-fa65-49f3-865e-1e0e98b73c90",
-   "bank": "TNEX",
-   "text": "Tuyệt vời, nhanh chóng"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
    "review_id": "24856a77-1d8c-4aed-8f38-06fed6582206",
    "bank": "TNEX",
    "text": "Mẹ vay 2 lần rồi thanh toán đủ ko trễ hẹn deo cho duyệt vay lần 3 làm vậy sao giữ đc khách"
@@ -22369,30 +22057,6 @@
  },
  {
   "data": {
-   "review_id": "ba80036e-62f6-4441-b57e-6de1d676f55a",
-   "bank": "Techcombank",
-   "text": "rất ok nhanh gọn lẹ"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
    "review_id": "9737acf3-f97f-4041-89a8-bf317e6d7e47",
    "bank": "Techcombank",
    "text": "Giao diện khi vuốt xuống thì chậm ( lag ) ! Máy đang sử dụng Xiaomi 13 ."
@@ -22972,30 +22636,6 @@
    "review_id": "53dd2149-b74a-4e3a-b810-7968d31b1c86",
    "bank": "Techcombank",
    "text": "Cảm ơn Techcombank đã tài trợ cho ctr ATVNCG ❤️"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
-   "review_id": "fd32be39-6399-43d6-b1ab-c515970d319a",
-   "bank": "Techcombank",
-   "text": "rất ok .."
   },
   "predictions": [
    {
@@ -25273,30 +24913,6 @@
  },
  {
   "data": {
-   "review_id": "559ce149-8b07-4587-a206-f112320f5b33",
-   "bank": "Techcombank",
-   "text": "nhanh. tiện"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
    "review_id": "f27fde4b-9f8a-4491-9e1d-5b86f044e13b",
    "bank": "Techcombank",
    "text": "lúc cần chuyển tiền là app lag."
@@ -26377,30 +25993,6 @@
  },
  {
   "data": {
-   "review_id": "997cdab4-c990-4c30-a552-aa9dc96ea003",
-   "bank": "Techcombank",
-   "text": "ok nhanh tiện lợi"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
    "review_id": "9b53727f-35cd-40a2-a0f6-48a1326f8201",
    "bank": "Techcombank",
    "text": "sau thiết bị không tương thích, vậy giờ phải đổi điện thoại mới sài được hả"
@@ -26536,30 +26128,6 @@
       "value": {
        "choices": [
         "Tiêu cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
-   "review_id": "63a48606-7e51-4864-af8a-c0ef68677a62",
-   "bank": "Techcombank",
-   "text": "Đang cần tìm thêm chương trình để làm thì thử TinChac nha, tải về đăng ký rồi xem hướng dẫn, lựa cái phù hợp với khả năng của mình."
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
        ]
       }
      }
@@ -29211,7 +28779,7 @@
   "data": {
    "review_id": "3a8c57d9-8bf8-4b6a-b274-9a6bf5b62234",
    "bank": "Vietcombank",
-   "text": ":⁠-⁠|:⁠-⁠P}⁠:⁠‑⁠)(⁠+⁠_. r,, A Azz"
+   "text": ":⁠-⁠|:⁠-⁠P}⁠:⁠‐⁠)(⁠+⁠_. r,, A Azz"
   },
   "predictions": [
    {
@@ -33721,30 +33289,6 @@
  },
  {
   "data": {
-   "review_id": "846e1b7c-1ecd-4cad-a4d6-09d1dd82b590",
-   "bank": "VietinBank",
-   "text": "LOAN33 . C0M nơi vay 9 triệu dễ dàng"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Trung tính"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
    "review_id": "82d9d05c-1652-4157-9d4c-a41bea50b9c8",
    "bank": "VietinBank",
    "text": "Đăng kí sinh trắc học nhiều lần vẫn không được, rồi lấy máy khác làm thì lại nói thiết bị không phù hợp ,app tệ nhất từng dùng"
@@ -33760,30 +33304,6 @@
       "value": {
        "choices": [
         "Tiêu cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
-   "review_id": "66c88b87-4985-44a2-af74-6c88e03ba51c",
-   "bank": "VietinBank",
-   "text": "Ok đc ;))"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
        ]
       }
      }
@@ -34225,30 +33745,6 @@
  },
  {
   "data": {
-   "review_id": "67d06229-1e61-4a21-8d08-75c65d91d103",
-   "bank": "VietinBank",
-   "text": "Hiện cần vốn thì vào 𝐕𝐚𝐲𝐓𝐨𝐭𝐍𝐡𝐚𝐭 nhé, nhận 8tr dễ. Do mình đang thiếu số, đúng nghĩa là ( vay tốt nhất ) thời điểm này luôn. Về app này, trước dùng rất ổn rất ít khi lỗi. Nhưng buổi chiều hôm nay bắt đầu vào không được. Đang mua đồ thanh toán chờ gần 10 phút không vào được, rất ngại và khó xử. Đã thử từ 4g đến hơn 3 nguồn mạng khác nhau vẫn không được"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tiêu cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
    "review_id": "def16dcc-f29f-4817-ab96-f4a692661ea5",
    "bank": "VietinBank",
    "text": "không vào app .không thành toán được .nhiều khi xấu hổ vì thành toán chậm.2025 mà đơ ."
@@ -34600,30 +34096,6 @@
       "value": {
        "choices": [
         "Tiêu cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
-   "review_id": "9e1fb499-12fb-44aa-a92f-db19dc178464",
-   "bank": "VietinBank",
-   "text": "quá tuyệt vời ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐"
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
        ]
       }
      }
@@ -35377,30 +34849,6 @@
  },
  {
   "data": {
-   "review_id": "22736eb5-61df-4026-a419-a2bc2302209a",
-   "bank": "VietinBank",
-   "text": "OK OK."
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Tích cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
    "review_id": "2083a582-ff53-4243-9489-98c7d08c41f0",
    "bank": "VietinBank",
    "text": "Cảm ơn VietinBank đã lắng nghe và cung cấp giải pháp phù hợp. Hết hẳn spam tin nhắn mang nội dung quảng cáo."
@@ -35440,30 +34888,6 @@
       "value": {
        "choices": [
         "Tích cực"
-       ]
-      }
-     }
-    ]
-   }
-  ]
- },
- {
-  "data": {
-   "review_id": "3fd41309-dd8b-4510-9906-e8e3f8f8a1cd",
-   "bank": "VietinBank",
-   "text": "Lần đầu dùng K Vay mình cũng chỉ xem thử các mục trong app, sau có đợt kiếm thêm được khoảng 250k. Ai tò mò có thể tìm K Vay tải về xem, điều kiện từng chương trình có thể khác nhau."
-  },
-  "predictions": [
-   {
-    "model_version": "llm",
-    "result": [
-     {
-      "from_name": "sentiment",
-      "to_name": "text",
-      "type": "choices",
-      "value": {
-       "choices": [
-        "Trung tính"
        ]
       }
      }
