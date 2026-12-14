@@ -10,7 +10,6 @@ GOC = Path(__file__).resolve().parents[1]
 MC = GOC / "data/manual_check"
 LABELS = {"negative", "neutral", "positive"}
 LABEL_VI = {"negative": "Tiêu cực", "neutral": "Trung tính", "positive": "Tích cực"}
-STAR_TO_LABEL = {1: "negative", 2: "negative", 3: "neutral", 4: "positive", 5: "positive"}
 START_DATE = pd.Timestamp("2024-01-01")
 LATEST_FIRST_DATE = pd.Timestamp("2024-02-15")   # mỗi (ngân hàng × sao) phải lùi tới gần START_DATE
 
@@ -42,9 +41,8 @@ def test_raw(raw):
 
 def test_clean_and_schema(labeled, raw):
     clean = pd.read_csv(GOC / "data/interim/reviews_clean.csv.gz")
-    assert list(labeled.columns) == ["review_id", "bank", "bank_type", "star", "label", "label_model", "label_star",
-                                     "check_sample", "label_check", "content", "n_words", "review_date", "app_version",
-                                     "thumbs_up", "has_reply"]
+    assert list(labeled.columns) == ["review_id", "bank", "bank_type", "star", "label_llm", "content", "n_words",
+                                     "review_date", "app_version", "thumbs_up", "has_reply"]
     assert set(clean["review_id"]) == set(labeled["review_id"])
     assert labeled["review_id"].is_unique and set(labeled["review_id"]) <= set(raw["review_id"])
     assert (labeled["n_words"] >= 1).all()
@@ -52,27 +50,26 @@ def test_clean_and_schema(labeled, raw):
 
 
 def test_labels(labeled):
-    assert labeled["label"].notna().all() and set(labeled["label"]) == LABELS
-    assert (labeled["star"].map(STAR_TO_LABEL) == labeled["label_star"]).all()
+    assert labeled["label_llm"].notna().all() and set(labeled["label_llm"]) == LABELS
     llm = pd.read_csv(GOC / "data/labeled/llm_labels.csv.gz")
     assert set(llm["label_llm"]) <= LABELS and llm["model"].nunique() == 2
     assert set(labeled["review_id"]) <= set(llm["review_id"])
+    # nhãn cuối cùng = lượt 2 nếu có, không thì lượt 1
     lan1, lan2 = llm["model"].unique()
-    assert set(labeled["label_model"]) == {lan1, lan2}
     cuoi = (llm.drop_duplicates(["review_id", "model"], keep="last")
             .pivot(index="review_id", columns="model", values="label_llm"))
     cuoi = cuoi[lan2].fillna(cuoi[lan1])
-    assert (labeled.set_index("review_id")["label"] == cuoi.loc[labeled["review_id"]]).all()
+    assert (labeled.set_index("review_id")["label_llm"] == cuoi.loc[labeled["review_id"]]).all()
 
 
 def test_check_sample(labeled, tasks):
-    mau = labeled[labeled["check_sample"]]
     ids = [t["data"]["review_id"] for t in tasks]
     # bỏ trùng giữ một bản sao khác của vài nội dung trong mẫu, nên mẫu còn lại là phần giao
-    assert len(ids) == 1500 and set(mau["review_id"]) <= set(ids) and len(mau) >= 1450
-    assert labeled["label_check"].notna().sum() == len(mau) and set(mau["label_check"]) <= LABELS
+    mau = labeled[labeled["review_id"].isin(ids)]
+    assert len(ids) == 1500 and len(mau) >= 1450
+    assert set(pd.read_csv(MC / "content_labels.csv")["label_content"]) <= LABELS
     ls = json.loads((MC / "label_studio_tasks_llm.json").read_text(encoding="utf-8"))
-    nhan = mau.set_index("review_id")["label"].map(LABEL_VI)
+    nhan = mau.set_index("review_id")["label_llm"].map(LABEL_VI)
     assert len(ls) == len(mau)
     for t in ls:
         assert t["predictions"][0]["result"][0]["value"]["choices"][0] == nhan[t["data"]["review_id"]]
