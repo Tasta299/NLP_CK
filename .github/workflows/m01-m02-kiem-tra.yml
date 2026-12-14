@@ -33,21 +33,22 @@ jobs:
       - name: Lint (ruff)
         run: ruff check .
 
-      - name: Kiểm tra cú pháp script crawl và gán nhãn (không gọi lại trên CI)
-        run: python -m py_compile crawl_google_play.py label_llm.py
+      - name: Kiểm tra cú pháp bước 01 và 03 (không crawl, không gọi API trên CI)
+        run: python -m py_compile 01_crawl_google_play.py 03_gan_nhan_llm.py
 
       - name: Kiểm tra dữ liệu đã commit
         run: pytest tests -q
 
-      - name: Chạy lại notebook từ đầu đến cuối
+      - name: Chạy lại bước 02 và 04 theo thứ tự
         run: |
           python - <<'PY'
           import nbformat
           from nbclient import NotebookClient
-          nb = nbformat.read("02_gan_nhan_EDA.ipynb", as_version=4)
-          NotebookClient(nb, timeout=900, kernel_name="python3", resources={"metadata": {"path": "."}}).execute()
-          nbformat.write(nb, "02_gan_nhan_EDA.ipynb")
-          print("Notebook chạy lại thành công")
+          for ten in ["02_lam_sach.ipynb", "04_kiem_tra_nhan_eda.ipynb"]:
+              nb = nbformat.read(ten, as_version=4)
+              NotebookClient(nb, timeout=900, kernel_name="python3", resources={"metadata": {"path": "."}}).execute()
+              nbformat.write(nb, ten)
+              print(ten, "chạy lại thành công")
           PY
 
       - name: Dữ liệu phải tái tạo được y hệt sau khi chạy lại notebook
@@ -62,6 +63,7 @@ jobs:
         with:
           name: m01-m02-ket-qua
           path: |
-            anh_Bao/02_gan_nhan_EDA.ipynb
+            anh_Bao/02_lam_sach.ipynb
+            anh_Bao/04_kiem_tra_nhan_eda.ipynb
             anh_Bao/figures/
           retention-days: 14

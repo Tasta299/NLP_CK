@@ -1,4 +1,4 @@
-"""M02 - Gán nhãn cảm xúc cho toàn bộ đánh giá bằng LLM theo nội dung (không đưa số sao vào câu lệnh).
+"""Bước 03 (M02) - Gán nhãn cảm xúc cho toàn bộ đánh giá bằng LLM theo nội dung (không đưa số sao vào câu lệnh).
 
 Dùng Message Batches API (xử lý bất đồng bộ, chi phí bằng một nửa gọi thường).
 Khoá API đặt trong biến môi trường ANTHROPIC_API_KEY ở terminal, không ghi vào code hay repo.
@@ -6,10 +6,10 @@ Khoá API đặt trong biến môi trường ANTHROPIC_API_KEY ở terminal, kh�
 Lượt 1 (model nhỏ) gán mọi đánh giá. Lượt 2 (model lớn hơn) gán lại các đánh giá dễ sai:
 nhãn lượt 1 khác nhãn suy từ số sao, hoặc là neutral. Nhãn cuối cùng lấy lượt 2 nếu có.
 
-Chạy:  python label_llm.py [--limit 200]          lượt 1: gán phần còn thiếu
-       python label_llm.py --lan2 [--limit 200]   lượt 2: gán lại phần dễ sai
+Chạy:  python 03_gan_nhan_llm.py [--limit 200]          lượt 1: gán phần còn thiếu
+       python 03_gan_nhan_llm.py --lan2 [--limit 200]   lượt 2: gán lại phần dễ sai
        Chạy lại sẽ tiếp tục batch đang chờ hoặc gửi phần còn thiếu.
-Đầu vào: data/interim/reviews_clean.csv.gz (notebook 02 tạo)
+Đầu vào: data/interim/reviews_clean.csv.gz (bước 02_lam_sach.ipynb tạo)
 Đầu ra:  data/labeled/llm_labels.csv.gz (review_id, label_llm, model), mỗi lượt một dòng
 """
 

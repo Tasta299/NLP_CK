@@ -9,3 +9,6 @@ __pycache__/
 anh_Bao/data/labeled/_batch_dang_cho.json
 .env
 *.env
+anh_Bao/data/interim/
+anh_Bao/data/manual_check/
+anh_Bao/figures/

@@ -1,6 +1,6 @@
-"""M01 - Crawl toàn bộ đánh giá tiếng Việt từ START_DATE của 10 app ngân hàng trên Google Play.
+"""Bước 01 (M01) - Crawl toàn bộ đánh giá tiếng Việt từ START_DATE của 10 app ngân hàng trên Google Play.
 
-Chạy: python crawl_google_play.py        (--test: 1 ngân hàng, 300 đánh giá mỗi mức sao)
+Chạy: python 01_crawl_google_play.py        (--test: 1 ngân hàng, 300 đánh giá mỗi mức sao)
 Kết quả: data/raw/reviews_raw.csv.gz, data/raw/app_meta.csv
 """
 

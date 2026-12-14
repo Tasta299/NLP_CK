@@ -1,5 +1,3 @@
-import json
-import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import nbformat
@@ -7,9 +5,7 @@ import pandas as pd
 import pytest
 
 GOC = Path(__file__).resolve().parents[1]
-MC = GOC / "data/manual_check"
 LABELS = {"negative", "neutral", "positive"}
-LABEL_VI = {"negative": "Tiêu cực", "neutral": "Trung tính", "positive": "Tích cực"}
 START_DATE = pd.Timestamp("2024-01-01")
 LATEST_FIRST_DATE = pd.Timestamp("2024-02-15")   # mỗi (ngân hàng × sao) phải lùi tới gần START_DATE
 
@@ -24,11 +20,6 @@ def labeled():
     return pd.read_csv(GOC / "data/labeled/reviews_labeled.csv", parse_dates=["review_date"])
 
 
-@pytest.fixture(scope="module")
-def tasks():
-    return json.loads((MC / "label_studio_tasks.json").read_text(encoding="utf-8"))
-
-
 def test_raw(raw):
     assert raw["review_id"].is_unique
     assert not {"userName", "userImage"} & set(raw.columns)
@@ -40,10 +31,8 @@ def test_raw(raw):
 
 
 def test_clean_and_schema(labeled, raw):
-    clean = pd.read_csv(GOC / "data/interim/reviews_clean.csv.gz")
     assert list(labeled.columns) == ["review_id", "bank", "bank_type", "star", "label_llm", "content", "n_words",
                                      "review_date", "app_version", "thumbs_up", "has_reply"]
-    assert set(clean["review_id"]) == set(labeled["review_id"])
     assert labeled["review_id"].is_unique and set(labeled["review_id"]) <= set(raw["review_id"])
     assert (labeled["n_words"] >= 1).all()
     assert labeled["content"].str.lower().is_unique
@@ -62,23 +51,7 @@ def test_labels(labeled):
     assert (labeled.set_index("review_id")["label_llm"] == cuoi.loc[labeled["review_id"]]).all()
 
 
-def test_check_sample(labeled, tasks):
-    ids = [t["data"]["review_id"] for t in tasks]
-    # bỏ trùng giữ một bản sao khác của vài nội dung trong mẫu, nên mẫu còn lại là phần giao
-    mau = labeled[labeled["review_id"].isin(ids)]
-    assert len(ids) == 1500 and len(mau) >= 1450
-    assert set(pd.read_csv(MC / "content_labels.csv")["label_content"]) <= LABELS
-    ls = json.loads((MC / "label_studio_tasks_llm.json").read_text(encoding="utf-8"))
-    nhan = mau.set_index("review_id")["label_llm"].map(LABEL_VI)
-    assert len(ls) == len(mau)
-    for t in ls:
-        assert t["predictions"][0]["result"][0]["value"]["choices"][0] == nhan[t["data"]["review_id"]]
-    choices = ET.parse(MC / "label_studio_config.xml").getroot().find("Choices")
-    assert {c.get("value") for c in choices.findall("Choice")} == set(LABEL_VI.values())
-
-
-def test_notebook_and_figures():
-    nb = nbformat.read(GOC / "02_gan_nhan_EDA.ipynb", as_version=4)
+@pytest.mark.parametrize("ten", ["02_lam_sach.ipynb", "04_kiem_tra_nhan_eda.ipynb"])
+def test_notebook(ten):
+    nb = nbformat.read(GOC / ten, as_version=4)
     assert not [o for c in nb.cells if c.cell_type == "code" for o in c.outputs if o.output_type == "error"]
-    for i in (1, 2):
-        assert list((GOC / "figures").glob(f"h{i}_*.png")), f"thiếu hình {i}"
