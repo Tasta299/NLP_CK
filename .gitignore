@@ -6,3 +6,6 @@ llm_note.md
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+anh_Bao/data/labeled/_batch_dang_cho.json
+.env
+*.env

@@ -33,8 +33,8 @@ jobs:
       - name: Lint (ruff)
         run: ruff check .
 
-      - name: Kiểm tra cú pháp script crawl (không crawl lại trên CI)
-        run: python -m py_compile crawl_google_play.py
+      - name: Kiểm tra cú pháp script crawl và gán nhãn (không gọi lại trên CI)
+        run: python -m py_compile crawl_google_play.py label_llm.py
 
       - name: Kiểm tra dữ liệu đã commit
         run: pytest tests -q

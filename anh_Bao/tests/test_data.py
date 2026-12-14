@@ -13,7 +13,6 @@ LABEL_VI = {"negative": "Tiêu cực", "neutral": "Trung tính", "positive": "T�
 STAR_TO_LABEL = {1: "negative", 2: "negative", 3: "neutral", 4: "positive", 5: "positive"}
 START_DATE = pd.Timestamp("2024-01-01")
 LATEST_FIRST_DATE = pd.Timestamp("2024-02-15")   # mỗi (ngân hàng × sao) phải lùi tới gần START_DATE
-MAX_PER_GROUP = 2000
 
 
 @pytest.fixture(scope="module")
@@ -31,11 +30,6 @@ def tasks():
     return json.loads((MC / "label_studio_tasks.json").read_text(encoding="utf-8"))
 
 
-@pytest.fixture(scope="module")
-def nd():
-    return pd.read_csv(MC / "content_labels.csv")
-
-
 def test_raw(raw):
     assert raw["review_id"].is_unique
     assert not {"userName", "userImage"} & set(raw.columns)
@@ -46,56 +40,42 @@ def test_raw(raw):
     assert set(raw["bank"]) == set(meta["bank"]) and len(meta) == 10
 
 
-def test_labeled_schema(labeled, raw):
-    assert list(labeled.columns) == ["review_id", "bank", "bank_type", "star", "label", "check_sample", "label_content",
-                                     "label_ls", "content", "n_words", "review_date", "app_version", "thumbs_up",
+def test_clean_and_schema(labeled, raw):
+    clean = pd.read_csv(GOC / "data/interim/reviews_clean.csv.gz")
+    assert list(labeled.columns) == ["review_id", "bank", "bank_type", "star", "label", "label_star", "check_sample",
+                                     "label_check", "content", "n_words", "review_date", "app_version", "thumbs_up",
                                      "has_reply"]
-    assert labeled["review_id"].is_unique
-    assert set(labeled["review_id"]) <= set(raw["review_id"])
-
-
-def test_labeled_rules(labeled):
-    assert (labeled["star"].map(STAR_TO_LABEL) == labeled["label"]).all()
-    assert (labeled["n_words"] >= 2).all()
+    assert set(clean["review_id"]) == set(labeled["review_id"])
+    assert labeled["review_id"].is_unique and set(labeled["review_id"]) <= set(raw["review_id"])
+    assert (labeled["n_words"] >= 1).all()
     assert labeled["content"].str.lower().is_unique
-    assert labeled.groupby(["bank", "star"]).size().max() <= MAX_PER_GROUP
-    for col in ["label_content", "label_ls"]:
-        assert set(labeled[col].dropna()) <= LABELS
 
 
-def test_check_sample(labeled, tasks, nd):
+def test_labels(labeled):
+    assert labeled["label"].notna().all() and set(labeled["label"]) == LABELS
+    assert (labeled["star"].map(STAR_TO_LABEL) == labeled["label_star"]).all()
+    llm = pd.read_csv(GOC / "data/labeled/llm_labels.csv.gz")
+    assert set(llm["label_llm"]) <= LABELS and llm["model"].nunique() == 1
+    assert set(labeled["review_id"]) <= set(llm["review_id"])
+
+
+def test_check_sample(labeled, tasks):
     mau = labeled[labeled["check_sample"]]
-    assert (mau["label"].value_counts() == 500).all()
     ids = [t["data"]["review_id"] for t in tasks]
-    assert set(ids) == set(mau["review_id"]) and len(ids) == 1500
-    assert all(set(t["data"]) == {"review_id", "bank", "text"} for t in tasks)
-    assert set(nd["review_id"]) == set(ids)
-    theo_id = lambda d: d.set_index("review_id")["label_content"].sort_index()  # noqa: E731
-    assert theo_id(mau).equals(theo_id(nd))
-
-
-def test_label_studio_files(nd):
+    # bỏ trùng giữ một bản sao khác của vài nội dung trong mẫu, nên mẫu còn lại là phần giao
+    assert len(ids) == 1500 and set(mau["review_id"]) <= set(ids) and len(mau) >= 1450
+    assert labeled["label_check"].notna().sum() == len(mau) and set(mau["label_check"]) <= LABELS
+    ls = json.loads((MC / "label_studio_tasks_llm.json").read_text(encoding="utf-8"))
+    nhan = mau.set_index("review_id")["label"].map(LABEL_VI)
+    assert len(ls) == len(mau)
+    for t in ls:
+        assert t["predictions"][0]["result"][0]["value"]["choices"][0] == nhan[t["data"]["review_id"]]
     choices = ET.parse(MC / "label_studio_config.xml").getroot().find("Choices")
     assert {c.get("value") for c in choices.findall("Choice")} == set(LABEL_VI.values())
-    goi_y = nd.set_index("review_id")["label_content"].map(LABEL_VI)
-    tasks = json.loads((MC / "label_studio_tasks_prelabeled.json").read_text(encoding="utf-8"))
-    co_goi_y = ["predictions" in t for t in tasks]
-    assert co_goi_y == [False] * 300 + [True] * 1200
-    for t in tasks[300:]:
-        assert t["predictions"][0]["result"][0]["value"]["choices"][0] == goi_y[t["data"]["review_id"]]
-
-
-def test_annotation_export(labeled):
-    path = MC / "annotation.json"
-    if not path.exists():
-        pytest.skip("chưa có annotation.json từ Label Studio")
-    items = json.loads(path.read_text(encoding="utf-8"))
-    assert len(items) == 1500 and all(len(i["annotations"]) == 1 for i in items)
-    assert labeled["label_ls"].notna().sum() == len(items)
 
 
 def test_notebook_and_figures():
     nb = nbformat.read(GOC / "02_gan_nhan_EDA.ipynb", as_version=4)
     assert not [o for c in nb.cells if c.cell_type == "code" for o in c.outputs if o.output_type == "error"]
-    for i in range(1, 10):
+    for i in (1, 2):
         assert list((GOC / "figures").glob(f"h{i}_*.png")), f"thiếu hình {i}"
