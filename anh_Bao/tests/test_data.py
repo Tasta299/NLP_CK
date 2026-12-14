@@ -42,9 +42,9 @@ def test_raw(raw):
 
 def test_clean_and_schema(labeled, raw):
     clean = pd.read_csv(GOC / "data/interim/reviews_clean.csv.gz")
-    assert list(labeled.columns) == ["review_id", "bank", "bank_type", "star", "label", "label_star", "check_sample",
-                                     "label_check", "content", "n_words", "review_date", "app_version", "thumbs_up",
-                                     "has_reply"]
+    assert list(labeled.columns) == ["review_id", "bank", "bank_type", "star", "label", "label_model", "label_star",
+                                     "check_sample", "label_check", "content", "n_words", "review_date", "app_version",
+                                     "thumbs_up", "has_reply"]
     assert set(clean["review_id"]) == set(labeled["review_id"])
     assert labeled["review_id"].is_unique and set(labeled["review_id"]) <= set(raw["review_id"])
     assert (labeled["n_words"] >= 1).all()
@@ -55,8 +55,14 @@ def test_labels(labeled):
     assert labeled["label"].notna().all() and set(labeled["label"]) == LABELS
     assert (labeled["star"].map(STAR_TO_LABEL) == labeled["label_star"]).all()
     llm = pd.read_csv(GOC / "data/labeled/llm_labels.csv.gz")
-    assert set(llm["label_llm"]) <= LABELS and llm["model"].nunique() == 1
+    assert set(llm["label_llm"]) <= LABELS and llm["model"].nunique() == 2
     assert set(labeled["review_id"]) <= set(llm["review_id"])
+    lan1, lan2 = llm["model"].unique()
+    assert set(labeled["label_model"]) == {lan1, lan2}
+    cuoi = (llm.drop_duplicates(["review_id", "model"], keep="last")
+            .pivot(index="review_id", columns="model", values="label_llm"))
+    cuoi = cuoi[lan2].fillna(cuoi[lan1])
+    assert (labeled.set_index("review_id")["label"] == cuoi.loc[labeled["review_id"]]).all()
 
 
 def test_check_sample(labeled, tasks):
