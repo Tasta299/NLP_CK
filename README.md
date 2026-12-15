@@ -29,8 +29,10 @@ Chạy M03 trên dữ liệu đã gán nhãn của M02:
 py -3.13 phuong/preprocess_reviews.py
 ```
 
-M03 xuất `phuong/data/processed/reviews_cleaned.csv`, giữ nguyên các cột gốc và
-bổ sung `processed_text` cùng `split` (stratified 80/10/10, seed 42). Pipeline
+M03 đọc cột nhãn `label_llm` của M02 và xuất
+`phuong/data/processed/reviews_cleaned.csv`, giữ nguyên cột nhãn này cùng các
+cột đầu vào khác, đồng thời bổ sung `processed_text` và `split` (stratified
+80/10/10, seed 42). Pipeline
 chuẩn hóa Unicode/teencode, tách từ bằng Underthesea, lọc stopword và ghép từ
 phủ định với từ kế tiếp; các từ phủ định được giữ lại. Dòng không còn token
 sau xử lý được loại khỏi dữ liệu.
@@ -41,12 +43,23 @@ Chạy M04 trên kết quả M03:
 py -3.13 phuong/vectorize_reviews.py
 ```
 
-M04 chỉ fit FastText và TF-IDF trên tập train. Thư mục
-`phuong/data/vectorized/` chứa TF-IDF vectorizer, ma trận embedding FastText,
-từ điển token và các file `features_{train,validation,test}.npz`. Mỗi file
-features có `review_ids`, `labels`, `X_weighted` (trung bình FastText có trọng
-số TF-IDF cho M05) và `X_sequences` (token IDs cho M06); padding có ID 0 và
-token chưa gặp có ID 1.
+M04 fit TF-IDF và FastText riêng biệt, chỉ trên tập train. TF-IDF dùng
+unigram và bigram (`ngram_range=(1, 2)`) trên văn bản đã được M03 tách token.
+Thư mục
+`phuong/data/vectorized/` chứa:
+
+- `tfidf_{train,validation,test}.npz`: ma trận CSR TF-IDF chuẩn scipy, dùng
+  riêng làm đầu vào cho Logistic Regression, Linear SVM hoặc Random Forest.
+- `labels_{train,validation,test}.npz`: `review_ids` và `labels` theo đúng thứ
+  tự hàng trong ma trận TF-IDF tương ứng.
+- `fasttext_{train,validation,test}.npz`: vector câu `X_sentence` (trung bình
+  không trọng số các embedding FastText) và chuỗi `X_sequences` (token IDs);
+  dùng vector câu độc lập cho các mô hình học máy, chuỗi cho BiLSTM.
+- `embedding_matrix.npy` và `vocabulary.json`: embedding FastText và ánh xạ từ
+  token sang ID cho BiLSTM; padding có ID 0, token ngoài vocabulary có ID 1.
+- `tfidf_vectorizer.joblib` và `metadata.json`.
+
+Hai phương pháp không kết hợp: `X_sentence` không dùng trọng số TF-IDF.
 
 Kiểm tra:
 

@@ -1,5 +1,6 @@
 pandas>=2.2
 scikit-learn>=1.5
+scipy>=1.10
 underthesea>=6.8
 gensim>=4.4
 joblib>=1.4

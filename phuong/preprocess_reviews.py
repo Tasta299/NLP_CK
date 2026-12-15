@@ -39,7 +39,8 @@ STOPWORDS = {
     "rất", "sau", "sẽ", "theo", "thì", "trên", "trước", "từ", "từng",
     "và", "vẫn", "vào", "vậy", "vì", "với", "vừa",
 }
-REQUIRED_COLUMNS = {"review_id", "content", "label"}
+LABEL_COLUMN = "label_llm"
+REQUIRED_COLUMNS = {"review_id", "content", LABEL_COLUMN}
 
 
 def normalize_text(text: object) -> str:
@@ -93,10 +94,10 @@ def tokenize_vietnamese(
 
 def split_reviews(frame: pd.DataFrame, seed: int = SEED) -> pd.DataFrame:
     """Assign deterministic 80/10/10 stratified train/validation/test splits."""
-    if "label" not in frame or frame["label"].isna().any():
-        raise ValueError("Mỗi đánh giá cần có nhãn hợp lệ trong cột 'label'.")
+    if LABEL_COLUMN not in frame or frame[LABEL_COLUMN].isna().any():
+        raise ValueError(f"Mỗi đánh giá cần có nhãn hợp lệ trong cột '{LABEL_COLUMN}'.")
     frame = frame.reset_index(drop=True)
-    labels = frame["label"].astype(str)
+    labels = frame[LABEL_COLUMN].astype(str)
     if labels.value_counts().min() < 10:
         raise ValueError("Cần ít nhất 10 đánh giá cho mỗi nhãn để chia train/validation/test.")
 

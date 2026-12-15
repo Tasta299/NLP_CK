@@ -8,6 +8,7 @@ from pathlib import Path
 import joblib
 import numpy as np
 import pandas as pd
+from scipy.sparse import save_npz
 from sklearn.feature_extraction.text import TfidfVectorizer
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,7 +19,8 @@ EMBEDDING_DIM = 100
 FASTTEXT_EPOCHS = 20
 FASTTEXT_BUCKETS = 100_000
 SPLITS = ("train", "validation", "test")
-REQUIRED_COLUMNS = {"review_id", "label", "split", "processed_text"}
+LABEL_COLUMN = "label_llm"
+REQUIRED_COLUMNS = {"review_id", LABEL_COLUMN, "split", "processed_text"}
 
 
 def _fasttext_class():
@@ -38,28 +40,17 @@ def _tokenize(text: object) -> list[str]:
     return str(text).split()
 
 
-def _weighted_average_features(
-    matrix,
-    vectorizer: TfidfVectorizer,
+def _mean_embedding_features(
+    token_lists: Sequence[list[str]],
     keyed_vectors,
     embedding_dim: int,
 ) -> np.ndarray:
-    terms = vectorizer.get_feature_names_out()
-    token_terms = [term for term in terms if " " not in term]
-    weights = matrix[:, [vectorizer.vocabulary_[term] for term in token_terms]]
-    vectors = np.vstack([
-        keyed_vectors[term] if term in keyed_vectors else np.zeros(embedding_dim, dtype=np.float32)
-        for term in token_terms
-    ]).astype(np.float32, copy=False)
-
-    weighted_sum = weights @ vectors
-    denominators = np.asarray(weights.sum(axis=1)).reshape(-1, 1)
-    return np.divide(
-        weighted_sum,
-        denominators,
-        out=np.zeros_like(weighted_sum, dtype=np.float32),
-        where=denominators != 0,
-    )
+    features = np.zeros((len(token_lists), embedding_dim), dtype=np.float32)
+    for row, tokens in enumerate(token_lists):
+        vectors = [keyed_vectors[token] for token in tokens if token in keyed_vectors]
+        if vectors:
+            features[row] = np.mean(vectors, axis=0)
+    return features
 
 
 def _encode_sequences(
@@ -88,8 +79,8 @@ def vectorize_frame(
         raise ValueError("Cột 'review_id' phải có giá trị và không trùng lặp.")
     if set(frame["split"].dropna()) != set(SPLITS):
         raise ValueError("Cột 'split' phải chứa đủ ba tập train, validation và test.")
-    if frame["label"].isna().any():
-        raise ValueError("Cột 'label' không được chứa giá trị rỗng.")
+    if frame[LABEL_COLUMN].isna().any():
+        raise ValueError(f"Cột '{LABEL_COLUMN}' không được chứa giá trị rỗng.")
 
     train = frame.loc[frame["split"] == "train"]
     train_tokens = [_tokenize(text) for text in train["processed_text"]]
@@ -113,6 +104,7 @@ def vectorize_frame(
         preprocessor=None,
         token_pattern=None,
         lowercase=False,
+        ngram_range=(1, 2),
         min_df=1,
         dtype=np.float32,
     )
@@ -144,8 +136,14 @@ def vectorize_frame(
         "fasttext_epochs": epochs,
         "fasttext_buckets": FASTTEXT_BUCKETS,
         "max_sequence_length": max_length,
+        "tfidf_ngram_range": [1, 2],
         "tfidf_vocabulary_size": len(terms),
         "sequence_vocabulary_size": len(vocabulary),
+        "feature_methods": {
+            "tfidf": "standalone sparse TF-IDF matrix; use directly as input to M05 models",
+            "fasttext_sentence": "unweighted mean of FastText word vectors; no TF-IDF weights",
+            "fasttext_sequence": "FastText vocabulary token IDs; use with embedding_matrix for M06",
+        },
         "splits": {},
     }
     for split in SPLITS:
@@ -153,21 +151,28 @@ def vectorize_frame(
         texts = subset["processed_text"].fillna("")
         token_lists = [_tokenize(text) for text in texts]
         tfidf_matrix = tfidf.transform(texts)
-        weighted_features = _weighted_average_features(
-            tfidf_matrix, tfidf, fasttext.wv, embedding_dim
-        )
+        sentence_vectors = _mean_embedding_features(token_lists, fasttext.wv, embedding_dim)
         sequences = _encode_sequences(token_lists, vocabulary, max_length)
+        review_ids = subset["review_id"].astype(str).to_numpy(dtype=str)
+        labels = subset[LABEL_COLUMN].astype(str).to_numpy(dtype=str)
+        save_npz(output_dir / f"tfidf_{split}.npz", tfidf_matrix.tocsr(), compressed=True)
         np.savez_compressed(
-            output_dir / f"features_{split}.npz",
-            review_ids=subset["review_id"].astype(str).to_numpy(dtype=str),
-            labels=subset["label"].astype(str).to_numpy(dtype=str),
-            X_weighted=weighted_features,
+            output_dir / f"labels_{split}.npz",
+            review_ids=review_ids,
+            labels=labels,
+        )
+        np.savez_compressed(
+            output_dir / f"fasttext_{split}.npz",
+            review_ids=review_ids,
+            labels=labels,
+            X_sentence=sentence_vectors,
             X_sequences=sequences,
         )
         summary["splits"][split] = {
             "rows": len(subset),
-            "weighted_feature_shape": list(weighted_features.shape),
-            "sequence_shape": list(sequences.shape),
+            "tfidf_shape": list(tfidf_matrix.shape),
+            "fasttext_sentence_shape": list(sentence_vectors.shape),
+            "fasttext_sequence_shape": list(sequences.shape),
         }
 
     (output_dir / "metadata.json").write_text(
