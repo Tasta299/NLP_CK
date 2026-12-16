@@ -52,6 +52,17 @@ def _mean_embedding_features(
             features[row] = np.mean(vectors, axis=0)
     return features
 
+def _l2_normalize_sentence_features(features: np.ndarray) -> np.ndarray:
+    norms = np.linalg.norm(features, ord=2, axis=1, keepdims=True)
+    normalized_features = np.zeros_like(features, dtype=np.float32)
+    np.divide(
+        features,
+        norms,
+        out=normalized_features,
+        where=norms > 0,
+    )
+    return normalized_features
+
 
 def _encode_sequences(
     token_lists: Sequence[list[str]],
@@ -152,6 +163,7 @@ def vectorize_frame(
         token_lists = [_tokenize(text) for text in texts]
         tfidf_matrix = tfidf.transform(texts)
         sentence_vectors = _mean_embedding_features(token_lists, fasttext.wv, embedding_dim)
+        sentence_vectors = _l2_normalize_sentence_features(sentence_vectors)
         sequences = _encode_sequences(token_lists, vocabulary, max_length)
         review_ids = subset["review_id"].astype(str).to_numpy(dtype=str)
         labels = subset[LABEL_COLUMN].astype(str).to_numpy(dtype=str)
