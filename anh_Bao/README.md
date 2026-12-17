@@ -50,6 +50,18 @@ Khoá API đặt bằng lệnh `export ANTHROPIC_API_KEY=...` trong terminal, kh
 | `thumbs_up` | Số lượt người khác bấm "hữu ích" |
 | `has_reply` | Ngân hàng đã phản hồi đánh giá hay chưa |
 
+## Đối chứng nhãn `data/labeled/mau_200_nguoi_ra_soat.csv`
+
+200 đánh giá chọn ngẫu nhiên (`random_state=2026`) từ file bàn giao. Người rà soát đọc nội dung (không xem số sao),
+giữ nhãn LLM nếu đúng, sửa nếu sai; kết quả ở cột `label_human`. Cột `label_star` là nhãn suy từ số sao
+(1–2 sao `negative`, 3 sao `neutral`, 4–5 sao `positive`).
+
+| Cặp nhãn | Số đánh giá | Tỉ lệ trùng | Kappa |
+| :--- | ---: | ---: | ---: |
+| `label_llm` và `label_human` | 200 | 98,0% | 0,950 |
+| `label_star` và `label_human` | 200 | 78,0% | 0,546 |
+| `label_llm` và `label_star` (toàn bộ file bàn giao) | 117.137 | 83,7% | 0,627 |
+
 ## Kiểm tra tự động
 
 `tests/test_data.py` kiểm tra dữ liệu thô, file bàn giao, nhãn và notebook. CI (`.github/workflows/m01-m02-kiem-tra.yml`)
