@@ -32,11 +32,10 @@ st.set_page_config(
 )
 
 MODEL_OPTIONS = [
-    "BiLSTM (FastText - Tốt nhất M06)",
-    "MLP (TF-IDF SVD-512 - M06)",
-    "LinearSVC (TF-IDF - ML)",
+    "BiLSTM (FastText - DL)",
+    "LinearSVC (FastText - ML)",
     "LogisticRegression (FastText - ML)",
-    "RandomForestClassifier (TF-IDF - ML)",
+    "RandomForestClassifier (FastText - ML)",
 ]
 
 # =========================================================
@@ -47,7 +46,6 @@ def load_assets():
     assets = {}
     assets["le"] = joblib.load(f"{MODEL_DIR}/label_encoder.joblib")
     assets["classes"] = list(assets["le"].classes_)
-    assets["svd"] = joblib.load(f"{MODEL_DIR}/tfidf_svd_512.joblib")
     assets["emb_matrix"] = np.load(f"{DATA_DIR}/embedding_matrix.npy")
 
     # Đọc max_sequence_length từ metadata.json của M04 nếu có
@@ -62,16 +60,13 @@ def load_assets():
     with open(os.path.join(DATA_DIR, "vocabulary.json"), "r", encoding="utf-8") as f:
         assets["vocab"] = json.load(f)
 
-    assets["tfidf_vec"] = joblib.load(os.path.join(DATA_DIR, "tfidf_vectorizer.joblib"))
-
-    # 2 mô hình DL (.keras)
+    # 1 mô hình DL (.keras)
     assets["bilstm"] = tf.keras.models.load_model(f"{MODEL_DIR}/best_bilstm_fasttext.keras")
-    assets["mlp"] = tf.keras.models.load_model(f"{MODEL_DIR}/best_dl_tfidf.keras")
 
     # 3 mô hình ML (.joblib)
-    assets["linearsvc"] = joblib.load(f"{MODEL_DIR}/ml_tfidf_linearsvc.joblib")
+    assets["linearsvc"] = joblib.load(f"{MODEL_DIR}/ml_fasttext_linearsvc.joblib")
     assets["logreg"] = joblib.load(f"{MODEL_DIR}/ml_fasttext_logreg.joblib")
-    assets["rf"] = joblib.load(f"{MODEL_DIR}/ml_tfidf_rf.joblib")
+    assets["rf"] = joblib.load(f"{MODEL_DIR}/ml_fasttext_rf.joblib")
 
     metrics_path = f"{MODEL_DIR}/model_metrics_val.csv"
     assets["metrics_df"] = pd.read_csv(metrics_path) if os.path.exists(metrics_path) else None
@@ -116,21 +111,17 @@ def predict_sentiment(text: str, model_name: str, assets: dict):
     is_truncated = n_tokens > max_len
     oov_ratio = (oov_count / n_tokens) if n_tokens > 0 else 1.0
 
-    if model_name == "BiLSTM (FastText - Tốt nhất M06)":
+    if model_name == "BiLSTM (FastText - DL)":
         probs = assets["bilstm"].predict(seq, verbose=0)[0]
-    elif model_name == "MLP (TF-IDF SVD-512 - M06)":
-        X_tf = assets["tfidf_vec"].transform([processed_text])
-        X_svd = assets["svd"].transform(X_tf).astype(np.float32)
-        probs = assets["mlp"].predict(X_svd, verbose=0)[0]
-    elif model_name == "LinearSVC (TF-IDF - ML)":
-        X_tf = assets["tfidf_vec"].transform([processed_text])
-        probs = assets["linearsvc"].predict_proba(X_tf)[0]
+    elif model_name == "LinearSVC (FastText - ML)":
+        X_ft = seq_to_l2_mean_emb(seq, assets["emb_matrix"])
+        probs = assets["linearsvc"].predict_proba(X_ft)[0]
     elif model_name == "LogisticRegression (FastText - ML)":
         X_ft = seq_to_l2_mean_emb(seq, assets["emb_matrix"])
         probs = assets["logreg"].predict_proba(X_ft)[0]
     else:  # RandomForestClassifier
-        X_tf = assets["tfidf_vec"].transform([processed_text])
-        probs = assets["rf"].predict_proba(X_tf)[0]
+        X_ft = seq_to_l2_mean_emb(seq, assets["emb_matrix"])
+        probs = assets["rf"].predict_proba(X_ft)[0]
 
     pred_idx = int(np.argmax(probs))
     pred_label = assets["classes"][pred_idx]

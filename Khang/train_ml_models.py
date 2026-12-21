@@ -28,9 +28,6 @@ class_names = list(le.classes_)  # ['negative', 'neutral', 'positive']
 y_train = le.transform(np.load(f"{DATA_DIR}/labels_train.npz", allow_pickle=True)["labels"])
 y_val = le.transform(np.load(f"{DATA_DIR}/labels_validation.npz", allow_pickle=True)["labels"])
 
-X_train_tfidf = load_npz(f"{DATA_DIR}/tfidf_train.npz")
-X_val_tfidf = load_npz(f"{DATA_DIR}/tfidf_validation.npz")
-
 # Vector FastText (mean pooling từ sequence + embedding_matrix để khớp với 3_ML.ipynb)
 ft_train_seq = np.load(f"{DATA_DIR}/fasttext_train.npz")["X_sequences"]
 ft_val_seq = np.load(f"{DATA_DIR}/fasttext_validation.npz")["X_sequences"]
@@ -60,12 +57,12 @@ def evaluate_and_record(name, vec_name, y_true, y_pred):
     print(f"  -> {name} ({vec_name}): Macro-F1 = {f1:.4f} | Acc = {acc:.4f}")
 
 # (a) TF-IDF + LinearSVC (bọc CalibratedClassifierCV để có predict_proba đồng nhất)
-print("\n[1/3] Huấn luyện TF-IDF + LinearSVC (Calibrated)...")
+print("\n[1/3] Huấn luyện FastText + LinearSVC (Calibrated)...")
 svc_base = LinearSVC(random_state=42)
 svc_model = CalibratedClassifierCV(svc_base, cv=3)
-svc_model.fit(X_train_tfidf, y_train)
-evaluate_and_record("LinearSVC (Calibrated)", "TF-IDF", y_val, svc_model.predict(X_val_tfidf))
-joblib.dump(svc_model, f"{MODEL_DIR}/ml_tfidf_linearsvc.joblib")
+svc_model.fit(X_train_ft, y_train)
+evaluate_and_record("LinearSVC (Calibrated)", "TF-IDF", y_val, svc_model.predict(X_val_ft))
+joblib.dump(svc_model, f"{MODEL_DIR}/ml_fasttext_linearsvc.joblib")
 
 # (b) FastText + LogisticRegression
 print("\n[2/3] Huấn luyện FastText + LogisticRegression...")
@@ -75,11 +72,11 @@ evaluate_and_record("LogisticRegression", "FastText", y_val, lr_model.predict(X_
 joblib.dump(lr_model, f"{MODEL_DIR}/ml_fasttext_logreg.joblib")
 
 # (c) TF-IDF + RandomForestClassifier
-print("\n[3/3] Huấn luyện TF-IDF + RandomForestClassifier...")
+print("\n[3/3] Huấn luyện FastText + RandomForestClassifier...")
 rf_model = RandomForestClassifier(random_state=42, n_jobs=-1)
-rf_model.fit(X_train_tfidf, y_train)
-evaluate_and_record("RandomForestClassifier", "TF-IDF", y_val, rf_model.predict(X_val_tfidf))
-joblib.dump(rf_model, f"{MODEL_DIR}/ml_tfidf_rf.joblib")
+rf_model.fit(X_train_ft, y_train)
+evaluate_and_record("RandomForestClassifier", "TF-IDF", y_val, rf_model.predict(X_val_ft))
+joblib.dump(rf_model, f"{MODEL_DIR}/ml_fasttext_rf.joblib")
 
 # Lưu bảng kết quả tổng hợp (kèm số liệu Validation M06 để hiển thị ở Tab 2)
 results.extend([
@@ -93,24 +90,15 @@ results.extend([
         "F1_negative": None,
         "F1_neutral": 0.6230,
         "F1_positive": None,
-    },
-    {
-        "Model": "MLP (512u, SVD-512, alpha=0.5)",
-        "Representation": "TF-IDF (SVD-512)",
-        "Accuracy": 0.9195,
-        "Precision": 0.7703,
-        "Recall": 0.8145,
-        "Macro_F1": 0.7871,
-        "F1_negative": None,
-        "F1_neutral": 0.5151,
-        "F1_positive": None,
-    },
+    }
 ])
 df_metrics = pd.DataFrame(results).sort_values("Macro_F1", ascending=False)
 df_metrics.to_csv(f"{MODEL_DIR}/model_metrics_val.csv", index=False)
 print("\nĐã lưu bảng thông số ->", f"{MODEL_DIR}/model_metrics_val.csv")
 
 # 3. Trích xuất Top 20 từ khóa TF-IDF trung bình cao nhất theo từng lớp (cho Tab 2)
+X_train_tfidf = load_npz(f"{DATA_DIR}/tfidf_train.npz")
+
 tfidf_vec_path = None
 for fname in ["tfidf_vectorizer.joblib", "tfidf_vectorizer.pkl"]:
     fpath = os.path.join(DATA_DIR, fname)
