@@ -12,3 +12,22 @@ anh_Bao/data/labeled/_batch_dang_cho.json
 anh_Bao/data/interim/
 anh_Bao/data/manual_check/
 anh_Bao/figures/
+
+# Môi trường ảo Python
+.venv/
+venv/
+env/
+
+# Cache & file biên dịch Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# File cấu hình IDE / Hệ điều hành
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
