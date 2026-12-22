@@ -3,7 +3,7 @@ import json
 import numpy as np
 import pandas as pd
 
-from phuong.vectorize_reviews import vectorize_frame
+from phuong.vectorize_reviews import _mean_embedding_features, vectorize_frame
 
 
 def test_vectorizer_exports_shared_fasttext_features(tmp_path):
@@ -24,6 +24,12 @@ def test_vectorizer_exports_shared_fasttext_features(tmp_path):
                 "split": split,
                 "processed_text": f"{phrase} token{index % 2}",
             })
+    rows.append({
+        "review_id": "train-extra-negative",
+        "label_llm": "negative",
+        "split": "train",
+        "processed_text": "không_tốt lỗi otp token0",
+    })
     summary = vectorize_frame(
         pd.DataFrame(rows), tmp_path, embedding_dim=12, epochs=2
     )
@@ -32,6 +38,11 @@ def test_vectorizer_exports_shared_fasttext_features(tmp_path):
     assert summary["splits"]["test"]["X_sequences_shape"][0] == 6
     assert summary["embedding_trainable"] is False
     assert summary["sentence_normalization"] == "l2"
+    assert summary["train_class_counts"] == {
+        "negative": 11,
+        "neutral": 10,
+        "positive": 10,
+    }
     assert (tmp_path / "embedding_matrix.npy").exists()
     assert (tmp_path / "vocabulary.json").exists()
     assert not (tmp_path / "tfidf_vectorizer.joblib").exists()
@@ -67,17 +78,37 @@ def test_vectorizer_exports_shared_fasttext_features(tmp_path):
             rtol=1e-6,
             atol=1e-6,
         )
-        expected_first = embedding_matrix[
-            [
-                vocabulary["không_tốt"],
-                vocabulary["lỗi"],
-                vocabulary["otp"],
-                1,
-                vocabulary["token0"],
-            ]
-        ].mean(axis=0)
-        expected_first /= np.linalg.norm(expected_first)
-        np.testing.assert_allclose(
-            fasttext["X_sentence"][0], expected_first, rtol=1e-6, atol=1e-6
-        )
         assert not {"data", "indices", "indptr"} & set(fasttext.files)
+    with np.load(tmp_path / "fasttext_train.npz") as fasttext_train:
+        labels = fasttext_train["labels"]
+        sample_weights = fasttext_train["sample_weights"]
+        assert sample_weights.shape == labels.shape
+        expected_weights = np.array([
+            31 / (3 * (11 if label == "negative" else 10))
+            for label in labels
+        ], dtype=np.float32)
+        np.testing.assert_allclose(sample_weights, expected_weights)
+    with np.load(tmp_path / "fasttext_validation.npz") as fasttext_validation:
+        assert "sample_weights" not in fasttext_validation.files
+
+
+def test_mean_pooling_uses_subword_vector_for_oov_tokens():
+    class FakeKeyedVectors:
+        def __getitem__(self, token):
+            if token == "unseen":
+                return np.array([0.0, 4.0], dtype=np.float32)
+            raise KeyError(token)
+
+    embedding_matrix = np.array([
+        [0.0, 0.0],
+        [8.0, 8.0],
+        [4.0, 0.0],
+    ], dtype=np.float32)
+    features = _mean_embedding_features(
+        [["known", "unseen"]],
+        {"known": 2},
+        embedding_matrix,
+        FakeKeyedVectors(),
+    )
+
+    np.testing.assert_allclose(features[0], [2.0, 2.0])

@@ -38,7 +38,9 @@ phủ định với từ kế tiếp; các từ phủ định được giữ l�
 sau xử lý được loại khỏi dữ liệu.
 M03 đồng thời xuất bảng phân bố nhãn
 `phuong/data/processed/label_distribution.csv`, gồm tổng số mẫu và số lượng,
-tỷ lệ phần trăm từng nhãn trong mỗi split.
+tỷ lệ phần trăm từng nhãn trong mỗi split; và
+`phuong/data/processed/preprocessing_summary.csv`, thống kê số review đầu vào,
+số review giữ lại và số bị loại vì không còn token.
 
 Chạy M04 trên kết quả M03:
 
@@ -52,6 +54,12 @@ embedding FastText 100 chiều, không kết hợp TF-IDF. Thư mục
 
 - `fasttext_{train,validation,test}.npz`: `X_sentence` (Mean Pooling, chuẩn
   hóa L2) cho mô hình học máy và `X_sequences` (token IDs) cho BiLSTM.
+  Trong `fasttext_train.npz`, `sample_weights` được căn chỉnh theo thứ tự mẫu
+  và tính theo công thức `N / (K * n_i)` từ nhãn tập train. Mã huấn luyện cần
+  truyền trường này vào `sample_weight` khi gọi `fit`.
+- OOV trong `X_sentence` dùng vector subword do Gensim FastText sinh ra; nếu
+  không có subword khả dụng thì dùng vector fallback. `X_sequences` vẫn ánh xạ
+  OOV về ID 1 để giữ tương thích với Embedding Layer hiện tại của BiLSTM.
 - `labels_{train,validation,test}.npz`: `review_ids` và `labels` theo đúng thứ
   tự hàng trong các đặc trưng tương ứng.
 - `embedding_matrix.npy` và `vocabulary.json`: embedding FastText và ánh xạ từ

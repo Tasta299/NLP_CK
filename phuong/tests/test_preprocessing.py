@@ -5,6 +5,7 @@ from phuong.preprocess_reviews import (
     label_distribution_table,
     normalize_text,
     preprocess_frame,
+    preprocessing_summary_table,
     split_reviews,
     tokenize_vietnamese,
 )
@@ -78,6 +79,15 @@ def test_label_distribution_table_rejects_unexpected_labels():
 
     with pytest.raises(ValueError, match="Nhãn không hợp lệ"):
         label_distribution_table(frame)
+
+
+def test_preprocessing_summary_reports_dropped_reviews_and_percentage():
+    summary = preprocessing_summary_table(117_137, 117_105).iloc[0]
+
+    assert summary["input_reviews"] == 117_137
+    assert summary["processed_reviews"] == 117_105
+    assert summary["dropped_no_tokens"] == 32
+    assert summary["dropped_percentage"] == 0.03
 
 
 def test_preprocess_frame_drops_reviews_with_no_tokens():

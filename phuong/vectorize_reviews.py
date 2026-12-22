@@ -16,6 +16,7 @@ FASTTEXT_EPOCHS = 20
 FASTTEXT_BUCKETS = 100_000
 SPLITS = ("train", "validation", "test")
 LABEL_COLUMN = "label_llm"
+LABELS = ("negative", "neutral", "positive")
 REQUIRED_COLUMNS = {"review_id", LABEL_COLUMN, "split", "processed_text"}
 
 
@@ -40,13 +41,23 @@ def _mean_embedding_features(
     token_lists: Sequence[list[str]],
     vocabulary: dict[str, int],
     embedding_matrix: np.ndarray,
+    keyed_vectors,
 ) -> np.ndarray:
     embedding_dim = embedding_matrix.shape[1]
     features = np.zeros((len(token_lists), embedding_dim), dtype=np.float32)
     for row, tokens in enumerate(token_lists):
-        token_ids = [vocabulary.get(token, 1) for token in tokens]
-        if token_ids:
-            features[row] = np.mean(embedding_matrix[token_ids], axis=0)
+        vectors = []
+        for token in tokens:
+            token_id = vocabulary.get(token)
+            if token_id is not None:
+                vectors.append(embedding_matrix[token_id])
+                continue
+            try:
+                vectors.append(keyed_vectors[token])
+            except KeyError:
+                vectors.append(embedding_matrix[1])
+        if vectors:
+            features[row] = np.mean(vectors, axis=0)
     return features
 
 
@@ -96,6 +107,16 @@ def vectorize_frame(
     if not any(train_tokens):
         raise ValueError("Tập train không có token để huấn luyện FastText.")
 
+    train_labels = train[LABEL_COLUMN].astype(str)
+    if set(train_labels) != set(LABELS):
+        raise ValueError("Tập train phải có đủ ba nhãn negative, neutral và positive.")
+    class_counts = train_labels.value_counts().reindex(LABELS)
+    class_weights = {
+        label: len(train) / (len(LABELS) * int(class_counts[label]))
+        for label in LABELS
+    }
+    train_sample_weights = train_labels.map(class_weights).to_numpy(dtype=np.float32)
+
     FastText = _fasttext_class()
     fasttext = FastText(
         sentences=train_tokens,
@@ -108,6 +129,7 @@ def vectorize_frame(
         epochs=epochs,
         seed=seed,
     )
+
     token_counts = [len(tokens) for tokens in train_tokens if tokens]
     max_length = max(1, int(np.percentile(token_counts, 95)))
     word_tokens = sorted({token for tokens in train_tokens for token in tokens})
@@ -134,11 +156,20 @@ def vectorize_frame(
         "embedding_trainable": False,
         "sentence_pooling": "mean",
         "sentence_normalization": "l2",
+        "sample_weight_formula": "N/(K*n_i)",
+        "train_class_counts": {
+            label: int(class_counts[label]) for label in LABELS
+        },
+        "train_class_weights": class_weights,
+        "oov_handling": {
+            "X_sentence": "Gensim FastText subword vector; row 1 fallback if unavailable",
+            "X_sequences": "shared token ID 1 and embedding_matrix row 1",
+        },
         "max_sequence_length": max_length,
         "sequence_vocabulary_size": len(vocabulary),
         "feature_methods": {
-            "X_sentence": "L2-normalized mean pooling from the shared FastText embedding matrix",
-            "X_sequences": "FastText vocabulary token IDs; use with a frozen embedding_matrix",
+            "X_sentence": "L2-normalized mean pooling; OOV tokens use FastText subword vectors",
+            "X_sequences": "FastText token IDs; OOV tokens map to shared ID 1",
         },
         "splits": {},
     }
@@ -147,7 +178,7 @@ def vectorize_frame(
         texts = subset["processed_text"].fillna("")
         token_lists = [_tokenize(text) for text in texts]
         sentence_vectors = _mean_embedding_features(
-            token_lists, vocabulary, embedding_matrix
+            token_lists, vocabulary, embedding_matrix, fasttext.wv
         )
         sentence_vectors = _l2_normalize_sentence_features(sentence_vectors)
         sequences = _encode_sequences(token_lists, vocabulary, max_length)
@@ -158,13 +189,15 @@ def vectorize_frame(
             review_ids=review_ids,
             labels=labels,
         )
-        np.savez_compressed(
-            output_dir / f"fasttext_{split}.npz",
-            review_ids=review_ids,
-            labels=labels,
-            X_sentence=sentence_vectors,
-            X_sequences=sequences,
-        )
+        fasttext_features: dict[str, np.ndarray] = {
+            "review_ids": review_ids,
+            "labels": labels,
+            "X_sentence": sentence_vectors,
+            "X_sequences": sequences,
+        }
+        if split == "train":
+            fasttext_features["sample_weights"] = train_sample_weights
+        np.savez_compressed(output_dir / f"fasttext_{split}.npz", **fasttext_features)
         summary["splits"][split] = {
             "rows": len(subset),
             "X_sentence_shape": list(sentence_vectors.shape),

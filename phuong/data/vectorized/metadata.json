@@ -6,11 +6,26 @@
   "embedding_trainable": false,
   "sentence_pooling": "mean",
   "sentence_normalization": "l2",
+  "sample_weight_formula": "N/(K*n_i)",
+  "train_class_counts": {
+    "negative": 71822,
+    "neutral": 5160,
+    "positive": 16702
+  },
+  "train_class_weights": {
+    "negative": 0.43479713736738046,
+    "neutral": 6.051937984496124,
+    "positive": 1.8697162016524966
+  },
+  "oov_handling": {
+    "X_sentence": "Gensim FastText subword vector; row 1 fallback if unavailable",
+    "X_sequences": "shared token ID 1 and embedding_matrix row 1"
+  },
   "max_sequence_length": 31,
   "sequence_vocabulary_size": 35543,
   "feature_methods": {
-    "X_sentence": "L2-normalized mean pooling from the shared FastText embedding matrix",
-    "X_sequences": "FastText vocabulary token IDs; use with a frozen embedding_matrix"
+    "X_sentence": "L2-normalized mean pooling; OOV tokens use FastText subword vectors",
+    "X_sequences": "FastText token IDs; OOV tokens map to shared ID 1"
   },
   "splits": {
     "train": {

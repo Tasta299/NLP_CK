@@ -150,6 +150,26 @@ def label_distribution_table(frame: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def preprocessing_summary_table(
+    input_count: int,
+    processed_count: int,
+) -> pd.DataFrame:
+    """Build a summary of reviews dropped during preprocessing."""
+    if input_count < 0 or processed_count < 0 or processed_count > input_count:
+        raise ValueError("Số lượng đầu vào và sau xử lý không hợp lệ.")
+
+    dropped_count = input_count - processed_count
+    dropped_percentage = (
+        round(dropped_count / input_count * 100, 2) if input_count else 0.0
+    )
+    return pd.DataFrame([{
+        "input_reviews": input_count,
+        "processed_reviews": processed_count,
+        "dropped_no_tokens": dropped_count,
+        "dropped_percentage": dropped_percentage,
+    }])
+
+
 def preprocess_frame(
     frame: pd.DataFrame,
     seed: int = SEED,
@@ -184,10 +204,14 @@ def main() -> None:
     distribution = label_distribution_table(processed)
     distribution_path = args.output.parent / "label_distribution.csv"
     distribution.to_csv(distribution_path, index=False, encoding="utf-8")
+    preprocessing_summary = preprocessing_summary_table(len(frame), len(processed))
+    summary_path = args.output.parent / "preprocessing_summary.csv"
+    preprocessing_summary.to_csv(summary_path, index=False, encoding="utf-8")
     print(f"Saved {len(processed):,} processed reviews.")
-    print(f"Dropped reviews without tokens: {len(frame) - len(processed):,}")
     print(distribution.to_string(index=False))
     print(f"Saved label distribution table: {distribution_path}")
+    print(preprocessing_summary.to_string(index=False))
+    print(f"Saved preprocessing summary: {summary_path}")
 
 
 if __name__ == "__main__":
