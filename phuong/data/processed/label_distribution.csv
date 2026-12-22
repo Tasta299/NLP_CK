@@ -1,0 +1,4 @@
+split,total,negative_count,negative_percentage,neutral_count,neutral_percentage,positive_count,positive_percentage
+train,93684,71822,76.66,5160,5.51,16702,17.83
+validation,11710,8978,76.67,645,5.51,2087,17.82
+test,11711,8978,76.66,645,5.51,2088,17.83

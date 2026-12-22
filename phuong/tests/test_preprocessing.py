@@ -1,7 +1,13 @@
 import pandas as pd
 import pytest
 
-from phuong.preprocess_reviews import normalize_text, preprocess_frame, split_reviews, tokenize_vietnamese
+from phuong.preprocess_reviews import (
+    label_distribution_table,
+    normalize_text,
+    preprocess_frame,
+    split_reviews,
+    tokenize_vietnamese,
+)
 
 
 def test_normalize_text_standardizes_teencode_and_unicode():
@@ -36,6 +42,42 @@ def test_split_reviews_rejects_too_small_classes():
     frame = pd.DataFrame({"label_llm": ["negative"] * 9 + ["positive"] * 12})
     with pytest.raises(ValueError, match="ít nhất 10"):
         split_reviews(frame)
+
+
+def test_label_distribution_table_reports_counts_and_percentages_per_split():
+    frame = pd.DataFrame({
+        "split": [
+            "train", "train", "train", "train",
+            "validation", "validation", "validation",
+            "test", "test", "test", "test",
+        ],
+        "label_llm": [
+            "negative", "negative", "neutral", "positive",
+            "negative", "neutral", "positive",
+            "negative", "neutral", "neutral", "positive",
+        ],
+    })
+
+    table = label_distribution_table(frame).set_index("split")
+
+    assert table.loc["train", "total"] == 4
+    assert table.loc["train", "negative_count"] == 2
+    assert table.loc["train", "negative_percentage"] == 50.0
+    assert table.loc["train", "neutral_percentage"] == 25.0
+    assert table.loc["validation", "total"] == 3
+    assert table.loc["validation", "negative_percentage"] == 33.33
+    assert table.loc["test", "neutral_count"] == 2
+    assert table.loc["test", "neutral_percentage"] == 50.0
+
+
+def test_label_distribution_table_rejects_unexpected_labels():
+    frame = pd.DataFrame({
+        "split": ["train", "validation", "test"],
+        "label_llm": ["negative", "neutral", "other"],
+    })
+
+    with pytest.raises(ValueError, match="Nhãn không hợp lệ"):
+        label_distribution_table(frame)
 
 
 def test_preprocess_frame_drops_reviews_with_no_tokens():

@@ -14,6 +14,8 @@ DEFAULT_INPUT = ROOT / "anh_Bao" / "data" / "labeled" / "reviews_labeled.csv"
 DEFAULT_OUTPUT = Path(__file__).resolve().parent / "data" / "processed" / "reviews_cleaned.csv"
 SEED = 42
 SPLIT_RATIOS = (0.8, 0.1, 0.1)
+SPLITS = ("train", "validation", "test")
+LABELS = ("negative", "neutral", "positive")
 
 TEENCODE = {
     "ko": "không",
@@ -121,6 +123,33 @@ def split_reviews(frame: pd.DataFrame, seed: int = SEED) -> pd.DataFrame:
     return result
 
 
+def label_distribution_table(frame: pd.DataFrame) -> pd.DataFrame:
+    """Build a report-ready count and percentage table for each split."""
+    missing = {"split", LABEL_COLUMN} - set(frame.columns)
+    if missing:
+        raise ValueError(f"Thiếu các cột đầu vào: {', '.join(sorted(missing))}")
+    if frame["split"].isna().any() or set(frame["split"]) != set(SPLITS):
+        raise ValueError("Cột 'split' phải chứa đủ train, validation và test.")
+    if frame[LABEL_COLUMN].isna().any():
+        raise ValueError(f"Cột '{LABEL_COLUMN}' không được chứa giá trị rỗng.")
+    unexpected_labels = set(frame[LABEL_COLUMN].astype(str)) - set(LABELS)
+    if unexpected_labels:
+        raise ValueError(f"Nhãn không hợp lệ: {', '.join(sorted(unexpected_labels))}")
+
+    rows = []
+    for split in SPLITS:
+        labels = frame.loc[frame["split"] == split, LABEL_COLUMN].astype(str)
+        total = len(labels)
+        counts = labels.value_counts()
+        row = {"split": split, "total": total}
+        for label in LABELS:
+            count = int(counts.get(label, 0))
+            row[f"{label}_count"] = count
+            row[f"{label}_percentage"] = round(count / total * 100, 2) if total else 0.0
+        rows.append(row)
+    return pd.DataFrame(rows)
+
+
 def preprocess_frame(
     frame: pd.DataFrame,
     seed: int = SEED,
@@ -152,9 +181,13 @@ def main() -> None:
     processed = preprocess_frame(frame, seed=args.seed)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     processed.to_csv(args.output, index=False, encoding="utf-8")
+    distribution = label_distribution_table(processed)
+    distribution_path = args.output.parent / "label_distribution.csv"
+    distribution.to_csv(distribution_path, index=False, encoding="utf-8")
     print(f"Saved {len(processed):,} processed reviews.")
     print(f"Dropped reviews without tokens: {len(frame) - len(processed):,}")
-    print(processed["split"].value_counts().to_string())
+    print(distribution.to_string(index=False))
+    print(f"Saved label distribution table: {distribution_path}")
 
 
 if __name__ == "__main__":

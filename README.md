@@ -36,6 +36,9 @@ cột đầu vào khác, đồng thời bổ sung `processed_text` và `split` (
 chuẩn hóa Unicode/teencode, tách từ bằng Underthesea, lọc stopword và ghép từ
 phủ định với từ kế tiếp; các từ phủ định được giữ lại. Dòng không còn token
 sau xử lý được loại khỏi dữ liệu.
+M03 đồng thời xuất bảng phân bố nhãn
+`phuong/data/processed/label_distribution.csv`, gồm tổng số mẫu và số lượng,
+tỷ lệ phần trăm từng nhãn trong mỗi split.
 
 Chạy M04 trên kết quả M03:
 
@@ -43,23 +46,17 @@ Chạy M04 trên kết quả M03:
 py -3.13 phuong/vectorize_reviews.py
 ```
 
-M04 fit TF-IDF và FastText riêng biệt, chỉ trên tập train. TF-IDF dùng
-unigram và bigram (`ngram_range=(1, 2)`) trên văn bản đã được M03 tách token.
-Thư mục
+M04 chỉ fit FastText trên tập train. Các mô hình học máy và học sâu dùng chung
+embedding FastText 100 chiều, không kết hợp TF-IDF. Thư mục
 `phuong/data/vectorized/` chứa:
 
-- `tfidf_{train,validation,test}.npz`: ma trận CSR TF-IDF chuẩn scipy, dùng
-  riêng làm đầu vào cho Logistic Regression, Linear SVM hoặc Random Forest.
+- `fasttext_{train,validation,test}.npz`: `X_sentence` (Mean Pooling, chuẩn
+  hóa L2) cho mô hình học máy và `X_sequences` (token IDs) cho BiLSTM.
 - `labels_{train,validation,test}.npz`: `review_ids` và `labels` theo đúng thứ
-  tự hàng trong ma trận TF-IDF tương ứng.
-- `fasttext_{train,validation,test}.npz`: vector câu `X_sentence` (trung bình
-  không trọng số các embedding FastText) và chuỗi `X_sequences` (token IDs);
-  dùng vector câu độc lập cho các mô hình học máy, chuỗi cho BiLSTM.
+  tự hàng trong các đặc trưng tương ứng.
 - `embedding_matrix.npy` và `vocabulary.json`: embedding FastText và ánh xạ từ
   token sang ID cho BiLSTM; padding có ID 0, token ngoài vocabulary có ID 1.
-- `tfidf_vectorizer.joblib` và `metadata.json`.
-
-Hai phương pháp không kết hợp: `X_sentence` không dùng trọng số TF-IDF.
+- `metadata.json`: kích thước và thông tin các đặc trưng FastText.
 
 Kiểm tra:
 
