@@ -3,60 +3,45 @@
   "embedding_dim": 100,
   "fasttext_epochs": 20,
   "fasttext_buckets": 100000,
+  "embedding_trainable": false,
+  "sentence_pooling": "mean",
+  "sentence_normalization": "l2",
   "max_sequence_length": 31,
-  "tfidf_ngram_range": [
-    1,
-    2
-  ],
-  "tfidf_vocabulary_size": 359660,
   "sequence_vocabulary_size": 35543,
   "feature_methods": {
-    "tfidf": "standalone sparse TF-IDF matrix; use directly as input to M05 models",
-    "fasttext_sentence": "unweighted mean of FastText word vectors; no TF-IDF weights",
-    "fasttext_sequence": "FastText vocabulary token IDs; use with embedding_matrix for M06"
+    "X_sentence": "L2-normalized mean pooling from the shared FastText embedding matrix",
+    "X_sequences": "FastText vocabulary token IDs; use with a frozen embedding_matrix"
   },
   "splits": {
     "train": {
       "rows": 93684,
-      "tfidf_shape": [
-        93684,
-        359660
-      ],
-      "fasttext_sentence_shape": [
+      "X_sentence_shape": [
         93684,
         100
       ],
-      "fasttext_sequence_shape": [
+      "X_sequences_shape": [
         93684,
         31
       ]
     },
     "validation": {
       "rows": 11710,
-      "tfidf_shape": [
-        11710,
-        359660
-      ],
-      "fasttext_sentence_shape": [
+      "X_sentence_shape": [
         11710,
         100
       ],
-      "fasttext_sequence_shape": [
+      "X_sequences_shape": [
         11710,
         31
       ]
     },
     "test": {
       "rows": 11711,
-      "tfidf_shape": [
-        11711,
-        359660
-      ],
-      "fasttext_sentence_shape": [
+      "X_sentence_shape": [
         11711,
         100
       ],
-      "fasttext_sequence_shape": [
+      "X_sequences_shape": [
         11711,
         31
       ]

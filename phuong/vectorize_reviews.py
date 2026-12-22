@@ -1,17 +1,13 @@
-"""M04: Train FastText and TF-IDF vectorizers and export ML/LSTM features."""
+"""M04: Train FastText and export shared ML/BiLSTM features."""
 
 import argparse
 import json
 from collections.abc import Sequence
 from pathlib import Path
 
-import joblib
 import numpy as np
 import pandas as pd
-from scipy.sparse import save_npz
-from sklearn.feature_extraction.text import TfidfVectorizer
 
-ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_INPUT = Path(__file__).resolve().parent / "data" / "processed" / "reviews_cleaned.csv"
 DEFAULT_OUTPUT = Path(__file__).resolve().parent / "data" / "vectorized"
 SEED = 42
@@ -42,15 +38,17 @@ def _tokenize(text: object) -> list[str]:
 
 def _mean_embedding_features(
     token_lists: Sequence[list[str]],
-    keyed_vectors,
-    embedding_dim: int,
+    vocabulary: dict[str, int],
+    embedding_matrix: np.ndarray,
 ) -> np.ndarray:
+    embedding_dim = embedding_matrix.shape[1]
     features = np.zeros((len(token_lists), embedding_dim), dtype=np.float32)
     for row, tokens in enumerate(token_lists):
-        vectors = [keyed_vectors[token] for token in tokens if token in keyed_vectors]
-        if vectors:
-            features[row] = np.mean(vectors, axis=0)
+        token_ids = [vocabulary.get(token, 1) for token in tokens]
+        if token_ids:
+            features[row] = np.mean(embedding_matrix[token_ids], axis=0)
     return features
+
 
 def _l2_normalize_sentence_features(features: np.ndarray) -> np.ndarray:
     norms = np.linalg.norm(features, ord=2, axis=1, keepdims=True)
@@ -110,20 +108,8 @@ def vectorize_frame(
         epochs=epochs,
         seed=seed,
     )
-    tfidf = TfidfVectorizer(
-        tokenizer=str.split,
-        preprocessor=None,
-        token_pattern=None,
-        lowercase=False,
-        ngram_range=(1, 2),
-        min_df=1,
-        dtype=np.float32,
-    )
-    tfidf.fit(train["processed_text"].fillna(""))
-
     token_counts = [len(tokens) for tokens in train_tokens if tokens]
     max_length = max(1, int(np.percentile(token_counts, 95)))
-    terms = tfidf.get_feature_names_out()
     word_tokens = sorted({token for tokens in train_tokens for token in tokens})
     vocabulary = {token: index + 2 for index, token in enumerate(word_tokens)}
     embedding_matrix = np.zeros((len(vocabulary) + 2, embedding_dim), dtype=np.float32)
@@ -135,7 +121,6 @@ def vectorize_frame(
         embedding_matrix[index] = fasttext.wv[token]
 
     output_dir.mkdir(parents=True, exist_ok=True)
-    joblib.dump(tfidf, output_dir / "tfidf_vectorizer.joblib")
     np.save(output_dir / "embedding_matrix.npy", embedding_matrix)
     (output_dir / "vocabulary.json").write_text(
         json.dumps(vocabulary, ensure_ascii=False, indent=2), encoding="utf-8"
@@ -146,14 +131,14 @@ def vectorize_frame(
         "embedding_dim": embedding_dim,
         "fasttext_epochs": epochs,
         "fasttext_buckets": FASTTEXT_BUCKETS,
+        "embedding_trainable": False,
+        "sentence_pooling": "mean",
+        "sentence_normalization": "l2",
         "max_sequence_length": max_length,
-        "tfidf_ngram_range": [1, 2],
-        "tfidf_vocabulary_size": len(terms),
         "sequence_vocabulary_size": len(vocabulary),
         "feature_methods": {
-            "tfidf": "standalone sparse TF-IDF matrix; use directly as input to M05 models",
-            "fasttext_sentence": "unweighted mean of FastText word vectors; no TF-IDF weights",
-            "fasttext_sequence": "FastText vocabulary token IDs; use with embedding_matrix for M06",
+            "X_sentence": "L2-normalized mean pooling from the shared FastText embedding matrix",
+            "X_sequences": "FastText vocabulary token IDs; use with a frozen embedding_matrix",
         },
         "splits": {},
     }
@@ -161,13 +146,13 @@ def vectorize_frame(
         subset = frame.loc[frame["split"] == split]
         texts = subset["processed_text"].fillna("")
         token_lists = [_tokenize(text) for text in texts]
-        tfidf_matrix = tfidf.transform(texts)
-        sentence_vectors = _mean_embedding_features(token_lists, fasttext.wv, embedding_dim)
+        sentence_vectors = _mean_embedding_features(
+            token_lists, vocabulary, embedding_matrix
+        )
         sentence_vectors = _l2_normalize_sentence_features(sentence_vectors)
         sequences = _encode_sequences(token_lists, vocabulary, max_length)
         review_ids = subset["review_id"].astype(str).to_numpy(dtype=str)
         labels = subset[LABEL_COLUMN].astype(str).to_numpy(dtype=str)
-        save_npz(output_dir / f"tfidf_{split}.npz", tfidf_matrix.tocsr(), compressed=True)
         np.savez_compressed(
             output_dir / f"labels_{split}.npz",
             review_ids=review_ids,
@@ -182,9 +167,8 @@ def vectorize_frame(
         )
         summary["splits"][split] = {
             "rows": len(subset),
-            "tfidf_shape": list(tfidf_matrix.shape),
-            "fasttext_sentence_shape": list(sentence_vectors.shape),
-            "fasttext_sequence_shape": list(sequences.shape),
+            "X_sentence_shape": list(sentence_vectors.shape),
+            "X_sequences_shape": list(sequences.shape),
         }
 
     (output_dir / "metadata.json").write_text(
@@ -194,7 +178,7 @@ def vectorize_frame(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Vector hóa review với FastText và TF-IDF (M04).")
+    parser = argparse.ArgumentParser(description="Vector hóa review bằng FastText (M04).")
     parser.add_argument("--input", type=Path, default=DEFAULT_INPUT, help="CSV đã xử lý từ M03.")
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT, help="Thư mục lưu artifacts.")
     parser.add_argument("--seed", type=int, default=SEED, help="Seed huấn luyện FastText.")
