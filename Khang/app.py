@@ -71,13 +71,6 @@ def load_assets():
     metrics_path = f"{MODEL_DIR}/model_metrics_val.csv"
     assets["metrics_df"] = pd.read_csv(metrics_path) if os.path.exists(metrics_path) else None
 
-    kw_path = f"{MODEL_DIR}/top_keywords.json"
-    if os.path.exists(kw_path):
-        with open(kw_path, "r", encoding="utf-8") as f:
-            assets["keywords"] = json.load(f)
-    else:
-        assets["keywords"] = None
-
     return assets
 
 
@@ -271,16 +264,3 @@ with tab2:
         plt.close(fig)
     else:
         st.info("Chưa có file `model_metrics_val.csv`. Hãy chạy `train_ml_models.py`.")
-
-    st.markdown("---")
-    st.subheader("Top 20 từ khóa đặc trưng theo từng nhãn (TF-IDF trung bình)")
-    if assets["keywords"] is not None:
-        chosen_cls = st.radio("Chọn nhãn để xem từ khóa:", options=assets["classes"], horizontal=True)
-        kw_df = pd.DataFrame(assets["keywords"][chosen_cls])
-        c1, c2 = st.columns([1, 1.5])
-        with c1:
-            st.dataframe(kw_df, use_container_width=True, hide_index=True)
-        with c2:
-            st.bar_chart(kw_df.set_index("keyword")["score"])
-    else:
-        st.info("Chưa có file `top_keywords.json` (cần `tfidf_vectorizer.joblib` trong `../phuong/data/vectorized/`).")

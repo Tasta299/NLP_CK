@@ -96,33 +96,4 @@ df_metrics = pd.DataFrame(results).sort_values("Macro_F1", ascending=False)
 df_metrics.to_csv(f"{MODEL_DIR}/model_metrics_val.csv", index=False)
 print("\nĐã lưu bảng thông số ->", f"{MODEL_DIR}/model_metrics_val.csv")
 
-# 3. Trích xuất Top 20 từ khóa TF-IDF trung bình cao nhất theo từng lớp (cho Tab 2)
-X_train_tfidf = load_npz(f"{DATA_DIR}/tfidf_train.npz")
-
-tfidf_vec_path = None
-for fname in ["tfidf_vectorizer.joblib", "tfidf_vectorizer.pkl"]:
-    fpath = os.path.join(DATA_DIR, fname)
-    if os.path.exists(fpath):
-        tfidf_vec_path = fpath
-        break
-
-if tfidf_vec_path:
-    print(f"\nĐang trích xuất từ khóa nổi bật từ {tfidf_vec_path}...")
-    vectorizer = joblib.load(tfidf_vec_path)
-    feature_names = np.array(vectorizer.get_feature_names_out())
-    top_keywords = {}
-    for idx, cls in enumerate(class_names):
-        cls_mask = (y_train == idx)
-        mean_tfidf = np.asarray(X_train_tfidf[cls_mask].mean(axis=0)).ravel()
-        top_idx = np.argsort(mean_tfidf)[::-1][:20]
-        top_keywords[cls] = [
-            {"keyword": str(feature_names[i]), "score": round(float(mean_tfidf[i]), 5)}
-            for i in top_idx
-        ]
-    with open(f"{MODEL_DIR}/top_keywords.json", "w", encoding="utf-8") as f:
-        json.dump(top_keywords, f, ensure_ascii=False, indent=2)
-    print("Đã lưu từ khóa ->", f"{MODEL_DIR}/top_keywords.json")
-else:
-    print("\n[Lưu ý] Không tìm thấy tfidf_vectorizer.joblib/.pkl trong", DATA_DIR)
-
 print("\nHoàn tất! Giờ bạn có thể chạy: streamlit run app.py")
