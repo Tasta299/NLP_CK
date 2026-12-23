@@ -1,0 +1,9 @@
+streamlit>=1.44
+pandas
+numpy
+plotly
+joblib
+pyarrow
+scikit-learn    # khớp phuong/requirements.txt
+underthesea     # khớp phuong/requirements.txt
+tensorflow-cpu  # khớp Khang/requirements.txt
