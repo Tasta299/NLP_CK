@@ -1,10 +1,8 @@
 import os
-import json
 from pathlib import Path
 import joblib
 import numpy as np
 import pandas as pd
-from scipy.sparse import load_npz
 from sklearn.svm import LinearSVC
 from sklearn.calibration import CalibratedClassifierCV
 from sklearn.linear_model import LogisticRegression
@@ -33,19 +31,20 @@ ft_train_seq = np.load(f"{DATA_DIR}/fasttext_train.npz")["X_sequences"]
 ft_val_seq = np.load(f"{DATA_DIR}/fasttext_validation.npz")["X_sequences"]
 emb_matrix = np.load(f"{DATA_DIR}/embedding_matrix.npy")
 
+train_ft = np.load(f"{DATA_DIR}/fasttext_train.npz", allow_pickle=True)
 X_train_ft = np.load(f"{DATA_DIR}/fasttext_train.npz")["X_sentence"]
 X_val_ft = np.load(f"{DATA_DIR}/fasttext_validation.npz")["X_sentence"]
+sample_weights = train_ft["sample_weights"]
 
 # 2. Huấn luyện 3 mô hình Học máy mặc định (theo Macro-F1 cao nhất)
 results = []
 
-def evaluate_and_record(name, vec_name, y_true, y_pred):
+def evaluate_and_record(name, y_true, y_pred):
     acc = accuracy_score(y_true, y_pred)
     prec, rec, f1, _ = precision_recall_fscore_support(y_true, y_pred, average="macro", zero_division=0)
     _, _, f1_per_class, _ = precision_recall_fscore_support(y_true, y_pred, average=None, zero_division=0)
     results.append({
         "Model": name,
-        "Representation": vec_name,
         "Accuracy": round(float(acc), 4),
         "Precision": round(float(prec), 4),
         "Recall": round(float(rec), 4),
@@ -54,35 +53,34 @@ def evaluate_and_record(name, vec_name, y_true, y_pred):
         "F1_neutral": round(float(f1_per_class[1]), 4),
         "F1_positive": round(float(f1_per_class[2]), 4),
     })
-    print(f"  -> {name} ({vec_name}): Macro-F1 = {f1:.4f} | Acc = {acc:.4f}")
+    print(f"  -> {name}: Macro-F1 = {f1:.4f} | Acc = {acc:.4f}")
 
-# (a) TF-IDF + LinearSVC (bọc CalibratedClassifierCV để có predict_proba đồng nhất)
+# (a) LinearSVC (bọc CalibratedClassifierCV để có predict_proba đồng nhất)
 print("\n[1/3] Huấn luyện FastText + LinearSVC (Calibrated)...")
 svc_base = LinearSVC(random_state=42)
 svc_model = CalibratedClassifierCV(svc_base, cv=3)
-svc_model.fit(X_train_ft, y_train)
-evaluate_and_record("LinearSVC (Calibrated)", "TF-IDF", y_val, svc_model.predict(X_val_ft))
+svc_model.fit(X_train_ft, y_train, sample_weight=sample_weights)
+evaluate_and_record("LinearSVC (Calibrated)", y_val, svc_model.predict(X_val_ft))
 joblib.dump(svc_model, f"{MODEL_DIR}/ml_fasttext_linearsvc.joblib")
 
-# (b) FastText + LogisticRegression
+# (b) LogisticRegression
 print("\n[2/3] Huấn luyện FastText + LogisticRegression...")
 lr_model = LogisticRegression(random_state=42, max_iter=1000)
-lr_model.fit(X_train_ft, y_train)
-evaluate_and_record("LogisticRegression", "FastText", y_val, lr_model.predict(X_val_ft))
+lr_model.fit(X_train_ft, y_train, sample_weight=sample_weights)
+evaluate_and_record("LogisticRegression", y_val, lr_model.predict(X_val_ft))
 joblib.dump(lr_model, f"{MODEL_DIR}/ml_fasttext_logreg.joblib")
 
-# (c) TF-IDF + RandomForestClassifier
+# (c) RandomForestClassifier
 print("\n[3/3] Huấn luyện FastText + RandomForestClassifier...")
 rf_model = RandomForestClassifier(random_state=42, n_jobs=-1)
-rf_model.fit(X_train_ft, y_train)
-evaluate_and_record("RandomForestClassifier", "TF-IDF", y_val, rf_model.predict(X_val_ft))
+rf_model.fit(X_train_ft, y_train, sample_weight=sample_weights)
+evaluate_and_record("RandomForestClassifier", y_val, rf_model.predict(X_val_ft))
 joblib.dump(rf_model, f"{MODEL_DIR}/ml_fasttext_rf.joblib")
 
 # Lưu bảng kết quả tổng hợp (kèm số liệu Validation M06 để hiển thị ở Tab 2)
 results.extend([
     {
         "Model": "BiLSTM (128u, frozen, alpha=0.25)",
-        "Representation": "FastText",
         "Accuracy": 0.9478,
         "Precision": 0.8355,
         "Recall": 0.8499,
@@ -95,5 +93,3 @@ results.extend([
 df_metrics = pd.DataFrame(results).sort_values("Macro_F1", ascending=False)
 df_metrics.to_csv(f"{MODEL_DIR}/model_metrics_val.csv", index=False)
 print("\nĐã lưu bảng thông số ->", f"{MODEL_DIR}/model_metrics_val.csv")
-
-print("\nHoàn tất! Giờ bạn có thể chạy: streamlit run app.py")

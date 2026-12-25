@@ -1,0 +1,644 @@
+﻿error_group,true_label,pred_BiLSTM,pred_RF,pred_LinearSVC,pred_LR,word_count,text
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,15,Chuẩn bị dùng.. không biết lỗi nhiều như những khách hàng đã phản ánh không
+Tat_ca_cung_sai,positive,neutral,neutral,neutral,neutral,102,"Với tôi môn khoa học kỹ thuật thực hành nlg thật vi diệu cho ta thật nhiều lợi lạc, chỉ dựa vào đạo đức và tình thương yêu chuẩn mực, thì chúng ta sẽ có tất cả ,,nlg là vị y sỹ đại tài trong nhà chúng ta ,và đặc biệt hơn nữa gia đình nlg hạnh phúc từ trong nhà ,bước ra ngoài đường ,,một tình thương yêu vô bờ bến, thân thiện yêu thương, ,và nlg còn cho ta công thức sản xuất ra thực phẩm sạch ,nuôi trồng ,ôi kể sao hết ,NLG quá vi diệu, tôi say mê"
+Tat_ca_cung_sai,negative,positive,positive,neutral,neutral,9,có ít chức năng hơn các ngân hàng khác
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,3,Khánh Hòa đã
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,11,Sau khi trải nghiệm và thấy như cl trừ tiền k
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,9,Không thuận tiên khi thực hiện các giao dich
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,31,"Hôm nay 07.06.2024, phiên bản ứng dụng mới nhất không còn cho phép sao chép tin nhắn biến động số dư. Đề nghị phục hồi tính năng này. Xin cảm ơn."
+Tat_ca_cung_sai,negative,positive,positive,neutral,neutral,16,Ngân hàng bảo mật cao sao lại hiển thị giao dịch trung số tk được nhỉ
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,5,Được nhưng hay bị lỗi
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,49,"Tôi thấy ứng dụng cập nhật mới rất ok, dễ dùng, chạy mượt, kg thấy lỗi gì mà sao nhiều đánh giá tiêu cực vậy nhỉ? Hay là tùy vào dòng máy? Ngân hàng nên thử nghiệm trên nhiều dòng máy hơn trước khi đưa đến chợ ứng dụng."
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,21,"Quá là bất tiện luôn tự nhiên lại bắt cài lại ,chuyển đổi sang dùng ngân hàng khác là tốt nhất"
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,7,Tất cả mọi thứ đều kh tốt
+Tat_ca_cung_sai,negative,neutral,positive,positive,positive,8,Mỗi tội trừ phí hơi cao cảm ơn
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,14,Đã fix lỗi cuối tuần và được nâng cấp tốt hơn Thanks & Br
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,3,G tạm ổn
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,6,Tuyệt vời nhưng khó sử dụng
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,25,"Tôi thấy agribank sử dụng không tiện lợi chút nào tháng nào cũng thấy trừ giao dịch nảy, dao dịch no, thật là bức xúc"
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,18,"App mới nhanh , đề nghị ngân hàng hỗ trợ mở thẻ lộc việt trên app như vietinbank"
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,21,đợt này thấy ngân hàng k giữ lại 50k trong tài khoản là sao nhỉ.trước cứ bắt buộc phải giữ 50k
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,23,"Tôi hy vọng nhà SX nên nâng cấp lên chứ mua car mà đợi gửi mã cũng khó,chuyển tiền cũng khó, buồn ghê"
+Tat_ca_cung_sai,negative,neutral,positive,neutral,neutral,3,Chữ quá to
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,8,Thỉnh thoản bảo trì nên mất 2 sao
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,4,Sĩ quan đến sản
+BiLSTM_thang_ML,neutral,neutral,positive,negative,negative,1,Quá
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,32,App được cải tiến rất nhiều khi em gọi hỏi về vấn đề chuyển khoản thì được xử lí trong ngày. Em cảm ơn các nhân viên xử lí vấn đề ạ
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,6,Đúng ngân hàng ăn tiền .
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,2,Tải quáchậm
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,4,Ứng dụng chưa tốt
+BiLSTM_thang_ML,negative,negative,positive,positive,neutral,5,chưa được hoàn thiện lắm
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,4,Như chubin ĐB 😡😡
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,9,Ngân hàng dùng thì thích nhưng hãy bị lỗi
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,6,truy cập vào hết được luôn
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,34,App này giữ tiền tốt trong các ngân hàng. Tiền chỉ cần chuyển vào rồi ngân hàng giữ luôn. Còn muốn chuyển đi thì còn lâu (lỗi...lỗi...)🤣🤣. Giữ tiền tốt quá nên cho 1*.
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,4,Cả ngày bảo trì
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,16,không biết kiếp trước mình tạo nghiệp gì mà va phải cái ngân hàng này 🥰
+Tat_ca_cung_sai,neutral,positive,positive,negative,positive,10,Không trừ phí thì tốt không kém ngân hàng khác
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,32,app nên cập nhật thêm chức năng sử dụng camera sau để xác thực khuôn mặt khi đăng nhập. Những người mà bị hỏng camera trước có lẽ nên gỡ bỏ app.
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,24,ứng dụng chỉ hiển thị giao dịch chuyển đi nhận tiền thì kg bt ai chuyển.chắc bắt buộc dky tin nhắn biến động tk
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,8,đang yên quét thiết bị làm cái gì
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,7,tốt nhưng mất phí hang tháng thôi
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,3,không len dùng
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,10,Không đủ tuổi có làm thẻ ngân hàng đc hk
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,13,Năm nào cũng bị lỗi không khởi động đc dịp gần tết này
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,1,Gamenhanhevbhsiwwe
+Tat_ca_cung_sai,negative,neutral,positive,neutral,neutral,2,Chưa tốt
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,22,"Mình dùng app lâu rồi mà đâu có lỗi gì, đổi lại còn bảo mật tốt hơn các app ngân hàng khác"
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,5,Ko tai duoc bidv sảtbankinh
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,21,Khong the doi tai khoan sang may moi dc. Muc sinh trac hoc cung tim k ra. Ngan ngam cho BIDV
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,25,Cảm ơn quý khách đã để lại phản hồi rất mong quý khách sẽ tiếp tục ủng hộ sản phẩm và dịch vụ của BIDV
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,5,Áp dùng ít bị lỗi
+Tat_ca_cung_sai,positive,negative,negative,negative,negative,3,App hay quá
+BiLSTM_thang_ML,positive,positive,negative,negative,neutral,31,"Hôm trước đi ăn Buffer của hệ thống GoGi, mình dùng smartbanking của BIDV quẹt quẹt có chút xíu mà được giảm hẳn mấy trăm ngàn. Ôi thiệt là sung sướng...!!!!"
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,6,t lười cập nhập bây oiiii🤧
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,2,như cứttt
+Tat_ca_cung_sai,positive,negative,negative,neutral,neutral,33,Cài đặt sim trắc học rất hiệu quả mong ngân hàng cho thêm quay mặt trái và mặt phải quét toàn khuôn mặt và các chi tiết khác chỗ để chánh giả mạo!
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,41,"Yêu cầu admin viết phần mềm về bổ sung lưu danh bạ mã đóng tiền điện,mình tôi có 3 cái đồng hồ điện,mỗi lần thao tác làm mới từ đầu mất time,tôi ko muốn đăng ký tự thanh toán hàng tháng!"
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,23,"Ứng dụng nhiều tính năng, nhưng chat với nhân viên qua app hoặc zalo thì không được chỉ có gọi tổng đài thôi"
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,3,Năm ok @01
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,3,Rất hài làng
+BiLSTM_thang_ML,neutral,neutral,negative,positive,positive,6,Công việc tôi là LX khách
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,24,Tại sao trước khi giao dịch thì ngân hàng sẽ tự động điền mã sao giờ nó ko tự động điền mã vậy ạ
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,6,Lu bu chuyên đỏi đt khac
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,42,Con mình ở trên trường được BIDV đến để lấy thông tin mở tài khoản. Bây giờ thì BIDV đã gửi thông báo trên gmail rồi. Nhưng giờ thì mình chưa rõ làm thế nào để kích hoạt tài khoản cho con.
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,2,Như Iồn
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,1,bidysmartbanking
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,8,Cả app cả ngân hàng đều như c
+Tat_ca_cung_sai,positive,negative,negative,neutral,neutral,106,"Mình vừa cập nhật phần mềm mới. Vào đọc thấy mn nói không chụp được màn hình nên hơi lo mà lỡ cập nhật xong rồi. Mình cũng vừa thực hiện giao dịch và thử chụp màn hình thì đúng là ko chụp được, nhưng nếu cần ảnh màn hình mn nhìn ngay ở giao diện ck có mục lưu ảnh. Hãy bấm vào đó sau bấm chia sẻ sẽ hiện ra list danh sách cho ta chọn xem là chia sẻ qua Zalo hay mes... Chỉ cần chọn vào đó rồi chọn người cần chia sẻ là xong ạ. Cá nhân mình thấy ưng ý"
+ML_thang_BiLSTM,neutral,positive,neutral,neutral,neutral,62,"App dùng cũng ổn. Tiy nhiên phần biến động số dư hiện lên lúc phát sinh giao dịch ko bị ẩn lên sau đó nên dễ lộ thông số tiền, stk ....vvv Nên hiện thông báo sau đó khóa vào. Chỉ chủ sở hữu muốn xem Phải đăng nhập mới xem đc. Đánh giá bảo mật sơ hở, để lộ thông tin...."
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,10,Vay online nhanh nhất trả nợ trong vòng 3 tháng
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,40,Ứng dụng rất tiện mỗi lần em đi rút tiền thì không cần mang theo thẻ ATM dù có quên thì cũng đã có BIDV SmartBanking rồi lên không phải lo không rút được tiền khi quên thẻ đó ạ
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,28,"Trên ứng dụng vneid cho phép chia sẽ thông tin cho bidv rồi, mà qua ứng dụng smartbank bidv lại bảo ko nhận chia sẽ được từ vneid"
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,18,rester tải lại bạn chưa bật đăng nhập trên máy cũ. what??? thế h đăng nhập kiểu gì???
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,1,ttot
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,23,Xin bên ngân hàng BIVD khắc phục các lỗi trên app để người dùng có những trải nghiệm tốt hơn. Xin cảm ơn!
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,15,"Cập nhật lại cho vào app nhanh nhanh, chứ vào nó xoay xoay chậm quá"
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,2,App cham
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,6,Bấm vô lắc doi ra ko
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,15,Ứng dụng ok mà không thích bắt cập nhật hoài gây phiền toái người dùng
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,30,"trick lor cho mn nhé, nhấn giữ icon BIDV, vào cài đặt app, xoá tất cả dữ liệu sử dụng, thoát ra và đăng nhập lại là được nhé 🥴"
+Tat_ca_cung_sai,positive,negative,negative,negative,negative,23,"app dễ sử dụng, giao diện hợp mắt. chỉ có cái bắt cập nhật hoài, gần như tháng nào cũng phải cập nhật"
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,6,sao ko cho chụp màn hình
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,3,qua phụ hợp
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,7,"NFC ko có, ko đăng ki đc"
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,6,mất phí Quản lý tài khoản
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,13,Tổng đài hỗ trợ tôi lấy lại mk được nên 5 sao luôn.
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,11,vừ dùng rất tốt như sâu này không biết như nào
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,26,"Mình có đi rút tiền ở atm nhưng quên lấy tiền , sau 3 ngày thì BIDV hoàn lại cho mình tiền, xin đa tạ ạ"
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,13,không cập nhật được ứng dụng để sử dụng các tiện ích ?????
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,36,Ứng dụng vẫn chưa thể lưu danh bạ và nội dung chuyển tiền bằng tiếng Việt Nam. Đề nghị các kỹ sư nghiên cứu và bổ sung tính năng soạn thảo bằng ngôn ngữ Việt Nam
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,44,"BIDV cập nhật lên bị mất tính năng chọn vào giao dịch và phân loại thêm vào số thu chi rồi, bây giờ phải add tay từng giao dịch thu chi mệt quá vì ko nhớ hết. Mong BIDV cải tiến vấn đề này"
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,25,"Giao diện cũ nhìn rất dễ. Phân bố hạng mục khoa học, tra cứu rất tốt. Chuyển sang giao diện mới mình không quen lắm"
+ML_thang_BiLSTM,positive,negative,positive,positive,positive,102,"Thật khó để không hài lòng khi nhắc đến ứng dụng của BIDV. Tôi đã sử dụng dịch vụ này trong một thời gian dài, và sự tiện lợi, nhanh chóng của nó đã trở thành một phần không thể thiếu trong cuộc sống hàng ngày của tôi. Mỗi giao dịch, từ việc chuyển tiền cho người thân đến thanh toán hóa đơn điện nước, đều được thực hiện mượt mà và an toàn. BIDV đã chứng minh được sự vượt trội của mình bằng một dịch vụ chất lượng cao, khiến tôi cảm thấy hoàn toàn yên tâm và tin tưởng."
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,12,Làm lại giao diện đẹp hơn và mượt hơn rất nhiều 😎
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,8,App mới rất ok hỗ trợ face id
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,3,nhiêu tiên ich
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,11,giao diện cũ rất tiện lợi. giao diện mới nhức đầu
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,8,Đã xài được lâu năm rất tin đừng
+ML_thang_BiLSTM,neutral,positive,neutral,neutral,neutral,14,Nên có chức năng xác thực sinh trắc học bằng vneid nữa thì tuyệt
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,6,cho vay tiền nữa là ok
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,2,Thiện Phúc
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,113,"Hồi trước hay sử dụng tính năng Quản lý thu chi của BIDV nhưng sau update tính năng này làm t quá thất vọng. 1. Lúc thanh toán user cần thanh toán nhanh nhất có thể nên thường sẽ miss cái thêm vào danh mục thu chi, hồi trước thì sau khi chuyển vẫn có thể thêm được nên mình rất thích, sau update chuyển xong là hết thêm đc luôn :)) 2. Sau khi thực hiện giao dịch xong, vô quản lý thu chi nó ko hiện giao dịch để thêm vô danh mục, t chờ cả tuần r vô vẫn ko hiện bất kì giao dịch nào :v Quá chán :))"
+BiLSTM_thang_ML,positive,positive,negative,negative,neutral,7,2 năm chưa thấy vấn đề lớn.
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,5,giữ lấy mà bảo trì
+Tat_ca_cung_sai,positive,neutral,negative,negative,negative,10,NH rất ấn toàn trong thời gian tới thăm gia
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,29,cho hỏi đt đang sài là oppo a5s.mà h app k cho cập nhật tiếp.vậy có thời gian sau này có còn ck và rút tiền đc k ạ
+Tat_ca_cung_sai,negative,positive,positive,neutral,neutral,20,lam ơn giữ nguyên bàn phím nhẩy lọan het ca lên còn bảo mật tốt hay không la bên BIDV
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,13,Phải cài đặt mật khẩu điện thoại mới chuyển tiền được. Thần kinh
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,2,quá ngố
+Tat_ca_cung_sai,positive,neutral,negative,negative,neutral,22,Tổng đài rất tuyệt tôi đặt lại máy về gốc gọi lên là được hỗ trợ và đã thành công đăng nhập
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,10,Ngân hàng lon một tháng có giao dịch có 200tr
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,4,Super cool app 🤩🤩🤩
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,2,app tuất
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,4,trải nghiệmbidv thst tuyt
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,1,nhann
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,9,ứng dụng đã có cải thiện tốt hơn trước
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,7,giao diện ko đẹp sặc sỡ quá
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,16,"Tốt nhưng như bao app khác, bước đăng nhập/tạo tài khoản vẫn phiền phức như nhau."
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,1,toodt
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,21,"1 sao cho giao diện đẹp tiện lợi, 0 sao cho nhiều khi app lỗi, thu phí quản lí quá cao"
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,3,dùng quá được
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,8,ứng dụng ko hữu ích như giới thiệu
+BiLSTM_thang_ML,negative,negative,positive,positive,neutral,5,Mọi người ko nên sài
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,7,Cũng gần tạm gọi là hoàn hảo.
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,6,5 sao và hơn thế nữa
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,9,Nếu kh thể báo otp còn cách khác kh
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,27,Cake nay la sao lon nhat..dit me may bien dum di ..lua dao .luong gat khach hang ..khon kiep kg co mot chut loi ich j het
+ML_thang_BiLSTM,neutral,negative,neutral,neutral,neutral,7,Ming có sinh trắc học qua vneid
+ML_thang_BiLSTM,neutral,positive,neutral,neutral,neutral,68,"mẫu thẻ đẹp, đối với dạng thẻ thanh toán thì phí mở hơi cao thật, nhưng cũng có đc 1 số ưu đãi tạm chấp nhận, và đề nghị cake ra thêm chức năng đổi màu phôi thẻ lỡ chọn xong rồi muốn đổi sang màu khác để phát hành luôn thì ko đc mà hủy thẻ thì đăng kí lại thì khá tốn thời gian đến pgd."
+Tat_ca_cung_sai,negative,positive,positive,neutral,neutral,43,"App rất tốt và tiện dụng. Tuy nhiên tôi đang cần thêm tính năng tạo nhóm và view theo nhóm cho các tài khoản tiết kiệm. Để 1 sao cho nổi, bao giờ cập nhật tính năng thì chuyển lên 5 sao :)))"
+Tat_ca_cung_sai,negative,neutral,positive,neutral,neutral,17,cái mã bảo mật khi gửi tiết kiệm đua ra để lam gì. ai mà để ý.
+BiLSTM_thang_ML,positive,positive,neutral,neutral,neutral,12,cho 5 sao vì duyệt vay giúp tôi qua cơn khó khăn
+Tat_ca_cung_sai,positive,neutral,neutral,neutral,neutral,3,tạm ổn được
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,20,app tính lãi suất rất vỡ vẩn . đến hạn đóng 1 ngày . chưa hết ngày đã tính lãi
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,20,"app chính chủ hợp pháp nên cũng ok, lãi suất đúng quy định pháp luật, đỡ hơn tụi app đen"
+Tat_ca_cung_sai,negative,neutral,positive,neutral,neutral,13,xài tạm ổn nhưng phát sinh vấn đề thì giải quyết rất lâu
+Tat_ca_cung_sai,negative,neutral,positive,neutral,neutral,4,tính lãi vớ vẫn
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,7,đã thanh toán vẫn bị nhắc nợ
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,61,"Thông báo xem biến động số dư chỉ đưa thông tin phát sinh giao dịch, không thể hiện số dư cụ thể sau biến động phát sinh giao dịch. App cần có thông tin chi tiết, rõ ràng và minh bạch để k/h ngày càng tin tưởng và xứng tầm vị thế một ngân hàng số lớn, uy tín tại VN"
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,6,ngân hàng cake là số 1.
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,6,tot nhưng chi ung một lan
+Tat_ca_cung_sai,negative,neutral,positive,positive,positive,10,j hữu gì hữu ưu v hữu book xx j
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,7,"Cake vay dễ, cho vay nhiều ."
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,18,"giao diện dễ dùng,dễ gửi tiết kiệm nhưng hay bị mất chức năng vân tay khi dùng sai"
+Tat_ca_cung_sai,positive,neutral,negative,negative,negative,14,quá ok. mà sao mình dùng lâu rồi ko đc tăng hạn mức nhỉ.
+Tat_ca_cung_sai,positive,neutral,negative,negative,neutral,4,hay qua troi luon
+ML_thang_BiLSTM,neutral,positive,neutral,neutral,neutral,9,Atm kv Nam Định có phát hành chưa ad
+Tat_ca_cung_sai,negative,neutral,positive,positive,positive,15,"Làm việc nhanh gọn lẹ, nhưng hạn mức chỉ để cho vui xài không được"
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,10,Không phải như quản cáo đâu lừa đảo hết đó
+BiLSTM_thang_ML,negative,negative,positive,positive,neutral,26,"Lãi suất quá thấp, k có gửi tiết kiệm như ngân hàng. Chức năng k bằng ưd ngân hàng. Thôi tải ưd ngân hàng cho nhanh"
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,7,nhận thẻ có tính phí không ad
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,1,goodboy
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,15,chưa đăng nhập được đề nghị thêm phần liên kết sinh trắc học với VNEID
+BiLSTM_thang_ML,positive,positive,neutral,neutral,neutral,7,tôi Ôkê cách làm việc của Libank
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,11,Phát hành thẻ vật lý chỉ hỗ trợ vài thành phố.
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,27,"lần đầu mở dc 24🥔.Nch là oke bị khoá tài khoản. Nv hỗ trợ 10p là xong,. Từ này thoải mái mua game trên steam rồi hehe"
+Tat_ca_cung_sai,positive,negative,negative,negative,negative,15,ngân hàng quá tuyệt máy không ncf nhân viên đến nhà hỗ trợ het mjnh
+Tat_ca_cung_sai,positive,neutral,neutral,neutral,neutral,3,qua tiet voi
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,4,App như căn cọt
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,48,"Ngân hàng ra quy định là trên 18 tuổi mới được tạo tài khoản, còn ai dưới 18 chỉ nhận tiền được gửi vào thôi chứ không thể chuyển tiền trong tài khoản qua nơi khác. Hãy tìm hiểu kỹ trước khi sồn sồn cái miệng giùm. 🙂"
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,3,Nhân viên zt
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,4,Quan đội có khác
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,2,chất lượng
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,7,rất lẹ nên 1 sao ok fen
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,53,mới đầu đăng ký dùng rất ổn nhưng sau dùng nó lại ko có thông báo biến động số dư khiến tôi rất khó chịu vì ko bt ngta đã chuyển tiền cho mình chưa hay ko bt số dư của mình tăng hay giảm mong MBBank sớm khắc phục xin cảm ơn
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,9,Tại sao không video call để mở e-banking được
+ML_thang_BiLSTM,neutral,negative,neutral,neutral,neutral,13,Không có chi nhánh Hà giang thì tui làm sao đăng ký được
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,24,Ứg dụng dùng thì ok mà nâng cấp ứng dụng nhìu wa nhìu lúc muốn chuyển tiền đột xuất k cách nào chuyển đc
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,13,App cứ bị lỗi thì xóa đi tải lại là bth nha mn🙂
+ML_thang_BiLSTM,neutral,positive,neutral,neutral,neutral,42,Mọi thứ đều ổn ngoại trừ hạn mức tín dụng ko rõ ràng. Nếu biết trước hạn mức được tính theo chi tiêu thì tôi đã ko rút tiền ra để chi tiêu mà chi tiêu trực tiếp trên tài khoản rồi
+Tat_ca_cung_sai,positive,neutral,neutral,neutral,neutral,3,rất Ô kê
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,6,Fix ngay lỗi xác thực đii
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,12,"Tiền của mình mà chả tiêu được, ngân hàng sống chó quá"
+Tat_ca_cung_sai,negative,neutral,positive,neutral,neutral,7,mb đang bị cái gj vậy ???
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,6,tốt mỗi tội loát rất lâu
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,35,"Cứ load mãi mà không vào được app. Quá tệ. Ps: Cảm ơn phản hồi nhanh chóng và kịp thời của MB Bank. Đã 3 năm trôi qua, mình xóa app từ 8/2021 rồi ạ."
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,15,Đăng kí để chuyển tiền mà bên nhân viên chưa phản hồi thì sao ạ
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,15,2 hôm rồi không vào app đc 😮‍💨 . Mình đang cần chuyển tiền. Ok
+ML_thang_BiLSTM,positive,negative,positive,positive,positive,10,xài oke tiện mỗi cái phí thường niên quá cao
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,2,như lz
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,18,Đăng ký chuyển tiền mà màn hình toàn trắng tinh :)) Lần thứ 2 đánh giá r ạ
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,9,ok để sử dụng về sau như thế nào
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,2,Say Tình
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,1,gooood
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,11,rất tốt nhưng tôi đăng ký SMS banking ko thấy báo
+Tat_ca_cung_sai,positive,negative,negative,negative,negative,34,ck đc số lẻ là ngân hàng ok rồi ... k thích mấy ngân hàng bắt để tiền lại vs cả k cho ck số lẻ thêm nạp điện thoại giá cao nữa =))
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,4,rất nhiều u đại
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,20,Như cacc đấy là người ta nói chứ tôi thì nó rất là tốt ae nên đánh giá 5 sao
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,5,chuyển tiền không mất phí
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,1,tốtbbvb
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,10,lâu lâu đăng nhập vào cứ thấy sai mk :)
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,4,k có gì tốt.hết
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,1,Tyuet
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,10,Mất sdt rồi rồi sao rút tiền tiền đc app
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,1,okkkkkk
+Tat_ca_cung_sai,neutral,positive,negative,negative,negative,2,quá im
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,6,Ứng dụng tốt Ko nên dùng
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,5,app sử dụng như cak
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,4,Chọn số tk đẹp
+BiLSTM_thang_ML,negative,negative,positive,neutral,neutral,13,Mb hoạt động không mợt chạy chậm quá..nên điều chỉnh lại..xin cảm ơn
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,7,Sự cố lỗi mong nhanh lên ạ
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,19,Bao giờ cho các bạn lập trình cái app nó vào được nhanh và mượt mà đây. Chán quá
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,4,K nên sử dụng
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,4,Trải nghiệm không ổm
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,11,MB vẫn chưa liên kết thanh toán với VNPT Hà Nội.
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,2,Năm sao
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,1,châmk
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,31,"Hiện app có an toàn và thức tế không vây chèn, mình chỉ tải app chứ chưa đk làm thẻ Lỡ app bị gì là mình mất trắng tiền gửi à"
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,42,"Ngân hàng MB 5 sao. Nếu có 1000 sao cho 1000 sao luôn. Sáng nay đi nộp ở cây bị lỗi báo với nhân viên, tối 9h có tiền luôn. chắc bạn nv phải làm việc đến giờ đó. Quá nhiệt tình!"
+Tat_ca_cung_sai,positive,neutral,neutral,neutral,neutral,10,lâu lâu hơi lỗi tý nhưng vẫn chấp nhận đc
+Tat_ca_cung_sai,positive,negative,negative,neutral,neutral,4,nói chung la đuoc
+Tat_ca_cung_sai,positive,negative,negative,negative,negative,10,app nay so 2 thi khong app nao so 1
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,4,sửa đúng hay đấy
+Tat_ca_cung_sai,positive,negative,negative,negative,negative,12,trừ lúc mạng kém thôi lúc nào app xét duyệt cũng nhanh
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,10,Giao diện mới cập nhật nhìn sang xịn thật sự
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,1,Okioki
+Tat_ca_cung_sai,positive,negative,negative,negative,negative,18,"Ơn giời, cuối cùng cũng nâng cấp giao diện và trải nghiệm mới, cái cũ chán kinh khủng"
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,22,"Trả lại giao diện cũ dễ xài đi pls😭 giao diện mới tiện ích mà xếp tùm lum, design tẻ nhạt quá"
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,40,"Bữa đánh giá 1* mà app cập nhật lại quá mượt, phải vào cho 5* liền. Samsung A22, khởi động ứng dụng rất lâu, cả phút mới mở được app, muốn khùng luôn. Tải đi tải lại vẫn không được."
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,5,10đ cho đội ngũ MB♥️
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,26,"App nên cho xóa bớt các hóa đơn trong danh sách thanh toán. Nhiều khi đóng hộ tiền điện, nước là nằm chết trong máy luôn."
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,5,Sao ko tặng 50 chục
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,14,Cấm người dưới 18 tuổi chuyển tiền thì cho lập tài khoản làm gì?
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,12,rất hài lòng nhưng ko ma xác thực không chuyển tiền được
+Tat_ca_cung_sai,negative,neutral,positive,neutral,neutral,3,Nhu cut nhé
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,10,Nên lấy lại giao diện cũ cho dễ sử dụng
+ML_thang_BiLSTM,neutral,negative,neutral,neutral,neutral,53,"Giấy tờ tùy thân phần che số xx CCCD rất dễ đoán x đầu là giới tính (xem tên và năm sinh thì có thể đoán được), x hai là năm sinh có ngay ở dưới ảnh, thì có nhất thiết phải che chỗ đó, mà không phải là phần số ngẫu nhiên?"
+ML_thang_BiLSTM,neutral,negative,neutral,neutral,neutral,20,App update không có tính năng giải ngân khoản vay của MC Credit. Mong bên ngân hàng bổ sung thêm
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,4,Cập nhật nhu lol
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,6,Ngân hàng đang bị lỗi ạ?
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,23,"giao diện mới đẹp, hiện đại, thao tác mượt hơn nhưng tiếc là mất mấy theme cũ với cả chưa có dark mode"
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,5,Mãi mới đc đăng kí
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,5,Liên tuc phải tải lại
+Tat_ca_cung_sai,neutral,positive,negative,positive,positive,5,Mb của app cao quá
+Tat_ca_cung_sai,positive,neutral,neutral,neutral,neutral,8,Chua sai nen ko biet cho dai 5sao
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,17,Mua thẻ phải nhập từng số rất mất thời gian. Đề nghị ad cho copy mã thẻ
+Tat_ca_cung_sai,positive,negative,negative,neutral,neutral,88,"mở tài khoản tại nhà hơi quằn. ko có thgian nhiều nên định ở nhà mở cho mẹ, ai dè 1 lần mở trần thân quá, còn hơn đi thỉnh kinh nữa 🙏🏻 bày ra cái vụ mở thẻ online xong cuối cùng cũng phải vác thân ra nhờ ngân hàng hỗ trợ, kiểu đường nào cũng về La Mã 🙏🏻 ngoài vụ này ra thì các mặt khác 10đ. nhân viên ngân hàng cũng thân thiện nhiệt tình nữa. mãi 1 tình yêu với MB ạ 🫰🏻"
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,3,Không bắt buột
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,2,Hk tốt
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,13,"giờ k xem thống kê thu chi miễn phí nữa, rất hỏi chấm"
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,16,Sao bản update không có xóa thông báo biến động số dư tài khoản ad ơi
+BiLSTM_thang_ML,negative,negative,positive,positive,neutral,10,Không đăng ký được yêu cần ra trạm gần nhất
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,8,Xử lý lỗi còn chậm tạm chấp nhận
+Tat_ca_cung_sai,positive,neutral,negative,negative,neutral,17,Ứng dụng rất oke chỉ là nó hay thường xuyên cập nhật rất bất tiện thôi à
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,8,Quét được sinh trắc học 5sao nha 😂
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,23,"Mb đã hiểu ý người dùng hơn rồi , không phải ra ngân hàng xong bị hạch này nọ nữa , 5 sao"
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,5,Tốt nhưng hay bảo trì
+Tat_ca_cung_sai,neutral,positive,negative,negative,negative,14,"Ứng dụng tốt, mà sao không thấy thông báo khi nhận tiền được chuyển"
+Tat_ca_cung_sai,positive,neutral,neutral,neutral,neutral,4,Đã đuợc khắc phục
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,4,Minh sửa đc ròi
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,19,"15 tuổi ko đăng ký đc,bao giờ mình lập đc thì cho 5 sao, chứ có lập đc đâu"
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,2,Khét đấy
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,3,Không hợp lý
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,5,Tạo tài khoản được 30k
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,41,"App dùng rất tốt nhưng sau cập nhật thì khá nát, ví dụ thiết bị cũ bị hỏng hoặc mất không thể quét QR, không thể đăng ký OTP được thì làm sao? App đang làm khó người dùng hả ?"
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,25,"Từ khi cập nhật giao diện xong app đỡ delay hẳn, vẫn còn 1 vài vấn đề nhưng thôi cứ cho 5 sao khích lệ."
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,13,Mb nay lay lai ma top ląi phai quet ma QR nen khóquá
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,22,Ko biết ứng dụng mở thẻ bằng CMND còn được ko vẫn 5sao ủng hộ ứng dụng ngày càng hoàn thiện hơn.
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,31,"Ngân hàng tốt tuy nhiên vui lòng bỏ cái đăng kí D-OTP trên thiết bị mới bằng mã QR đi, nhà thì xa mà cứ bắt ra chi nhánh gần nhất"
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,118,"Mình dùng app cũng khá lâu rồi chỉ mục đích nhận lương và mua đồ lặt vặt linh thôi . Nhưng hôm nay lúc khoảng 12h thì mình thấy trên app có dịch vụ data 4g mình có đk gòi 30 ngày hết là 110k lần đầu k thành công hay sao đó trừ xong hoàn laik nhưng mình đang cần dùng gấp nên cũng đk lại lần nữa và báo là đk tc nhưng mình k dùng đc mạng mình có rp thì có sp team htr mình ,mình đk bên momo dùng thay, có team sp bên mb htr mình ,mình muốn đc hoàn tiền và câu trl là k được đùng đẩy cho nhà mạng.TV"
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,14,Áp dụng tiện lợi chuyển tiền nhanh chóng nhưng ít các gói mạng tốt
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,10,rất tốt nhưng cần 1 trụ sở ở đăk nông
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,3,Mb như concac
+BiLSTM_thang_ML,neutral,neutral,negative,positive,positive,2,Hiền phuç
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,1,Okioooo
+BiLSTM_thang_ML,positive,positive,neutral,neutral,neutral,15,Mình dùng quá ok bạn mình muốn đặt thẻ phải làm sao để đặt ạ
+Tat_ca_cung_sai,positive,neutral,negative,negative,negative,15,Mấy thằng óc căk không biết chuyển tiền thì đừng có lên đây vote 1*
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,6,Cai lum me mb như qq
+Tat_ca_cung_sai,positive,neutral,neutral,neutral,neutral,4,Cùng tạm được 🥰
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,10,xá thực otp kiểu gì khi sim cũ ko còn
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,14,tôi hay quên tiền nhưng khi có MB Bank túi đỡ quên tiền hee
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,11,App mọi thứ đều ổn nên mik quyết định dùng VCB
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,3,Thân minh thể
+Tat_ca_cung_sai,positive,negative,negative,negative,negative,24,Tôi cũng đã gặp khó khăn trong việc tự đăng ký sinh chắc học nhưng hệ thống đã hướng dẫn và đã t công
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,18,"Tích hợp nhiều tính năng vớ vẩn làg lắm. Thằng ACB kìa. Siêu tối giản, nhanh gọn nhẹ."
+Tat_ca_cung_sai,negative,neutral,positive,positive,neutral,19,Mới đầu dùng rất ok và rất thích. Càng dùng mb càng lag đăng nhập vào thì thoát ra
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,10,App hơi lag tối ưu thêm tí nữa là ngon
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,3,Toi chiu luon
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,8,Không biết nói gì ngoài chữ quá ok
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,7,( ˃ᯅ˂) mỏi tay quá!! ( ꪊꪻ⊂)
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,3,Không ngon nữa
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,13,app tốt sài 1 tgian lâu vẫn chưa thấy bất kì lỗi gì=}}
+BiLSTM_thang_ML,negative,negative,positive,neutral,neutral,25,Bảo mật của MB quá yếu. Kẻ guan gọi diện mà cũng bị mất tiền. Mọi người lưu ý khi dùng phần mềm MB này.
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,31,"Ngân hàng tkkts thì tốt thật nhưng mà lỗi phần thanh toán quá, thanh toán mà mã otp ko thèm gửi lun chứ, đợi mòn mỏi mới gửi đc cái mã"
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,2,Uy tínn
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,11,"Mb bảo mật kém, khuyên mọi người không nên sử dụng"
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,14,Ứng dụng tốt nhưng tình trạng giật lag khi đăng nhập rất khó chịu
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,3,Dịch du tot
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,43,"Digital otp cái gì, hết chuyện để làm à, mình tải mb từ trước mà k cần digital otp vẫn chuyển khoản dc,con mình lỡ xóa đi giờ ko làm sao mà chuyển khoản dc. Mọi người ai có cách giúp mình với"
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,110,"App hiện tại đã hoàn thiện hơn được 90% rồi so với lúc trước giao diện hiện tại rất tinh tế, mà mang cả phong cách Genz, nhưng các tính năng lại bị giảm thì là điều không thể tránh khỏi với tình trạng khi bấm vào Quét QR thì không di chuyển theo camera ngay lập tức mà bị delay nhiều lúc đi thanh toán tiền ăn uống mà có mấy bạn nhân viên check coi qua tiền chưa mà đứng xem. Mình chuyển khoản muốn quê =)) nó lag thì thôi nhé nhưng cách tính năng mới này mang lại sự bảo mật cực cao đánh giá 10/10"
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,34,Lời khuyên cho ai cần nếu điện thoại android bắt quét mã QR để lấy otp thì hãy dùng iPhone và đăng nhập Nó sẽ gửi mã về vào sim mà bạn đăng ký
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,26,"Mbbank xài ngon, mượt, ổn định ,giao diện đẹp, thẻ ngân hàng cũng đẹp luôn, mỗi tội lâu lâu bị lỗi đúng lúc cần chuyển tiền"
+Tat_ca_cung_sai,negative,neutral,positive,positive,positive,9,Ngân hàng quân đội nhưng chất lượng khá kém
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,4,Cập nhật mới nhất
+ML_thang_BiLSTM,neutral,positive,neutral,neutral,neutral,22,App nên phát triển thêm thông báo bằng giọng nói khi nhận tiền như các app ngân hàng khác thì tuyệt vời
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,8,ít bảo trì và chưa thấy bị lỗi
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,11,làm sao để lấy mã pin otp để đăng nhập nhỉ
+Tat_ca_cung_sai,positive,neutral,negative,negative,negative,3,phải công nhận
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,6,K cs phí dao dịch heheh
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,16,"đang tt nước phú thọ tự nhiên tịt, loại bỏ khỏi danh sách tỉnh. láo toét"
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,8,đôi khi hơi giật lag nhưng ck nhanh
+Tat_ca_cung_sai,positive,negative,neutral,neutral,neutral,4,C.ơn ac nhân viên^^
+Tat_ca_cung_sai,negative,neutral,positive,positive,positive,6,giao diện hơi khó sử dụng
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,4,Không được tốt lắm
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,7,Ứng dụng đáng để bỏ sọc rác.
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,2,dùng ngol:)
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,1,okeeee
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,3,dùng cũng đc
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,3,10₫ sốp ơi❤️❤️😘
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,7,ko có gì để chê vào đâu
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,4,tốt(mặc dù chưa tải=))
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,5,cũng ổn á nên thử
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,2,chuẩn mực
+BiLSTM_thang_ML,positive,positive,neutral,neutral,neutral,3,hay lam em
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,32,sử dụng thì ok .mỗi tộiguirw quá nhiều tin nhắn cho vay vốn .gây phiền toái khi dùng . khi cần vay vốn khách hàng kjacs tự liên hệ trong ứng dụng
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,87,"App MB Bank quá tiện lợi ! . Nhà phát triển app vui lòng , cập nhật chức năng gởi màn hình "" thanh toán - thành công "" , cho tất cả các loại hoá đơn . Để tiện không cần chụp màn hình , vì đôi khi trong công việc , phải gởi các hoá đơn thanh toán cho cấp trên trong công ty , cảm ơn ! . Hiện tại , không thanh toán tiền nước hàng tháng qua app MBBank được ? ."
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,3,kay app vl
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,8,rất hay nhưng ko biết hay chỗ lào
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,9,tốt nhưng cập nhật hoài ghét trừ 1 sao
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,16,Bao giờ sửa xong lỗi đăng nhập vậy ạ. Không vào đc app mấy ngày rồi
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,9,tôi tải apk hack mà k vô hạn tiền😩🤬🤬
+Tat_ca_cung_sai,positive,neutral,neutral,neutral,neutral,2,High-quality Technology
+Tat_ca_cung_sai,positive,negative,negative,neutral,neutral,13,Rất khó đừng vì đừng vietcombank 25 năm rồi vẫn cho 5 sao
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,3,qua lay cay
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,5,được vậy nữa càng tốt
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,34,"Chuyển tiền nhanh chóng, ít khi có tình trạng lag, phí thường niên rẻ, không bị trừ tiền vô lý, đã sử dụng Mb 2 năm và cảm thấy rất nên đăng ký ."
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,5,rảnh qua cap nhật hoài
+BiLSTM_thang_ML,negative,negative,positive,neutral,neutral,5,ngan hang hay bi loi
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,9,chuyển khoản qua rất lẹ tuy vào hơi lâu
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,3,lag chít mom
+BiLSTM_thang_ML,negative,negative,positive,neutral,neutral,7,không hai long muc lãi và gốc
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,2,cặp ơn
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,10,quá nhiều mật khẩu thời gian app còn hạn chế
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,9,đúng vậy dùng rồi mới biết hãy dùng đi
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,9,Giao diện khoa học nhưng không ổn định lắm
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,14,đăng kí online xong là chuyển tiền đc luôn 10 điểm ko có nhưng
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,4,giúp ích trong việc
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,50,"Phần tùy chỉnh các khoản thanh toán nhanh như điện, nước... cứ chỉnh xong hôm sau lại về như cũ (toàn giới thiệu với vay...) là sao? Không cho chỉnh thì bỏ luôn tính năng tùy chỉnh đi. Cứ chỉnh xong hôm sau lại về như cũ. Quá bực mình!"
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,12,KHÔNG CÓ GÌ ĐỂ CHÊ VN LÀ SỐ 1 NÊN NHỚ 🥰
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,1,okyk
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,7,sao không thấy ti.en an sinh xh
+BiLSTM_thang_ML,negative,negative,positive,positive,neutral,8,rất không hài lòng với app của mbbank
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,14,trải nghiệm app thực sự chưa được mượt mà lắm cần cải thiện dài
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,10,app hay rất tiện còn cho ng dùng 15 tuổi
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,11,không sắp nhận được email mong MB Bank cả thiện hơn
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,6,cập nhật lại OTP là đc
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,9,mày làm được không tao làm được nhe ui
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,6,ko BT kiếm mã giới thiệu
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,5,https tra lai cho tui
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,21,"dòng samsung sao cứ tắt màn hình là bị chậm thông báo nhỉ , các app còn lại tb bình thường"
+ML_thang_BiLSTM,neutral,negative,neutral,neutral,neutral,17,Cần triển khai vòng tay thanh toán cho bé thay vào thao tác một chạm cũ mèm
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,5,Thanh toan chuyen khoan nhan
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,16,tui cần mở phá lại tk cho tui ạ khi tui nhập otp quá 5 lần
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,12,ngân hàng cho xóa giao dịch chuyển tiền trong app đi ạ.
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,14,muốn mở tài khoản nhưng than uyên lai chau lại không có chi nhánh
+Tat_ca_cung_sai,neutral,negative,negative,positive,positive,6,Tốt có cái app lag quá
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,9,Dùng tốt nhưng hay lỗi với bảo trì nhiều
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,15,dùng tài khoản ngân hàng MB bank đầu tiên cũng là cuối cùng luôn 👍
+BiLSTM_thang_ML,negative,negative,positive,neutral,neutral,30,Ứng dụng khá kh ổn định hoặc kh tối ưu cho đt. vào ứng dụng khá chậm và đơ khá nhiều lần trước khi vào được vào giao diện chính
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,9,"dịch vụ ok, nhưng app quá lag, đơ chậm"
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,19,Đã từng gọi đến đường dây nóng và được trải nghiệm phần mềm cài đặt hướng dẫn khách hàng.
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,10,Thích nhất đăng kí online và tự chọn số thẻ
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,37,"mb đc cái chăm cập nhật ảnh nền các dịp lễ vãi. Eo đẹp vãi m.n ơi, ảnh 20.10 sang vc, nó vip kiểu j ý. Nma lag nhất trg mấy cái ngân hàng t dùng :)))"
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,12,"hình như app nhanh hơn thì phải, đang định xoá tài khoản"
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,14,vui lòng nâng cấp cho đúng với cái danh ứng dụng của nhà nước.
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,3,Mb uy tín😘😘😘
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,9,tôi rất thích thú với gói cước trả góp
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,38,ace có ai mỡ nh mb mà onlie nhân và chuyễn ko cần thẽ .bây giờ kêu cn lai mà mỡ ko đc .vây lm sau ace..mà giờ muốn rút tiền phãi lm sau khi ko có thẽ
+Tat_ca_cung_sai,positive,negative,negative,neutral,neutral,38,lan nay app ko lam rac rối nhu lan truoc ok . loai bo thuet bi dang nhap may khac ko can xac thuc NFC hay mã so tren thuet bu cũ nua . vay moi dc chu
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,32,dùng ứng dụng khá oki nhưng có 1 điểm trừ là khi nào chuyển khoản không che số dư tài khoản đi mong ad sửa lại trong bản cập nhật sắp tới
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,12,ứng dụng rất khó sử dụng và khá phiền khi sử dụng
+Tat_ca_cung_sai,positive,neutral,negative,negative,negative,21,nói chung là ok nhưng có một lỗi nhỏ là không thấy thông báo biến động số dư trên ứng dụng
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,31,"app dễ dùng, ck nhanh ko gặp nh lỗi trg quá trình sd thi thoảng lúc vào app load hơi lâu nhưng cx ko ảnh hưởng quá nh trg giao dịch"
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,3,ok mã tàu
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,48,"chế độ bảo vệ quyền lợi khách hàng của MB bank rất tệ. Người dùng ko nên sử dụng MB bank để tránh rủi ro, nên chọn những bank khác để được hưởng quyền lợi vốn có của khách hàng và được bảo vệ, hỗ trợ tốt nhất"
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,8,"sao ít ng dùng mb nhỉ, khá niche"
+Tat_ca_cung_sai,positive,negative,negative,negative,negative,8,trừ vc chậm r thì tui thấy ok
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,35,"mọi thứ đều oke, trừ việc app ngốn rất nhiều dung lượng mỗi khi mở nếu app chịu cải thiện thì oke hơn, đằng này cứ chăm chăm vô mấy cái quảng cáo, phí vcl"
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,6,cho 5 sao rồi tính sau
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,17,"Tuyệt, lần này thì văng cả app rồi. Chưa dùng bao lâu nhưng lành ít dữ nhiều."
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,9,Tốt mb sô2 không ai dám đưng sô 1
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,2,rất tết
+BiLSTM_thang_ML,positive,positive,neutral,neutral,neutral,11,biết nhận qua bên tik Tiktok cosam- de thuong nhiệt tỉnh
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,21,chữ nhỏ quá người từ trung tuổi trở nên rất khó đọc. đề nghị có chức năng điều chỉnh cỡ chữ
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,41,"mb bank nên có thanh toán bằng vân tay cho tiện ,với tui thấy mb rất nhiều thông báo nào tích lũy vàng bạc.. và làm giao diện đơn giản dễ sử dụng hơn và tối ưu hơn cho đỡ lag"
+BiLSTM_thang_ML,negative,negative,positive,neutral,neutral,2,khong vui
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,9,chưa tuyệt vời lắm vào ứng dụng chậm quá
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,34,"ứng dụng bị lỗi, quét mã QR không được. Cần thiết phục lại ứng dụng MB này, và tôi mong ứng dụng sẽ tốt hơn để người trải nghiệm được an tâm hơn ."
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,12,"hay nhưng ít ưu đãi, người mới được tặng 10000000đ thì đẹp"
+Tat_ca_cung_sai,positive,negative,negative,negative,negative,10,nạp ff đc chuyển tiền k cần vô ứng dụng
+Tat_ca_cung_sai,positive,negative,negative,neutral,neutral,10,đối với người khiếm thị cực kỳ là dì Dùng
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,15,không hiểu sao tui dùng có cảm giác cứ lag lag còn lại thì ok
+Tat_ca_cung_sai,negative,neutral,positive,neutral,neutral,84,"ứng dụng rất ok nhưng mà vẫn có điều hạn chế cần cải thiện ở phần thanh toán hóa đơn : điện , nước , cáp , ... . Phần thanh toán hóa đơn khó sử dụng và ko có tính năng lưu lại thông tin để cho khách hàng lần sau thanh toán sẽ nhanh hơn . Thanh toán tiền cáp chỉ có 4 cái như Viettel ,... mà ko có cái tui sử dụng thì sao đóng tiền . Cần khắc phục!"
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,31,App cần phải có xác thực otp bằng khuôn mặt hoặc vân tay với bất cứ số tiền chuyển nào thì hay hơn so với cứ phải nhập otp bằng tay
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,16,t bị ny bắt chuyển tiền làm sao để tạo ra fake là ko có tiền
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,13,mới sử dụng dịch vụ thấy ổn! lâu dài chưa biết thế nao
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,2,quá đêor
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,15,hôm nay vô thẻ visa sao không thấy thông tin gì sao thanh toán cha.
+Tat_ca_cung_sai,negative,neutral,positive,neutral,neutral,3,dùng hơi lác
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,9,thông báo nhận tiền miễn phí thì hay luôn
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,7,sơ hở là bị lỗi dị ta
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,34,cung kha tot .nhung co mot phan chua hai long la bi tru phi thuong nien .bat thuong..trong khi truoc kia toi cu tuong la mien phi tron doi .hoi that vong mot chuc.
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,6,Tha hồ mua . Chuyển khoản
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,9,"app oke, nhưng cho vay có 2 lần à"
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,11,cho 4 sao chưa biết uy tính chất lượng thế nào
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,4,ap chả nên dùng
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,47,"Thật tuyệt vời. Tnex cần cập nhật cho khách hàng tự đóng khoản vay trên aap,không cần chờ đến ngày mới trừ tiền gọi nhắc nợ khách hàng quá nhiều lần. cập nhật chỗ thanh toán đi để khách hàng có thể đóng sớm trước vài ngày."
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,13,Chúng nó chỉ cần moi đc thông tin cá nhân là xong thôi
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,6,Không có gì ưu đai cả
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,7,"không vay được,auto từ chối 5 giây"
+Tat_ca_cung_sai,positive,negative,negative,neutral,neutral,12,vay lãi thấp nhất trong các app . nhưng nhớ giả nha
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,23,"Ok vay được tiền . Ko phải app lừa đảo . Hợp đồng, số tiền và lãi phải rõ ràng để lựa chọn"
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,3,ko tả được
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,9,cập nhật hệ thống nhanh lên trời ơi !
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,1,dịu
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,11,Chuyển nhanh qua QR 1 ngày vẫn chưa nhận được tiền
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,4,tốt nhưng chưa smart
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,1,Xong
+Tat_ca_cung_sai,positive,neutral,negative,negative,neutral,2,vô đối
+BiLSTM_thang_ML,positive,positive,neutral,neutral,neutral,9,Mở thêm chi nhánh các huyện thì quá tiện
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,2,Quá vipp
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,1,mê
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,5,Không hiểu kiểu gì luôn
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,15,Sao không vào được mục tiết kiệm online vậy? Giờ rút tiền kiểu gì đây
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,8,Không biếtt được nhưng vẫn cho 5 sao
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,23,"Liên tục cập nhật tôi không hài lòng cho ứng dụng này, nên chuyển sang những thể tín dụng khác, tốt hơn techcombank"
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,15,Sai tên đăng nhập nên ko dùng nữa ko biết có bị tính phí k
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,47,"Cho hỏi sao hôm nay app lại khóa lại, và báo phát hiện rủi ro bảo mật, ứng dụng gây hại... Điện thoại đang sd bình thường, giờ làm ko truy cập được. Update: 9/4 có email hướng dẫn, đã khắc phục lỗi, đã vào được app"
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,46,"App dùng tốt, giao dịch nhanh, ít lỗi. Tuy nhiên có 1 vài bất tiện liên quan đến bảo mật như không cho phép trợ năng của ứng dụng khác, không cho phép chụp màn hình giao dịch mà buộc phải share đến ứng dụng khác.."
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,37,App mới cập nhật phiên đăng nhập kéo dài rất lâu. Dù mình đã mở những tab khác để thao tác. Quay lại sử dụng app của techcombank vẫn được. Mình khá quan ngại việc này ạ
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,18,"Vay vốn 100% trực tuyến, hơi bị bất ngờ với thời gian sơ duyệt chỉ trong vòng 5min"
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,6,ok á lên dùng 1 sao
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,6,giao diện vẫn chưa phong phú
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,6,Ngân hang techcombank ko uy tin
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,10,Trực quan đơn giản nhưng vẫn đầy đủ chức năng
+Tat_ca_cung_sai,negative,neutral,positive,neutral,neutral,3,kha qua chậm
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,23,Lần đầu đăng ki mở tk m thấy app rất tốt chưa sự dung nên chưa biết vì con phải xác nhận s.tr.hoc
+Tat_ca_cung_sai,neutral,positive,negative,positive,positive,8,từ trước đến giờ chỉ dùng mỗi teccombank
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,5,Như con cat người ta
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,12,"App tệ, thường xuyên không đăng nhập được Update: có cải thiện"
+Tat_ca_cung_sai,positive,neutral,negative,negative,negative,31,cải thiện rất tốt giao dịch rất nhanh còn cặp nhật số dư thì hơi lâu và chuyển khoản thì cứ ngắt đoạn không giờ chuyển không được báo lỗi không
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,8,Ngân hàng toàn bị lôi cuốn 3 sao
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,2,Rất laggggg!!!!
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,32,"Tốt độ quét mã, chuyển tiền, các tính năng khác quá chậm. Cần cải thiện tốt độ quét mã QR, tối ưu hóa ứng dụng, cập Nhật tính năng hữu ích hơn."
+Tat_ca_cung_sai,neutral,positive,negative,negative,negative,69,Theo người dùng mới trải nghiệm thì app rất ok chỉ có việc là bấm stk lâu là bị nói thời gian hết hạn phải bấm lại từ đầu chuyển sang quét mã QR thì ok liền nhanh gọn lẹ còn bãn cập nhật thì ko bjk sao mà bớt bớt cập nhật lại đi cặp nhật hoài cái app nặng ỳ tốn nhiều lưu lượng bộ nhớ quá
+BiLSTM_thang_ML,positive,positive,negative,negative,neutral,86,"Thấy mấy ng đánh giá trước bảo app lag với ko có thông báo khi giao dịch, nhưng hôm nay khi tôi tải app này và tạo tài khoản mới online thì app rất mượt, lấy app vcb thử chuyển khoản qua lại cả 2 bên thì rất mượt, còn cái nữa là shop có thể cập nhật che số tiền hiện có trong app ko ạ, chứ mới đăng nhập vào mà nhìn số tiền chềnh ềnh trước mắt luôn á. Mong shop nhìn thấy...."
+ML_thang_BiLSTM,neutral,negative,neutral,neutral,neutral,32,"Nhấn vào một đoạn để dán vào hộp văn bản.Chào mừng bạn đến với bảng nhớ tạm của Gboard, bất kỳ văn bản nào bạn sao chép sẽ được lưu tại đâu."
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,19,Cho mình hỏi bản cập nhật.ko tự động cập nhật được sao mà phải đên tận ngân hàng ạ
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,15,10 điểm app hay tạo tài khoản cấp thẻ tại nhà không tốn ngàn nào
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,4,hơi lag một tí
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,6,17 tuổi không đăng kí được!
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,62,"Ứng dụng Oke. Nhưng chỉ có 1 active login trên 1 điện thoại thì hơi bất tiện với mình Người nghèo tiếc tiền đăng ký sim 3G đã vậy còn xài 2 đt chia sẻ Update sau khi nhận tl - đáng lẽ 1 sao, thà đừng nói gì để người ta còn nghi ngờ 10 sao cho những bạn dev nha"
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,6,ko có chi nhánh bến tre
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,18,app tốt.. có điều có mỗi cái thẻ tín dụng lại ko làm đc.. ko hiểu kiểu gì..
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,27,giao diện chuyển tiền tuy thiết kế đơn giản nhưng thao tác lại khác so với những ngân hàng khác dẫn đến việc không quen cho lắm.
+ML_thang_BiLSTM,neutral,positive,neutral,neutral,neutral,4,hay có thể chơi
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,7,đg xài cái cập nhật ngang °)))
+Tat_ca_cung_sai,positive,negative,negative,negative,negative,79,mình sử dụng rất ổn mà có lỗi gì đâu sao nhiều kêu không đăng nhập được vậy. chắc đổi sang máy mới. vì lý đó bảo mật nên không đăng nhập được đúng rồi. khi đăng nhập vào máy nào thì hệ thống sẽ nhớ ime của máy đó. muốn chuyển sang máy mới khi đăng bên máy mới phải nhấn xác nhận có đăng nhập trên thiết bị mới ở máy cũ mới đăng nhập dc nhé
+Tat_ca_cung_sai,positive,negative,negative,neutral,neutral,35,"Lần đầu làm tài khoản ngân hàng online.đã làm qua mấy ngân hàng, chỉ duy nhất techcombank làm xong sử dụng full chức năng, còn được in thẻ cứng gửi tận nhà, không mất phí"
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,5,Hay hơn ngân hàng khác
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,18,tiện ích thì ok mà app rất hay treo lag lúc cần chuyển tiền k đc rất cáu
+BiLSTM_thang_ML,positive,positive,negative,negative,neutral,20,mọi thứ đều ok chỉ là phần chuyển tiền phải chụp khuôn mặt nên thấy cũng hơi phiền 1 chút
+Tat_ca_cung_sai,positive,negative,negative,negative,negative,7,ngân hàng trả lương quốc dân kaka
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,84,không biết sao mà tôi vào techcombank mạng VNPT thì ứng dụng load cực lâu rất khó chịu nhưng khi kết nối Viettel kể cả 2 hay 1 vạch mạng thì ứng dụng vẫn load nhanh mong techcombank sửa lại chứ mỗi lần vào app tôi phải chuyển sang mạng Viettel của hàng xóm rất khó chịu nhưng công nhận app ngân hàng này dùng mượt sướng thật và có nhiều ưu đãi rất tốt sửa lại được lỗi trên tôi cho 5 sao
+BiLSTM_thang_ML,positive,positive,neutral,neutral,neutral,23,App uy tín nha. Nhanh tay nhập ma. Là cáv số)( 038 hai bảy bốn bảy tám bốn bảy) nhận năm trăm k
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,12,tiện lợi mà sao ko liên kết đc với MoMo vậy ạ
+Tat_ca_cung_sai,negative,positive,positive,positive,neutral,7,cần nhanh hơn mà không nghẹt mạng
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,20,màn hình chuyển tiền thành công đối với KH Vip giống KH bình thường. nên cập nhật cho khác biệt
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,1,abcdef
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,4,quét được nhanh nè
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,17,mới mở bảo mật cao không chuyển đc tiền giờ chuyển đc rồi sẽ đánh gíá thêm
+Tat_ca_cung_sai,negative,neutral,positive,positive,positive,41,"TCB phải cải thiện thêm chuyển tiền nhanh và làm app mượt nữa thì tốt. app vào quá chậm cho với Ngân hàng khác. nhiều khi xài ngân hàng khác nó mượt và nhanh nữa, chắc phải đổi bank mới đc"
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,11,Ok ít lỗi. Có hay bị chậm thông báo số dư
+Tat_ca_cung_sai,positive,neutral,negative,negative,neutral,1,vippp
+Tat_ca_cung_sai,positive,neutral,neutral,neutral,neutral,8,"k có j để nói, Absolutely cinema 🙌"
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,13,bảo trẻ em trên 3t người từ 15 đến 17t đky hok đc
+BiLSTM_thang_ML,positive,positive,neutral,neutral,neutral,6,iu bố tech from gai con
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,9,cái này có mất phí hàng tháng k ace
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,29,"Đợi 15p chưa đăng nhập được vào app, mong bank cải thiện ạ😞 đây không phải lần đầu trong khi các app banking khác vẫn truy cập mượt mà"
+Tat_ca_cung_sai,positive,neutral,neutral,neutral,neutral,14,nên thêm mục ẩn/hiện số dư nữa thì gần như hoàn hảo nha app
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,15,fix lỗi hiển thị tên cá nhân tronh khi đăng kí là hộ kinh doanh
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,2,nên xóa
+BiLSTM_thang_ML,positive,positive,neutral,neutral,neutral,8,cảm ơn đã làm em tk đãi tiền
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,14,Lần đầu-tiên nhưng thấy rất tiện-lợi và hữu-dụng vô cùng trong cuộc sống hiện-đại...
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,25,App chưa hỗ trợ xem doanh thu hộ kinh doanh theo ngày đầy đủ số tiền ví dụ như 1tr225 sẽ chỉ hiển thị 1tr2
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,21,dùng ok nhưng mà có điều thông báo chậm . mong nhà sản xuất có thể sửa thông báo nhanh hơn
+ML_thang_BiLSTM,neutral,negative,neutral,neutral,neutral,80,"rồi 👍 bạn đã chụp MRI (MR) là c Nặng 5 x nhẹ Có cấc u7 hy. hbn điều trị thuốc, xc hay 5 thiệp không jx co v --- 📌 Vì với triệu chứng bạn đang có (đau khi nằm + tê + yếu chân), kết quả MRI sẽ quyết định hướng xử lý rất rõ. n v yvv h 👉 Bạn chụp hình gửi mình xem nhé, mình giải thích chi tiết dễ hiểu cho bạn 👍crn t438gy"
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,6,đêm chuyển tiền k bị chễ
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,4,trai nghiem toi te
+Tat_ca_cung_sai,positive,negative,negative,negative,negative,5,rất chuyển ít bị Lổi
+BiLSTM_thang_ML,positive,positive,negative,negative,neutral,18,"áp dùng tốt,mong là không có số lạ gọi giả danh ngân hàng để lừa đảo là được"
+BiLSTM_thang_ML,positive,positive,neutral,neutral,neutral,31,GD rất nhanh tiện lợi có phần nạp thẻ ít 20k 30k 10k Thì tuyệt vời chỉ nạp được 50k 100k 200k 300k 500k thôi mong ad cập nhật thêm thanks
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,12,tạo ở nhà tiện ích và tốn thời gian ra ngân hàng
+BiLSTM_thang_ML,positive,positive,negative,negative,neutral,59,"Mình tưởng làm tài khoản ngân hàng lâu lắm, ai ngờ mất chút xíu thời gian là xong. Ra ATM nộp tiền vào tài khoản mất 2-3 phút, 2-3 giây tiền vào tài khoản. Thẻ ngân hàng sau 1 ngày là đến. Vào app mượt, chuyển tiền mượt. Hai từ thôi ""Hoả tốc"". I love Techcombank so much :}"
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,33,"Dịch vụ của Techcombank khá ổn, mở tài khoản nhanh chóng, tiện lợi! Nhưng có cái ứng dụng Mobile Banking khá cứng nhắc, tải chậm, thao tác chưa được mượt mà, tự nhiên!"
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,17,trải nghiệm tối mà giao diện app kh đc đẹp cho lắm tối giản tới thấy xấu😔
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,2,rat thicb
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,10,o nam dinh thi khong tim duoc ngan hang luon
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,12,"Tạo mã QR nhận tiền nhanh, không lo sai số tài khoản"
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,7,1 số tiện ích chưa quen lắm
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,43,đăng nhập có vẻ đơn giản quá 😪 mong app đổi tính năng biến động số dư thêm chi tiết tk được nhận ngày giờ chứ không phải của chủ tk sẽ dễ đối chứng thank. càng update càng chạy chậm rồi ad
+BiLSTM_thang_ML,positive,positive,negative,negative,neutral,12,app chuyển tiền rất tốt chưa thấy lỗi nào trong tgian sd
+Tat_ca_cung_sai,positive,neutral,neutral,neutral,neutral,14,đăng kí online dễ học sinh sinh viên có thể làm đc tại nhà👍
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,58,Nên bỏ phần âm thanh hướng dẫn khi xác thực khuôn mặt. Vì đã có hướng dẫn bằng chữ trên màn hình rồi. Ở văn phòng làm việc hay nơi công cộng mà mỗi lần chuyển tiền cần xác thực khuôn mặt lại phải nghe âm thanh hướng dẫn từ app sẽ làm phiền những người xung quanh.
+Tat_ca_cung_sai,positive,negative,negative,negative,negative,25,Suốt ngày lỗi. Mấy thằng IT k làm đc nghỉ mịa đi. 1 sao 2022. giờ quay lại tăng sao vì giảm lỗi kkk. 2026.
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,13,"sài cũng đc, mà nhận thông báo ta chuyển tiền tới chậm lắm"
+Tat_ca_cung_sai,positive,negative,negative,neutral,neutral,5,đã có lại vân tay
+Tat_ca_cung_sai,positive,negative,negative,neutral,neutral,4,quét vân là xog
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,5,nên biết đến sớm hơn
+Tat_ca_cung_sai,positive,neutral,neutral,neutral,neutral,1,Yeah
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,23,"có thể dùng mã 6 số thay vì mật khẩu lúc đăng nhập đỡ phiền hơn, nhận dạng mặt nhiều khi không được"
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,100,"Timo rất nhiều tính năng và tiện ích thiết thực. Nhưng điểm dở lớn nhất là thất tín với khách hàng. Timo ghi trên app là tặng 70k cho khách giới thiệu khách. Nhưng giới thiệu xong, khách mở xong tk, Timo bảo là máy của khách không có NFC, nên ko trả 70k cho khách. Đã gọi lên tổng đài, cô Quỳnh đã nghe và tiếp nhận, nhưng khách vẫn không được trả 70k đó. Timo kém quá. vì 70k mà tự làm mất uy tín cả hệ thống ngân hàng. 1 sao để tỉnh ra và sửa đi."
+BiLSTM_thang_ML,positive,positive,neutral,neutral,neutral,19,"Dùng ok nha, mong Timo thêm tính năng xoá Hũ chi tiêu mình không muốn đi. Đỡ phải ẩn"
+Tat_ca_cung_sai,negative,neutral,positive,positive,positive,4,thích là khoá ah
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,10,Đang tính tải mà sao toàn 1 sao thế này
+Tat_ca_cung_sai,negative,positive,positive,positive,neutral,3,chưa hài lòng
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,29,"App ngân hàng nhà nước mà lỗi vân tay 1 tháng rồi không sửa. Thua app TP bank, VP bank, Techcom... Bỏ luôn khỏi xài ngân hàng này nữa."
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,114,Mình muốn nói với mọi người rằng : ứng dụng ngân hàng nào cũng bị lỗi cả thôi. Mọi người muốn giải quyết cụ thể thì hãy đến tận ngân hàng thì sẽ được xử lí chứ mình thấy rất nhiều đánh giá 1 sao . Mình gửi tiền vào ngân hàng thì rút ra được chuyển tiền được là ok rồi chứ mình thấy mọi người muốn đc nhiều hơn thì không có đâu. Đây là ứng dụng của ngân hàng của nhà nước bị đánh giá 1 sao như vậy thì không tốt mình có thể liên hệ với bộ phận nhân viên ngân hàng để được giải quyết tại ngân hàng
+Tat_ca_cung_sai,neutral,positive,negative,negative,negative,121,Trải nghiệm tuyệt vời nhất của các dịch vụ ưu đãi nạp thẻ nhận quà cc ít mà ai cũng hợp lý mà phải chửi thứ ba 67 gi ai máy ko đi nhậu rủi đủ cũ hơn là người nhận bình thường mà cứ ép táo lao ủa các bạn hay yêu cũ hơn chứ khinh thường gặp gì cu hùng mạy hợp khinh thường khá chứ tai nạn gì im nói thẳng để giải quyết chứ tui nó dđa ko sợ hãi tao mày mò học của vóc gì nhậu du khách du ở đó m asythichdmnoib ông thường gặp ko phải khớp đủ quả nước móc nhiều bí quyết cũ bộ cũ máy cũng không tha liệt h
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,75,"Thời gian qua tôi cũng bị lỗi đăng nhập bằng vân tay và lỗi xác thực giao dịch qua mã giao dich trên ứng dung. Tôi đã tìm ra cách khắc phục. Anh chị ghở cài đặt ứng dụng ra. Sau đó anh chị đợi khoản vài phút vào kho ứng dụng cài đặt lại. Thiết lập lại cài đặt bằng vân tay, sau khi cài lại nên phải thiết lập lại. Chúc thành công."
+ML_thang_BiLSTM,neutral,positive,neutral,neutral,neutral,14,5tRd về Em ree 5s rả RA T rár raR rá ra t ra
+Tat_ca_cung_sai,positive,negative,neutral,neutral,neutral,53,"Mình gặp vấn đề ở ""Mẫu chuyển tiền"", đáng lẽ chỉ nên lưu thông tin của người nhận tiền. Không nên lưu cả nội dung và số tiền, làm vậy rất dễ nhầm lẫn dẫn đến sai sót không đáng có cho khách hàng. Nếu cải thiện được nữa thì hoàn hảo ạ."
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,9,Hóng giao diện gia đình trên app vcb digibank
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,8,App vietcombank doi lại khó sài quá a
+Tat_ca_cung_sai,neutral,positive,negative,positive,positive,31,"Từ khi app thay đổi giao diện sáng hơn, đẹp hơn, dùng rất tuyệt, tuy nhiên app đang bị lỗi thanh toán bằng vân tay, tôi nghĩ app nên sửa lại"
+BiLSTM_thang_ML,negative,negative,positive,neutral,neutral,5,Hoi khó hơn cái trước
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,42,"Nay vô ck mà ""bất ngờ chưa"" với cái giao diện mới, nhìn ngoo vãi, cái cũ đang đẹp tốt thì up bản mới hãm j đâu. ngta tiến bộ i lên sao bank có tiền mà thích tiến hóa lùi v???"
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,13,Sao Vietcombank mới này tải áp về máy điện thoại ko đuk vậy
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,4,Bảo trì xong chưa
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,1,Goods.
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,20,Có ai không nạp tiền ví shopee dc như mình k? Từ ngày cập nhật app là hết nạp dc
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,14,Nên tách phần chuyển trong vcb ra mục riêng (ko tiện như app cũ)
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,15,đmm co làm đc thì lam lam k đc thi dẹp me chung m đi
+Tat_ca_cung_sai,positive,neutral,neutral,neutral,neutral,44,Nay app làm thêm phần định danh2 cho những dòng dt k hỗ trợ đọc chip qua tiện ạ. Hy vọng cải tiến nhiều hơn nữa và cái mới bớt vất người dân nhé chứ cài mỗi cái chip cccd như bidv quá tệ
+Tat_ca_cung_sai,positive,negative,negative,neutral,neutral,28,"1 ngan hang luon co chat luong phuc vu khach hang tot nhat, dap ung du cac nhu cau cua khach hang o chi phi hop li nht..."
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,5,không có chuyển tiền nhanh
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,25,"Cty giờ bắt đổi qua ngân hàng này sài ,thấy mn đánh giá tệ quá hơi hoang mang ạ, để trải nghiệm thế nào 😭"
+Tat_ca_cung_sai,negative,neutral,positive,positive,positive,2,Phế phẩm
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,1,vcbdigibank
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,14,Chắc phải lên mặt trời mới đủ ánh sáng để xắc thực khuân mặt
+BiLSTM_thang_ML,negative,negative,positive,positive,neutral,35,"Giao diện mới cực bất tiện, không hiển thị các mục yêu thích, đổi giao diện gốc thì bị khoá 2 tính năng yêu thích, ko thể bỏ yêu thích hay sắp xếp vị trí."
+Tat_ca_cung_sai,negative,positive,neutral,neutral,neutral,28,"Hào hứng đặt vé xem phim qua app VCB, giá 84k/vé lúc ra rạp đổi vé hú hồn ở rạp bán 75k/vé, VCBTeams kiếm tiền dễ vậy hả?"
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,9,Suốt ngày bắt đến điểm giao dịch gần nhất
+Tat_ca_cung_sai,negative,neutral,positive,positive,positive,1,Vcbye
+Tat_ca_cung_sai,negative,positive,positive,neutral,neutral,23,"Không thân thiện người dùng, có chức năng lựa chọn tính năng yêu thích nhưng không sử dụng được chức năng đã chọn."
+Tat_ca_cung_sai,negative,positive,positive,neutral,neutral,7,Mục chức năng ưa thích bị ẩn.
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,20,Soan tin nhan thi khong gui mã goi ho tro thi bat may khong tra loi mụ nội tụi mày
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,105,"noi thiet nhe..tui dang sd rat nhieu ngan hang nhung chua bao gio thay ngan hang nao rat roi,lu bu nhu ngan hang nay..lam tui mat rat rat nhieu thoi gian.thoi gian cua tui la tien la bac..vi cv ma sd bat buot moi dung den vcb thui chu neu co su lua chon tui se chang bao gio mai mai muon sd ngan hang nay dau..lam nhu bao mat cua ho la cao nhat vay..vay thu hoi cac ngan hang khac chac bao mat kem lam hay sao day...mac cuoi qua.rat phien va mat rat nhieu thoi gian,tien bac khi sd ngan hang nay"
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,20,"Năm 2025 tôi làm lại giấy tờ chắc lúc đó có nhiều thông tin cá nhân cần sửa đổi,,,, PBESTCARVIPKENO"
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,10,App thì ổn nhưng giao dịch tại quầy quá tệ
+ML_thang_BiLSTM,neutral,negative,neutral,neutral,neutral,35,Không hỗ trợ bảo mật khuôn mặt 3D trên Google Pixel 4 (Bảo mật sinh trắc học). Đề nghị đội phát triển bổ sung cho anh em xài Android đỡ thiệt thòi so với iOS.
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,4,Còn j mà chê
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,9,Nhân viên tư vấn tốt 10đ không có nhưng...!
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,11,chi duo biet lay lai mat khau Viet con vs h
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,6,ok k con gi phai noi
+BiLSTM_thang_ML,negative,negative,positive,neutral,neutral,5,chuyển khoản phí hơi cao
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,17,Một số ô bấm vào không hiện bàn phím cho nhập thông tin nên không xài được
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,15,"Cần nút đăng xuất trong ứng dụng, không thể thoát tài khoản lúc cần thiết"
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,11,chuyển sai - ngân hàng trả lại vào ngày hôm sau
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,23,tôi dùng điện thoại xách tay và không thể vào app vì The environment is not secure and data may be at risk.
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,38,xài các app ngân hàng khác ko bị chỉ có vietcombank bị this app can't run because the environment is not secure and your data may be at risk muốn tự bóp app mình thành 1 sao à
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,51,"app bị quái gì mà nhấp vào là hiện thông báo ""This app cannot run because the environment is not secure and your data may be at risk."" Không thao tác gì đc hết. Có lỗi hay thay đổi ứng dụng thì cũng có popup hiện lên cho khách hàng biết."
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,3,Bị sao ấy
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,3,rất cẩn thận
+Tat_ca_cung_sai,negative,neutral,positive,neutral,neutral,5,tôi cần hỗ trợ 😔
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,16,app nên cập nhật xác thực địa chỉ sau khi sáp nhập tỉnh thành đi ạ.
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,4,Thanh toan lại nhiều
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,20,tôi thấy không ổn cho lắm nhưng cũng sẽ sử dụng tạm xem sao đã rồi mới đánh giá tiếp
+Tat_ca_cung_sai,negative,positive,positive,neutral,neutral,25,"1 việc làm rất là nhỏ mà VietinBank làm được mà vietcombank không bao giờ làm được, đó là chúc mừng sinh nhật khách hàng"
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,3,omg so good
+BiLSTM_thang_ML,negative,negative,positive,positive,positive,34,"chỉ được cái nhân viên tại chi nhánh làm việc chuyên nghiệp, nhiệt tình còn các trải nghiệm về dịch vụ giao nhận thẻ và đăng nhập ứng dụng thì thất vọng cực kỳ."
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,4,Chưa dùng cho 5*
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,5,Quên mật khẩu kko đc
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,2,"#srz, d,,aawqzAa"
+BiLSTM_thang_ML,positive,positive,negative,neutral,neutral,5,Giao diện mới siêu xinhhhhhhhhhhhhhh
+Tat_ca_cung_sai,positive,negative,negative,neutral,neutral,5,mạng yếu vẫn dùng đc
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,30,app ngân hàng oke nha tuổi bây đánh giá 1 sao thì đừng có sài xoá đi app ngta oke mà đánh giá 1 sao tuổi bây có não không
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,12,chuyển khoản ok rồi nhưng app không báo biến động số dư.
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,6,hết tiền nên cho 1 sa0
+BiLSTM_thang_ML,positive,positive,negative,negative,negative,3,hoài lòng VCB
+Tat_ca_cung_sai,positive,neutral,negative,negative,neutral,8,Sài 2 năm mấy ko tôn phí gì
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,6,mẹ làm ở đây nên 5sao:))))
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,20,ê cài lại cái quản lý chi tiêu coi tml sao chỉ có xem được tháng chi tiêu thôi vậy
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,7,sao ko có nút cập nhật app?
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,14,sao máy mình không có bản cập nhật mới nhất của ngân hàng nhỉ
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,28,bật nhà phát chuyển tắt usb xóa app tải lợi rồi vô lợi nhập đúng tài khoản rồi nó gửi mã qua tn là giao dịch đc hà
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,9,cần loát ứng dụng nhanh hỏn nũa khi mo
+Tat_ca_cung_sai,negative,positive,positive,positive,neutral,7,pha uplate đi vào lòng đất ....
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,8,Tài khoản này chuyển mất phí không vậy
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,105,"Đề nghị app nên cập nhật thêm tính năng ẩn số dư toàn diện tránh gây bất tiện và thiếu riêng tư cho người dùng. Việc hiện số dư khi chuyển khoản ( đối với người nhiều tiền ) chẳng khác nào chất xúc tác cho lòng tham của những đối tượng có tâm địa bất lương, chưa kể những hệ lụy có thể dẫn tới. Còn đối với những người ít tiền, những người dùng bị chậm lương, nợ lương ( như tôi )...đó chẳng khác nào một mũi tên bắn thẳng vào lòng tự tôn. Đề nghị app xem xét và cân nhắc."
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,28,"whats wrong with the sudden disability to log in to my account? it kept saying try later but after 30 mins or hour, i still cant log in"
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,95,toi thay vietcombank rat kho dang ky va nhap vao app nay khi tai ve no cu lac va day lui ra chu khong cho vao mang rat kem toi mong sao ben vietcombank nay lam ung dung troi chay muot ma de cho kh dk nhap vao no de chu bi lac roi bi day ra hoai vay la khong co uy tin va chat luong nua ban hay co gang tu sang tao ung dung khac cho nguoi dung de dk va de dang nhap khong day ra cho 2 sao rat te
+BiLSTM_thang_ML,neutral,neutral,positive,positive,positive,2,đặt tiên
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,10,Nội dung sử dụng dễ dàng thao tác hơn .
+Tat_ca_cung_sai,positive,neutral,negative,negative,negative,7,ms dùng mà thất ổn lw á
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,10,a k nt dc cskh nhĩ gọi h anyf thua
+Tat_ca_cung_sai,neutral,positive,positive,positive,positive,8,app thân thiện mà hơi lang nhẹ chút
+BiLSTM_thang_ML,positive,positive,neutral,neutral,neutral,39,"Giờ kích hoạt cái gì bằng cccd đều bắt quét NFC,đối với những đt không hỗ trợ tính năng này rất bất tiện, rất vui vì VCB có phương án kích hoạt bằng vneid, trải nghiệm rất hài lòng"
+Tat_ca_cung_sai,positive,neutral,negative,negative,negative,26,"ổn, không giật lag cho máy yếu. Chỉ không tự khởi chạy ứng dụng để thông báo, đến khi nào vào app mới có thông báo"
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,11,yêu cầu cập nhật trong khi là phiên bản mới nhất
+Tat_ca_cung_sai,negative,neutral,neutral,neutral,neutral,26,kính mong ad sớm sửa lỗi tròg mục thẻ và sớm cải thiện hỗ trợ cho trình đọc màn hình talkback cho người khiếm thị ạ.
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,9,ở sao đang nhập lại máy khác hog dc
+BiLSTM_thang_ML,negative,negative,positive,positive,neutral,23,Giao diện mới nhìn chán luôn ... Giao diện cũ vừa đẹp vừa dễ nhìn ... Mong NPH đổi về như cũ ạ
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,26,ý là cài lại mật khẩu mình để mã otp thời gian dài ra xíu được ko .Xác thực mặt hết thời gian lun rồi á
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,5,Ngân hàng này thì chịu
+Tat_ca_cung_sai,negative,positive,positive,neutral,neutral,13,Toi hat hai long ve cach phuc vu tan tuy voi khach hang
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,10,Đôi khi quét mã QR hơi chậm vẫn cho 5*
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,35,"App lỗi, đăng ký tài khoản sau khi chụp CCCD thì không chọn được giữa thẻ Eliv3 và VPAY quốc tế, chỉ có thể để nguyên thẻ eliv3 phi vật lý mới được tiếp tục"
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,3,VIỆT NAM 🇻🇳🇻🇳🥰😘
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,18,Sài OK nhưng cái khó chịu là nó cứ dư ra 50k trong tài khoản hơi khó chịu
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,3,Dùng như đb
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,9,Quét qr thanh toán k bao giờ được cả.
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,25,Mọi người không phải bực mình chuyển sang vietcombank dùng cho sướng cập nhật nhanh lại dễ dùng phí chuyển tiền cũng ođ ...app tốt
+BiLSTM_thang_ML,negative,negative,positive,neutral,neutral,44,"Mình là người dùng lâu năm của Vietinbank mà nay thấy Vietinbank lại đi đầu tư cho 1 chương trình hoa hậu không uy tín , điều này khiến mình rất thất vọng , có thể mình sẽ suy nghĩ về việc dùng Vietinbank"
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,7,Tốt nhata không dùng ngân hàng này
+Tat_ca_cung_sai,positive,neutral,neutral,neutral,neutral,23,"Đã vào được cảm ơn tổng đài hỗ trợ, A/C/E nào dùng Oppo thì vào tắt trợ năng vào app sẽ được nha."
+BiLSTM_thang_ML,negative,negative,positive,neutral,neutral,7,Ngan hang bi loi he thong hoai
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,70,May con đi cho luong gat cua tao 8 tr thi tui may ruoc het cai benh cua tao cai xui xeo cua tao..cai nghiep ac cua tao..tao chuot het len đâu tui may đo..lu khôn tui may đeo co kêt qua tot đâu..hoc cao hieu rong di lam ngan hang ma lai lua dao thien ha.. lu tui may do nhan het cai xau xa cua tao di nha..
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,8,Xài 5 năm tự nhiên khoá app ?
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,15,App ảnh và NFC công việc để làm mới thờ cúng lên dẫn 1/1/2025 gửi
+Tat_ca_cung_sai,neutral,positive,negative,negative,negative,33,App Mới kêu vào..vừa cập nhật xong 2/11/2024... Chưa biết như thế nào... Để sử dụng thử... Rồi đánh giá tiếp.. chứ app thấy hiện lên là. Bị hạn chế chuyển và nạp..
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,18,Có ai như mình không dùng redmi không vào được tài khoản cay vơi cay ngân hàng này
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,5,Này thì cứ bảo trì
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,16,Sinh trắc học như chơi vé số vậy hên thì vô ko thì 24h thử lại!!!
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,8,Không tạo được cho người dưới 18 tuổi
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,2,ko hieu
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,3,khum vqfo đc
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,6,Xoá đi xoá lại mt quá
+BiLSTM_thang_ML,neutral,neutral,negative,negative,negative,3,thiết bị cu
+BiLSTM_thang_ML,negative,negative,positive,positive,neutral,9,ứng dụng này chưa được hoàn thiện cho l
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,10,vô văn ra dô văn trong khi đt bthmạng bth
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,30,tôi người chuyển tiền bên hdbank chuyển bên viettinbank bị treo j mà cả tháy k tháy nhận k cũng chẳng hoàn về cả 5 - 6 đơn luôn r
+ML_thang_BiLSTM,neutral,positive,neutral,neutral,neutral,36,"Hiện tại xài khá ổn, về phần lưu tên người thụ hưởng, có cách nào xóa bớt không? Vì có vài trường hợp lưu tên cho tiện giao dịch, nhưng chỉ trong thời gian ngắn thôi?"
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,1,nhucc
+Tat_ca_cung_sai,negative,positive,positive,positive,positive,25,"Tôi thấy giao diện cũ dễ sài dễ hiểu , nếu cải tiến tốt hơn thì ok , chứ cải lùi nhìn chán quá ."
+Tat_ca_cung_sai,neutral,negative,negative,negative,negative,21,Cho những ai ko biết cập nhật xong ko vào app được xóa đi tải lại là vào app đc ạ
+BiLSTM_thang_ML,negative,negative,positive,neutral,neutral,15,lâu không vào bây giờ ngân hàng không còn tương tác hãy giúp tôi với
+ML_thang_BiLSTM,negative,neutral,negative,negative,negative,3,ap như đb
+ML_thang_BiLSTM,negative,positive,negative,negative,negative,25,"lúc đăng ký dịch vụ online thì được khi đóng dịch vụ lại yêu cầu ra điểm giao dịch, chuyển đổi số như vậy ???"
+ML_thang_BiLSTM,positive,neutral,positive,positive,positive,14,"Đăng nhập nhanh, ck nhanh, nhưng biến động số dư thông báo hơi chậm"
+ML_thang_BiLSTM,neutral,positive,neutral,neutral,neutral,2,van long
+BiLSTM_thang_ML,negative,negative,neutral,neutral,neutral,30,trừ ba sao tại vì ko có xã của tỉnh Trà Vinh cũ toàn xã và phường của tỉnh Vĩnh Long mong sửa lại về xã tỉnh Trà Vinh cũ
+Tat_ca_cung_sai,neutral,positive,negative,positive,positive,21,khắc phục tốt nhiều thứ. đỡ lỗi chuyển kẹt tiền nhưng vẫn còn. nếu mượt hết đoạn ưa kẹt thì 5s
+Tat_ca_cung_sai,positive,neutral,negative,neutral,neutral,3,dáng trải nghiệm
