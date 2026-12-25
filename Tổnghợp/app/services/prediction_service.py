@@ -90,18 +90,26 @@ def predict_texts(texts, keys) -> list:
             "probs": {},
         }
 
+    ml_classes_map = {
+        "logreg": ["neutral", "negative", "positive"],
+        "svm": ["neutral", "negative", "positive"],
+        "rf": ["negative", "neutral", "positive"],
+    }
+
     for k in keys:
         if k == "bilstm":
             P = e["bilstm"].predict(S, batch_size=512, verbose=0)
+            model_classes = classes
         else:
             model = e["ml"].get(k)
             if model is None:
                 continue
             P = model.predict_proba(X)
+            model_classes = ml_classes_map.get(k, classes)
         for j, i in enumerate(valid):
             p = P[j]
             idx = int(np.argmax(p))
-            results[i]["label"][k] = str(classes[idx])
+            results[i]["label"][k] = str(model_classes[idx])
             results[i]["conf"][k] = float(p[idx])
-            results[i]["probs"][k] = {str(c): float(x) for c, x in zip(classes, p)}
+            results[i]["probs"][k] = {str(c): float(x) for c, x in zip(model_classes, p)}
     return results

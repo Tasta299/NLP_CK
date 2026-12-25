@@ -20,7 +20,12 @@ def load_ml_models() -> dict:
         "svm": joblib.load(MODEL_DIR / "ml_fasttext_linearsvc.joblib"),
         "rf": None,  # chưa có artifact, xem 04_quyet_dinh.md
     }
+    MODEL_DIR.mkdir(parents=True, exist_ok=True)
     rf_path = MODEL_DIR / "ml_fasttext_rf.joblib"
+    if not rf_path.exists():
+        import gdown
+        gdown.download(id="1nGgrYX47rriXh911FDAVvLkRhycDKd29", output=str(rf_path), quiet=False)
+
     if rf_path.exists():
         models["rf"] = joblib.load(rf_path)
     return models
